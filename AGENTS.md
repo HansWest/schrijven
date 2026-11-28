@@ -53,6 +53,7 @@
    - **Gebruik 'onderdanige' of 'submissive' (NOOIT 'onderdaan'):** Gebruik in BDSM- en D/s-context altijd "onderdanige", "onderdanigen", "submissive" of kortweg "sub". Gebruik **nooit** het woord "onderdaan" (dat klinkt feodaal/politiek en is geen scènetaal).
    - **Gebruik 'fetish' (NOOIT 'fetisj'):** Schrijf fetish (en meervoud fetishes) altijd met `-sh`, zoals in het Engels en in de internationale BDSM/kink-community gebruikelijk is. Gebruik **nooit** de vernederlandste spelling 'fetisj' of 'fetisjen'.
    - **Gebruik eerder 'in het spel' of 'in het BDSM-spel' (eerder dan 'op de speelvloer'):** Schrijf bij voorkeur *"in het spel"*, *"tijdens het spel"* of *"in het BDSM-spel"* in plaats van het meer theatrale of afstandelijke *"op de speelvloer"*. Dit houdt de taal intiem, natuurlijk en relationeel verankerd in de interactie tussen twee mensen, in plaats van een toneelpodium of evenementenlocatie.
+   - **Geen homofobe of pejoratieve spreektaal (NOOIT 'geen mietjes noemen'):** Vermijd te allen tijde homofobe, valide of kleinerende uitdrukkingen (zoals *"laten we elkaar geen mietjes noemen"*). Rake volkstaal is direct, nuchter en ongepolijst, maar nooit denigrerend naar seksuele oriëntatie of minderheden.
 4. **Website van de auteur (KinkindeRelatie.nl):**
    - Gebruik voor verwijzingen naar de website van de auteur altijd de aanduiding en link `KinkindeRelatie.nl` (bijv. `[KinkindeRelatie.nl](https://kinkinderelatie.nl)`), NOOIT `kinkinderelatie.com`.
 

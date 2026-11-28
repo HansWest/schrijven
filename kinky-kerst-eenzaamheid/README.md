@@ -45,6 +45,7 @@ kinky-kerst-eenzaamheid/
 - [03: Organisatie & Werkwijze](file:///Users/mbp13/Programmeren/schrijven/kinky-kerst-eenzaamheid/docs/03-organisatie-en-werkwijze.md)
 
 ### 2. Actieve projecten
+- [Alt.Sint Pub@Home Quiz & December-eenzaamheid (FetLife posts)](file:///Users/mbp13/Programmeren/schrijven/kinky-kerst-eenzaamheid/alt-sint-en-december-eenzaamheid-fetlife.md)
 - [Project 01: Podcastserie Kerst 2026](file:///Users/mbp13/Programmeren/schrijven/kinky-kerst-eenzaamheid/projects/01-kinky-kerst-coach-podcast/README.md)
   - [Afleveringen & Format](file:///Users/mbp13/Programmeren/schrijven/kinky-kerst-eenzaamheid/projects/01-kinky-kerst-coach-podcast/format-en-afleveringen.md)
   - [Google Forms Vragenlijst Blauwdruk](file:///Users/mbp13/Programmeren/schrijven/kinky-kerst-eenzaamheid/projects/01-kinky-kerst-coach-podcast/intake-en-vragenlijst.md)
