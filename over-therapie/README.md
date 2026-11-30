@@ -13,6 +13,7 @@ Therapie die werkelijk beklijft, moet voorbij het cognitieve praten gaan. We zij
 1. **Erkenning van het multimind-brein:** We zijn niet één statisch, monolithisch 'ik', maar een dynamische verzameling van egostates, rollen en overlevingsdelen.
 2. **Het beëindigen van de innerlijke burgeroorlog:** Onze destructieve patronen (uitstelgedrag, verslaving, perfectionisme) zijn vaak gestolde kinderoplossingen die erkenning en nieuw leiderschap nodig hebben, geen bestraffing.
 3. **Het installeren van een dragende aanwezigheid:** Het ontwikkelen van een *voedende ouder* (*Good Enough Parent*) en een kalme voorzitter die rust brengt aan de innerlijke tafel.
+4. **Ontmaskering van communicatiescripts (Transactionele Analyse):** Het doorzien van de *dramadriehoek* (Karpman) en automatische 'games', zodat mensen vanuit een autonome Volwassene-positie leren communiceren in plaats van vanuit reactieve kind- of ouderreflexen.
 
 ---
 
@@ -31,11 +32,18 @@ Therapie die werkelijk beklijft, moet voorbij het cognitieve praten gaan. We zij
    - De schaduwzijde als bondgenoot: de Verslaafde (die feilloos overbelasting signaleert) en het Beest (rauwe drift, erotiek en gezonde agressie).
    - De installatie van de Voedende Ouder (*Good Enough Parent*) en de Lege Stoel: de overstap van zelfverwijt naar dragende holding.
 
+3. [**De Transactionele Analyse (TA) en de Dramadriehoek**](../integrative-relationship-coaching/09-de-dramadriehoek-zelfdifferentiatie-en-de-w-van-wij.md)  
+   *Communicatiescripts, egoposities en de bevrijding naar autonomie:*
+   - De Transactionele Analyse van Eric Berne: communiceren vanuit Ouder, Volwassene en Kind (*games people play* versus echt contact).
+   - De Dramadriehoek van Stephen Karpman: de destructieve wisselwerking tussen Redder, Slachtoffer en Aanklager, zowel interpersoonlijk als intrapsychisch aan de interne tafel.
+   - De 3D-piramide van Autonomie: hoe het gezonde Volwassene-deel boven de dynamiek uitstijgt en bewuste keuzevrijheid herstelt.
+
 ---
 
 ## Verbindingen in de kennisbank
 
 - [Integrative Relationship Coaching](../integrative-relationship-coaching/README.md) - *Toepassing van de vier wegen in koppelcoaching en hechtingschoreografieën.*
+- [De Dramadriehoek, Zelfdifferentiatie en de 'W' van WIJ](../integrative-relationship-coaching/09-de-dramadriehoek-zelfdifferentiatie-en-de-w-van-wij.md) - *Transactionele Analyse, games vs. echt contact, de 3D-piramide van autonomie en de relationele 'W'.*
 - [Voorbij de praattherapie: waarom inzicht alleen niet heelt](../artikel-aanzetten/voorbij-de-praattherapie-de-vier-wegen-van-petzold.md) - *Publiek essay over somatische en relationele doorbraken voorbij intellectualisering.*
 - [De interne vergadertafel (artikel-aanzet)](../artikel-aanzetten/de-interne-vergadertafel.md) - *Publieke aanzet: wie zit er aan het stuur als ik het oneens ben met mezelf?*
 - [Emotionele voltooiing en interventies](../over-emoties/emotionele-voltooiing-en-interventies.md) - *Iets doen 'met' emoties in plaats van 'aan' emoties via Petzolds hermeneutische spiraal.*

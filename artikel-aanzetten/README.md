@@ -46,6 +46,9 @@
 13. [**Schaamte & seks: de emotieverdubbelaar en het tempo in dating**](schaamte-en-seks-de-emotieverdubbelaar-en-het-tempo-in-dating.md)  
     *Over de paradox van de 'schaamteloze' scene, gezonde schaamte als onderscheid met narcisme, het tempo in dating, consent als gunnen, makkelijke stopwoorden, en het onderscheid tussen pannenkoeken en eikels.*
 
+14. [**Manumissie en verantwoordelijkheid: over de-collaring, ontwenning en de moed tot echt contact**](manumissie-en-verantwoordelijkheid-bij-de-collaring.md)  
+    *Over het eervol beëindigen van een D/s-relatie, de neurobiologische ontwenning van regie en commando-seks, de lege troon van de Dominant, de valkuil van de dramadriehoek (Redder vs. Slachtoffer), en het verschil tussen manipulatieve games (plastic contact) en echt contact. (Zie ook de [FetLife samenvatting](manumissie-fet-samenvatting.md) en het actieve schrijfbestand [manumissie-en-verantwoordelijkheid-bij-de-collaring-01.md](manumissie-en-verantwoordelijkheid-bij-de-collaring-01.md)).*
+
 ---
 
 ## Werkwijze

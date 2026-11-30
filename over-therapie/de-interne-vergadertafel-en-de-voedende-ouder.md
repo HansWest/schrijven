@@ -81,7 +81,16 @@ Het woord *persoon* stamt af van het Latijnse *per-sonare*: "dat wat er doorheen
 
 Als mensen voor het eerst met dit beeld kennismaken, vragen ze vaak gretig naar een standaardlijstje: *"Wie zitten er dan allemaal aan mijn tafel?"* 
 
-Therapievormen zoals de Transactionele Analyse (TA) hanteren vaste schema's (het Vrije Kind, het Aangepaste Kind, de Kritische Ouder). Hoewel die categorieën vaak uiterst herkenbaar zijn, pas ik ervoor om mensen een blauwdruk op te dringen. Mensen hebben unieke levens geleefd, unieke wonden opgelopen en eigen overlevingsstrategieën ontwikkeld. Het doel van de vergadertafel is niet om een theoretisch model af te vinken, maar om je eigen unieke tafelgenoten te leren kennen en met hen aan de praat te raken.
+Therapievormen zoals de Transactionele Analyse (TA) van Eric Berne hanteren vaste schema's voor ego-posities (het Vrije Kind, het Aangepaste Kind, de Kritische Ouder, de Voedende Ouder en de Volwassene). Bovendien toont de TA met Stephen Karpmans **dramadriehoek** haarscherp hoe communicatie kan verzanden in destructieve 'games' tussen Redder, Slachtoffer en Aanklager. 
+
+Het fascinerende is dat die dramadriehoek niet alleen *buiten* ons tussen twee ruziënde mensen plaatsvindt, maar zich minstens zo vaak *binnenin* aan onze eigen vergadertafel afspeelt:
+- De innerlijke Criticus werpt zich op als de meedogenloze **Aanklager** (*"Je bent lui, je doet het ook nooit goed"*);
+- Het Gekwetste of Aangepaste Kind kruipt ineen als het wanhopige **Slachtoffer** (*"Ik kan er toch ook niks aan doen, waarom overkomt mij dit altijd"*);
+- En de Verslaafde of de Pleaser schuift aan als de valse **Redder** (*"Kom maar hier, neem nog een glas wijn of ga lekker bingewatchen, dan voel je die nare criticus even niet"*).
+
+Het resultaat is een vicieuze interne cirkel. Pas wanneer de **Voorzitter (de gezonde Volwassene)** en de **Voedende Ouder** de regie hernemen, stijgt de tafel uit boven het drama naar de top van de 3D-piramide: **Autonomie**. Dan stopt de interne burgeroorlog en ontstaat er kalmte aan tafel. (Zie voor de volledige uitwerking van dit model [09: De dramadriehoek, zelfdifferentiatie en de 'W' van WIJ](../integrative-relationship-coaching/09-de-dramadriehoek-zelfdifferentiatie-en-de-w-van-wij.md)).
+
+Hoewel die categorieën van de TA vaak uiterst herkenbaar zijn, pas ik ervoor om mensen een starre blauwdruk op te dringen. Mensen hebben unieke levens geleefd, unieke wonden opgelopen en eigen overlevingsstrategieën ontwikkeld. Het doel van de vergadertafel is niet om een theoretisch model af te vinken, maar om je eigen unieke tafelgenoten te leren kennen en met hen aan de praat te raken.
 
 Toch zijn er archetypische stoelen die we bij vrijwel iedereen aan tafel zien aanschuiven. Laten we die eens verkennen.
 

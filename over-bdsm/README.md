@@ -78,6 +78,9 @@ Om BDSM helder en veilig te navigeren - zowel persoonlijk als binnen coaching - 
 20. [**20: De heilzame werking van BDSM: veilige intensiteit, trauma en de ethiek van het rugzakje**](20-de-heilzame-werking-van-bdsm-veilige-intensiteit-en-autonomie.md)  
     *Waarom BDSM geen therapie is (hardlopen vs. running-therapie), rol-afstand en de stofzuiger-metafoor, harm reduction bij automutilatie ('automutilatie via de band'), belevingsactivatie (Petzold), tweeledige nazorg en het recht op volwassen lust voor mensen met een emotionele rugzak.*
 
+21. [**21: D/s-contracten, het protocol-handboek en rituelen: van grondwet naar dagelijkse bedding**](21-ds-contracten-protocollen-en-het-handboek.md)  
+    *De driedeling tussen Contract (Grondwet), Protocol (Handleiding) en Ritueel (Anker); de twee belevingswerelden (Dom-zorg vs. Sub-ontzorging); de paradox van protocol; de 3 intensiteitsversnellingen (Low, Medium, High Gears); oldskool ethische grondbeginselen (House of Spot); verantwoordelijkheden van de Dom en de Sub; het nood-protocol en de-collaring.*
+
 ---
 
 ## Dossiers en verdiepende stromingen

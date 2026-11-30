@@ -46,6 +46,9 @@ Binnen **Integrative Relationship Coaching (IRC)** combineer ik de existentiële
 8. [**Acht fundamentele relatieregels voor zelfbehoud en soevereiniteit**](08-acht-fundamentele-relatieregels-voor-zelfbehoud.md)  
    *Nuchtere gedragsregels om emotioneel over-investeren te stoppen, vage beloftes te ontmaskeren en je eigen grenzen te bewaken.*
 
+9. [**09: De dramadriehoek, zelfdifferentiatie en de 'W' van WIJ: van reactief drama naar emotionele autonomie**](09-de-dramadriehoek-zelfdifferentiatie-en-de-w-van-wij.md)  
+   *Karpmans dramadriehoek (Redder, Slachtoffer, Aanklager) en de 3D-piramide van autonomie; Murray Bowens zelfdifferentiatie en Gottmans minachting; de 4 gedragsprincipes van zelfwaarde; en de 'W' van WIJ ($Ik \times Relatie \times Jij = Wij$).*
+
 ---
 
 ## Verbindingen in de kennisbank

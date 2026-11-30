@@ -147,6 +147,7 @@ Welkom op mijn verzameling artikelen en columns over ASS, Kink, Seksualiteit en 
 *   [**18: Dating als Dominant: een aantrekkelijk profiel vanuit sub-perspectief**](over-bdsm/18-dating-als-dominant-het-aantrekkelijke-profiel-en-de-sub-blik.md)
 *   [**19: Oldskool BDSM-waarden, rituelen en gebruiken: wat bewaren we en wat laten we achter?**](over-bdsm/19-oldskool-bdsm-waarden-rituelen-en-gebruiken.md)
 *   [**20: De heilzame werking van BDSM: veilige intensiteit, trauma en de ethiek van het rugzakje**](over-bdsm/20-de-heilzame-werking-van-bdsm-veilige-intensiteit-en-autonomie.md)
+*   [**21: D/s-contracten, het protocol-handboek en rituelen: van grondwet naar dagelijkse bedding**](over-bdsm/21-ds-contracten-protocollen-en-het-handboek.md)
 *   [**Ranz-bondage (Ranzatsuna-ryū): rauwe bondage, dynamiek en ontferming**](over-bdsm/ranz-bondage-ranzatsuna-ryu/README.md)
     *   [Naar Ranz-bondage: veiligheid versus fantasie en de ontsnappingsroute](over-bdsm/ranz-bondage-ranzatsuna-ryu/naar-ranz-bondage.md)
 *   [**Cube of Consent (overzicht)**](cube-of-consent/README.md)
@@ -164,6 +165,7 @@ Welkom op mijn verzameling artikelen en columns over ASS, Kink, Seksualiteit en 
     *   [Relatiecoaching notities: communicatie, ruimte en verandering](integrative-relationship-coaching/relatie-coaching.md)
     *   [Oude liefde roest niet: de mythe ontmanteld](integrative-relationship-coaching/oude-liefde-roest-niet.md)
     *   [Acht fundamentele relatieregels voor zelfbehoud en soevereiniteit](integrative-relationship-coaching/08-acht-fundamentele-relatieregels-voor-zelfbehoud.md)
+    *   [09: De dramadriehoek, zelfdifferentiatie en de 'W' van WIJ](integrative-relationship-coaching/09-de-dramadriehoek-zelfdifferentiatie-en-de-w-van-wij.md)
     *   [**Conflicthantering in (poly)liefdesrelaties (dossier)**](integrative-relationship-coaching/over-conflicten/README.md)
         *   [01: Onderliggende ideeën en theorieën](integrative-relationship-coaching/over-conflicten/01-onderliggende-ideeen-en-theorieen.md)
         *   [02: Overwegingen bij polyliefdesrelaties](integrative-relationship-coaching/over-conflicten/02-overwegingen-bij-polyliefdesrelaties.md)
@@ -182,6 +184,7 @@ Welkom op mijn verzameling artikelen en columns over ASS, Kink, Seksualiteit en 
 *   [**Kennisbank therapie en egostates (overzicht)**](over-therapie/README.md)
     *   [**Grondslagen van integratieve therapie en coaching (Petzold)**](over-therapie/grondslagen-integratieve-therapie-en-coaching.md)
     *   [**De interne vergadertafel en het ontwikkelen van een voedende ouder**](over-therapie/de-interne-vergadertafel-en-de-voedende-ouder.md)
+    *   [**De Transactionele Analyse (TA) en de Dramadriehoek**](integrative-relationship-coaching/09-de-dramadriehoek-zelfdifferentiatie-en-de-w-van-wij.md)
 
 ---
 
@@ -280,6 +283,8 @@ Welkom op mijn verzameling artikelen en columns over ASS, Kink, Seksualiteit en 
     *   [Polariteit of polarisatie? (Man-vrouwpolariteit)](artikel-aanzetten/polariteit-of-polarisatie.md)
     *   [Geïsoleerd geoptimaliseerd: eenzaamheid, hyper-individualisme en de grenzencultuur](artikel-aanzetten/geisoleerd-geoptimaliseerd-eenzaamheid-en-de-grenzencultuur.md)
     *   [De hopeloosheid-paradox: rust versus de dood](artikel-aanzetten/de-hopeloosheid-paradox-rust-versus-de-dood.md)
+    *   [Schaamte & seks: de emotieverdubbelaar en het tempo in dating](artikel-aanzetten/schaamte-en-seks-de-emotieverdubbelaar-en-het-tempo-in-dating.md)
+    *   [Manumissie en verantwoordelijkheid: over de-collaring, ontwenning en de moed tot echt contact](artikel-aanzetten/manumissie-en-verantwoordelijkheid-bij-de-collaring.md)
 
 ---
 

@@ -73,7 +73,10 @@ Het autonome zenuwstelsel kent drie primaire evolutionaire lagen, die binnen BDS
    * Het lichaam schakelt terug naar immobiliteit, spierverslapping en endorfinevloed, maar zonder doodsangst.
    * *In S/M:* De diepe trance van cognitieve leegte (*Rust & ontlading*), fysieke uitputting na intense impact, of het somatische smelten na overstimulatie en *ruined orgasms*. De prefrontale cortex schakelt tijdelijk uit (*transient hypofrontality*).
 4. **De foutzone (Verlies van ventraal anker):**
-   * Zodra het ventrale gevoel van verbinding breekt, slaat sympathisch om in echte paniek en dorsaal in **traumatische shut-down / freeze**. Hier stopt BDSM en begint re-traumatisering.
+   * Zodra het ventrale gevoel van verbinding breekt, valt de veilige bedding weg en grijpen primitieve overlevingsresponsen in:
+     - **Freeze (Hybride mengtoestand):** Sympathisch gaspedaal + dorsale rem tegelijkertijd vol ingetrapt (*tonische immobiliteit*). De spieren staan strak, hartslag hoog, het hert in de koplampen. De sub verstijft en vindt het vaak doodeng of fysiek extreem moeilijk om bij het stopwoord te komen.
+     - **Dorsaal-vagale shut-down (Collaps):** Pure dorsale overname (*flaccide immobiliteit*). Spieren worden slap, bloeddruk en hartslag zakken, verdoving en dissociatie ("uitchecken"). Dit wordt door onervaren spelers soms gevaarlijk verward met een diepe trance.
+   * Hier stopt BDSM en begint hertraumatisering.
 
 ---
 

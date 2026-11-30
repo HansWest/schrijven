@@ -16,8 +16,8 @@ Wanneer je deze verschijningsvormen met een meer fysiologische blik bekijkt, val
 * **Frenzy:** De gejaagde tunnelvisie en dopamine-gedreven hunkering naar de volgende prikkel of het volgende commando;
 * **Flight:** Het spel met angst, achtervolging, zintuiglijke onthouding en de sensatie van 'geen kant meer op kunnen';
 * **Fight:** Het genieten van je eigen kracht in verzet, worstelen, bijten of fysiek tegenstribbelen;
-* **Freeze & Fawn:** Het roerloos stilvallen, het jezelf preventief wegcijferen en vol overgave doen wat de ander vraagt om harmonie te bewaren;
-* **Feign Death:** De diepe fysieke slapte, de algehele verdoving waarbij fysieke impact nauwelijks meer pijn doet, en de non-verbale shutdown.
+* **Freeze & Fawn:** Het roerloos stilvallen en jezelf preventief wegcijferen (in de Polyvagaaltheorie een hybride toestand: sympathisch gaspedaal en dorsale handrem tegelijkertijd vol ingetrapt, tonische immobiliteit);
+* **Feign Death (Dorsale Shut-down):** De pure dorsaal-vagale collaps en verdoving (flaccide immobiliteit), waarbij spieren slap worden, bloeddruk zakt en men dissocieert. Dit wordt door onervaren spelers soms gevaarlijk verward met een diepe trance.
 
 Het vermoeden krijgt steeds meer houvast dat wat we 'subspace' noemen, wellicht geen op zichzelf staande, magische staat is. Het zou heel goed een verzameling diep ingesleten hersenstam-instellingen kunnen zijn, die onder gecontroleerde omstandigheden worden aangesproken. En als dat zo is, ligt er voor een kink-aware coach ook een directe link naar trauma-reacties in het dagelijks leven.
 

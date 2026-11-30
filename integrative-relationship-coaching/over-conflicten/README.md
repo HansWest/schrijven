@@ -89,3 +89,9 @@ Het essay dat de verschuiving markeert van passieve harmonie naar actieve relati
 5. **Eerlijkheid zonder empathie is wreedheid; harmonie zonder eerlijkheid is verraad.**  
    Ik zoek niet naar steriele 'therapiespeak' waarin alle scherpe randjes zijn weggepoetst met klinische beleefdheid. Ik zoek naar de rauwe, feilbare menselijkheid waarin partners durven te modderen, te struikelen en oprecht sorry te zeggen.
 
+---
+
+## Verbindingen in de kennisbank
+
+- [09: De dramadriehoek, zelfdifferentiatie en de 'W' van WIJ](../09-de-dramadriehoek-zelfdifferentiatie-en-de-w-van-wij.md) - *De psychologie van Karpmans dramadriehoek, Bowens zelfdifferentiatie, Gottmans minachting en de 3D-piramide van autonomie.*
+

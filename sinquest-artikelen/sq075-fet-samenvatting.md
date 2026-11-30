@@ -23,3 +23,7 @@ Benieuwd naar het complete artikel met alle kaders, de dominantiedriehoek en ach
 👉 **Lees het volledige artikel:** [Gedachten bij SinQuest #075: Mannelijke dominantie](SQ075-mannelijke-dominantie.md)  
 🌐 **Online:** [KinkindeRelatie.nl](https://kinkinderelatie.nl)  
 🎙️ **Beluister de podcast op Spotify:** [SinQuest #075 - Mannelijke Dominantie](https://open.spotify.com/episode/2Ji9BdVBvoJCDrrM3Emyht?si=2df57308173f4659)  
+
+**App voor beginnende dominanten:** Je zou kunnen kijken of je iets hebt aan de [app die ik wel gebruik voor de steun van beginnende dominanten](https://hanswest.github.io/kink_aware_coach/feeding_my_d-s/feeding_my_dominance.htm) 
+
+---

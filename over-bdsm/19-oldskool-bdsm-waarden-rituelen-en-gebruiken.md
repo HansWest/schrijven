@@ -9,6 +9,8 @@
 
 In de hedendaagse kink- en BDSM-wereld hoor ik regelmatig een zekere nostalgie naar 'vroeger'. Mensen verzuchten dan dat BDSM vroeger tenminste nog ging over écht respect, strakke protocollen, toewijding en vakmanschap, terwijl het vandaag de dag verwaterd zou zijn tot een vluchtige Instagram-hobby of een avondje losgaan zonder inhoud.
 
+In de scene en de literatuur worden verschillende termen door elkaar gebruikt: men spreekt over **oldskool BDSM**, **old school BDSM** of zelfs **old school S/M**. Die laatste aanduiding is historisch het meest accuraat: vóórdat de overkoepelende parapluterm 'BDSM' in de jaren 90 breed ingang vond, sprak men in de leer- en SM-gemeenschappen simpelweg over *Leather/SM* of *S/M*.
+
 Die aantrekkingskracht van 'oldskool' begrijp ik heel goed. In een maatschappij waarin relaties steeds frictielozer, virtueler en vrijblijvender worden, zoekt het menselijk zenuwstelsel instinctief naar **bakens, gewicht en betekenis**. We verlangen naar kaders die groter voelen dan onze eigen dagelijkse willekeur.
 
 Maar als nuchter kink-aware coach en observant van de speelvloer waarschuw ik direct voor een romantiserende valkuil:
@@ -30,6 +32,8 @@ Wie serieus naar de geschiedenis van BDSM kijkt, moet een paar hardnekkige aanna
    De gedocumenteerde geschiedenis gaat onevenredig vaak over witte, homoseksuele mannen in de leer- en barsubcultuur van steden als San Francisco, Chicago en New York. Dat betekent allerminst dat vrouwen, heteroseksuele kinksters, trans personen en mensen van kleur er niet waren; ze hadden alleen vaak niet de maatschappelijke ruimte of de middelen om officiële clubs op te richten en archieven na te laten.
 3. **Traditie is geen vrijbrief:**  
    In mijn praktijk hoor ik soms dominante mannen roepen: *"Ja, maar volgens het oldskool protocol mag een sub hier niets over zeggen."* Dat noem ik geen traditie, dat noem ik ordinaire luiheid en manipulatie. Traditie mag nooit worden gebruikt als schild om consent te omzeilen of verantwoording te ontlopen.
+4. **Guy Baldwin en de valkuil van 'één-nul digitaal denken':**  
+   Zoals psychotherapeut en leather-pionier Guy Baldwin in zijn baanbrekende werk *Ties That Bind: The SM/Leather/Fetish Erotic Style* (1993) haarscherp analyseert, moeten we waken voor primitief, binaire 'één-nul digitaal denken' over de Old Guard. Velen denken vandaag dat de oude leertraditie een star wetboek was waarin alles zwart-wit vastlag. In werkelijkheid functioneerde de vroege leathercultuur veel meer als een **organische surrogaat-familie**: een hechte, overlevingsgerichte gemeenschap waarin mentorschap, broederschap en authenticiteit voorop stonden. Protocollen waren geen mechanische 'if-this-then-that' computerprogramma's, maar wat Baldwin omschrijft als *'ways of being'*: belichaamde houdingen van afstemming en diepe wederzijdse zorg. Wie meent dat oldskool draait om starre regeltjes zonder hart, begrijpt de oorsprong niet.
 
 ---
 
@@ -103,6 +107,8 @@ Waarom werken rituelen zo krachtig op het menselijk brein?
 ### De schaduwzijde: vorm zonder inhoud
 Een ritueel ontleent zijn waarde uitsluitend aan de **gezamenlijke betekenis** die twee mensen eraan geven. Zodra een protocol een kille dwangbuis wordt, of wanneer een dominant protocol eist om zijn eigen onzekerheid te maskeren, verwordt het tot een lege huls. Vorm op zichzelf is geen enkel bewijs van emotionele veiligheid.
 
+Voor een uitgewerkte analyse van hoe rituelen samenhangen met het operationele handboek en het contract, zie [21: D/s-contracten, het protocol-handboek en rituelen](21-ds-contracten-protocollen-en-het-handboek.md).
+
 ---
 
 ## 6. BDSM-contracten: praatinstrument, geen juridische wurgovereenkomst
@@ -118,13 +124,48 @@ Een ander veelbesproken oldskool instrument is het **BDSM-contract**: een schrif
 - **Geen juridische vrijbrief:** In het Nederlandse strafrecht kan een burger geen afstand doen van diens lichamelijke integriteit. Een contract waarin staat dat iemand 'alles met de ander mag doen' is juridisch volstrekt nietig en moreel waardeloos.
 - **Geen opheffing van consent:** Toestemming is een continu proces in het hier-en-nu. Een safeword of een intrekking van consent overschrijft op ieder moment elke letter van welk contract dan ook.
 
+Voor de volledige uitwerking van het contract als relationele grondwet versus het dynamische protocol-handboek (inclusief de drie intensiteitsversnellingen), zie [21: D/s-contracten, het protocol-handboek en rituelen: van grondwet naar dagelijkse bedding](21-ds-contracten-protocollen-en-het-handboek.md).
+
 ---
 
 ## 7. Ceremonieën en collaring: verbinding en de de-collaring
 
-Het omhangen van een permanente halsband (*collaring*) of een rozen ceremonie symboliseert de overgang naar een verdiepte fase van toewijding of eigenaarschap (*Total Power Exchange* of D/s).
+Het omhangen van een permanente halsband (*collaring*) symboliseert de overgang naar een verdiepte fase van toewijding of eigenaarschap (*Total Power Exchange* of D/s). Binnen de hedendaagse scene zie je naast de sobere, klassieke leather-collaring ook uitgebreidere vormen voorbijkomen, waarvan de **Rozenceremonie (*Ceremony of the Roses*)** de bekendste is.
 
-Zo'n ceremonie kan diep ontroerend en hechtend zijn, mits aan drie voorwaarden wordt voldaan:
+### De Rozenceremonie (*Ceremony of the Roses*): mythe versus realiteit
+Op internet en in sceneblogs wordt over de rozenceremonie geregeld met veel gewicht beweerd dat het ritueel *"steeped in symbolism and mystique that dates back for centuries"* is. Laten we daar nuchter over zijn: voor die eeuwenoude oorsprong is nergens enig historisch bewijs te vinden. Geen enkel historisch woordenboek, naslagwerk of BDSM-geschiedschrijving noemt het. 
+
+De feitelijke oorsprong is veel recenter:
+- De oudste vindbare bron is een pagina op een Britse leefstijlsite uit **februari 2008** (*The Ceremony of the Roses*);
+- In maart 2009 verwees een Amerikaanse blog over *collaring* er al naar;
+- In september 2016 verscheen de eerste zinsgetrouwe Nederlandse vertaling op BDSMforyou.nl, geschreven door Meesteres Moriah.
+
+De rozenceremonie is dus geen eeuwenoude geheimleer, maar een **modern 21e-eeuws scèneritueel in een romantisch-antiek jasje**. Dat maakt de betekenis voor de partners er niet minder om - rituelen ontlenen hun kracht aan wat ze in het hier-en-nu teweegbrengen tussen twee zenuwstelsels, niet aan een gefingeerde stamboom. Maar het zinnetje over de eeuwen is pure theatrale decoratie.
+
+### De setting, benodigdheden en het verloop
+Een rozenceremonie is een intiem, particulier overgangsritueel:
+- **De setting:** Altijd besloten, meestal in de vertrouwelijkheid van een huiskamer. Erbij aanwezig zijn uitsluitend het paar plus één of twee vertrouwde getuigen; **nooit openbaar** op een feest of commercieel evenement;
+- **Benodigdheden:** Twee rozen met doornen (een witte roos die nog niet helemaal open is voor de onderdanige; een rode roos die dat bijna wel is voor de Dominant), de halsband, kaarsen of een spiritusbrander, en ongeveer 2,5 meter lichte ketting;
+- **Het verloop in vaste stappen:**
+  1. De onderdanige houdt de witte roos vast, de Dominant de rode;
+  2. De Dominant haalt haar halsband af, trekt hem door de vlam en doet hem opnieuw om, met de belofte haar te beschermen en te leiden;
+  3. Met een doorn van zijn rode roos prikt hij in haar middelvinger en laat twee druppels bloed op de witte bloemblaadjes vallen; daarna prikt hij zijn eigen vinger en laat twee druppels bloed bovenop de hare vallen;
+  4. De vingers worden tegen elkaar gedrukt gehouden terwijl beiden hun eed uitspreken;
+  5. Een getuige haalt de lichte ketting snel door het vuur en wikkelt hem om het paar;
+  6. De rozen worden tegen elkaar gedrukt en uitgewisseld; de ketting gaat ingepakt in de kast;
+  7. De volgende ochtend worden de bloemblaadjes geplukt en bewaard in een doosje als tastbaar aandenken.
+- **De symboliek:** Het wit staat voor overgave die zich nog moet ontvouwen; het rood voor passie en leiderschap; de ketting voor beproevingen die het paar samen heeft doorstaan; en het gemengde bloed voor twee mensen van één vlees.
+
+### Het cruciale medische risico: *Blood-to-Blood Contact*
+Waar een halsband of ketting louter symbolisch is, is het bloedgedeelte dat pertinent **niet**:
+- Het prikken van vingers en het tegen elkaar drukken van bloedende wonden creëert daadwerkelijk **bloed-bloedcontact (*blood-to-blood contact*)**;
+- Dit brengt reële transmissierisico's met zich mee voor bloedoverdraagbare pathogenen (waaronder hepatitis B, hepatitis C en hiv);
+- In een verantwoorde coachings- en speelpraktijk benadruk ik altijd dat men hier niet lichtzinnig over mag romantiseren. Wie met bloed werkt, moet zich bewust zijn van de medische realiteit en de absolute noodzaak van voorafgaande gezondheidstesten.
+
+### Juridische status en de voorwaarden voor een gezond verbond
+Net als bij een gewone collaring heeft ook de rozenceremonie **juridisch geen enkele status**: toestemming (*consent*) blijft volgens het Nederlandse recht op ieder moment intrekbaar. Niemand kan bij wet iemands eigendom worden.
+
+Een ceremonie kan diep ontroerend en hechtend zijn, mits aan drie randvoorwaarden wordt voldaan:
 1. **Volledige vrijwilligheid:** Geen enkele druk van sociale status of scene-verwachtingen;
 2. **Heldere betekenis:** Beiden weten exact wat het symbool voor hen vertegenwoordigt;
 3. **Een waardige exit-route:** Net zoals er een ceremonie is om een band te bekrachtigen, moet er ruimte zijn voor de **de-collaring**: een respectvol ritueel om de band te verbreken wanneer de wegen scheiden, zonder wrok of vernedering (zie [09: Het verbreken van D/s](09-het-verbreken-van-ds-de-collaring-en-rouw.md)).
@@ -171,9 +212,11 @@ Om de rijkdom van oldskool BDSM praktisch bruikbaar te maken voor vandaag, hante
 - **BDSM History:** [Eras, figures, and how the subculture was built](https://bdsm-history.com/) & [Postwar leather scenes](https://bdsm-history.com/eras/postwar) - *Gedocumenteerde analyse van de naoorlogse subculturen en de relativering van latere 'Old Guard'-claims.*
 - **BDSM History:** [SSC and RACK: Two formulas and the argument between them](https://bdsm-history.com/topics/ssc-and-rack) - *De historische evolutie van risicobewustzijn en consent in de scene.*
 - **Leather Archives & Museum (Chicago):** [Archieven en historische onderzoekscollectie](https://leatherarchives.org/about/) - *Centrale historische collectie over leather, BDSM, fetish en gemeenschapsvorming.*
+- **Guy Baldwin (1993):** *Ties That Bind: The SM/Leather/Fetish Erotic Style*. Daedalus Publishing - *Grondlegger van Kink Aware Professionals; essays over de psychologische en relationele diepte van leather/SM, surrogaat-families en de deconstructie van Old Guard-mythen.*
 - **Wikipedia:** [Handkerchief code](https://en.wikipedia.org/wiki/Handkerchief_code) - *Overzicht van de ontstaansgeschiedenis, signaalfuncties en kleurencodes binnen gay male cruising.*
 - **Kennisbank Kink-Aware Coach (Hans West):**
   - [04: Dominantie hoeft niets te bewijzen (Rust & Betekenisvolle Protocollen)](04-dominantie-hoeft-niets-te-bewijzen.md)
   - [08: BDSM als co-creatie: de twee driehoeken en de twee O's](08-bdsm-als-cocreatie-de-twee-driehoeken.md)
   - [09: Het verbreken van D/s: de-collaring, rouw en herstructurering](09-het-verbreken-van-ds-de-collaring-en-rouw.md)
+  - [21: D/s-contracten, het protocol-handboek en rituelen: van grondwet naar dagelijkse bedding](21-ds-contracten-protocollen-en-het-handboek.md)
   - [Cube of Consent](../cube-of-consent/README.md)

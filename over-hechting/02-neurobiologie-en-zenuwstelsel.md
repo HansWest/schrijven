@@ -26,9 +26,29 @@ Bij hechtingsdreiging of existentiële leegte kan het autonome zenuwstelsel vers
 | **Flight (Vluchten - Naar Buiten of Naar Binnen)** | Rusteloosheid, sympathische vluchtdrang, dissociatie | **Buitenwereld:** Fysiek weglopen, contact abrupt verbreken, overmatig werken/sporten, verdoving in middelen (alcohol, drugs, binge-eten).<br>**Binnenwereld:** Zich mentaal terugtrekken in het eigen hoofd, dagdromen/fantasiewerelden, intellectualiseren om niets te hoeven voelen, emotioneel 'uitchecken'. |
 | **Flock (Kudde zoeken / Zwermen)** | Sociale paniek, honger naar getuigenis | In blinde paniek rondbellen naar vrienden, apps openen om willekeurige vreemden te ontmoeten ter afleiding van de leegte. |
 | **Fight (Vechten - De Kat op de Kast)** | Hoge sympathische defensieve agressie, angst | Niet per se constructieve boosheid, maar de reactie van een in het nauw gedreven kat die al op de kast is gevlucht: een ongerichte bol klauwen die puur veiligheid zoekt door alles op afstand te slaan. Typisch voor **afwijzend-vermijdende (DA)** of **angstig-vermijdende (FA)** hechtingsreacties: plotseling uithalen met kille sneren, jij-bakken of cynisme om te voorkomen dat iemand te dichtbij komt. |
-| **Freeze (Bevriezen - Vertrouwen op Schutkleuren)** | Alert stilvallen, actieve motorische remming (handrem erop) | Zoals een dier dat vertrouwt op zijn schutkleuren en roerloos stilzit terwijl de vijand vlakbij is. In relaties: jezelf muisstil houden, emoties bevriezen, 'opgaan in het behang' in de hoop niet opgemerkt te worden en dat de storm overwaait. |
+| **Freeze (Bevriezen - De Hybride Tonische Rem)** | Hybride toestand: sympathische mobilisatie (gaspedaal) + dorsale rem (handrem) gelijktijdig vol ingetrapt. Tonische immobiliteit, spierspanning, alert stilvallen. | Zoals een hert in de koplampen: het lichaam staat strak van de spanning, hartslag vaak hoog, ademhaling stokt, en het zenuwstelsel staat intern op scherp om elk moment weg te schieten als er een opening is. In relaties: jezelf muisstil houden, emoties bevriezen, 'opgaan in het behang' in acute spanning. |
 | **Fawn (Pleasen - De Sociale Schutkleur)** | Preventieve onderwerping, over-afstemming op macht | Fungerend als een **sociale schutkleur**: door preventieve submissie, vleien en overdreven inschikkelijkheid word je 'onschadelijk' en onzichtbaar voor degenen die macht zoeken in de groep of relatie. Je wist je eigen behoeften en grenzen om onder de radar van agressie of afwijzing te blijven. |
-| **Feign Death (Schijndood & Hopeloosheids-Depressie)** | Diepe dorsale collaps, analgesie, somatische lediging | Optredend bij het gevoel van **totale hopeloosheid** (alsof men al in de bek van het roofdier ligt). Zware depressieve apathie, pijn wel hebben maar er niet meer op reageren, status laten varen, verlies van eetlust (geen honger) en somatische reacties zoals angstige diarree (evolutionair: ballast lozen of oneetbaar/onaantrekkelijk worden voor het roofdier). |
+| **Feign Death / Dorsale Shut-down (Schijndood & Collaps)** | Pure dorsaal-vagale shut-down, hypo-arousal, flaccide immobiliteit, analgesie en dissociatie | Wanneer vechten, vluchten of bevriezen geen zin meer heeft: de sympathicus laat los, de dorsale vagus grijpt de absolute overhand. De spanning valt weg, spieren worden slap, hartslag en bloeddruk zakken, gevoelloosheid treedt op en men checkt mentaal uit ("buiten het lichaam zweven", totale hopeloosheid en apathie). |
+
+### 2.1 Het neurobiologische verschil tussen Freeze en Dorsale Shut-down (Stephen Porges)
+
+Binnen de Polyvagaaltheorie (van Stephen Porges) zit hier een wezenlijk en fascinerend neurobiologisch verschil tussen:
+
+#### 1. Wat is 'Freeze' in de Polyvagaaltheorie?
+Freeze is in de polyvagaaltheorie geen pure dorsale toestand, maar een **hybride / mengtoestand**:
+
+> **Freeze = Sympathische mobilisatie (gaspedaal) + Dorsale rem (handrem) tegelijkertijd vol ingetrapt.**
+
+- **Het lichaam:** Staat strak van de spanning (*tonische immobiliteit*). Denk aan een hert in de koplampen: de spieren zijn aangespannen, de hartslag is vaak hoog, de ademhaling stokt, en het zenuwstelsel staat intern op scherp om elk moment weg te schieten als er een opening is.
+- **In hechtingsdynamiek en relaties:** Iemand die in freeze raakt, verstijft, spant spieren aan, ervaart acute interne paniek maar kan de mond niet openen of fysiek bewegen om toenadering of afstand te nemen.
+
+#### 2. Wat is dan een 'Dorsaal-Vagale Shut-down' (Collapse / Faint)?
+Als de situatie zó overweldigend wordt dat ook vechten, vluchten of bevriezen geen zin meer heeft, laat het sympathische systeem los en grijpt de dorsale vagus de absolute overhand:
+
+> **Dorsale Shut-down = Pure immobilisatie, collaps, hypo-arousal en verdoving.**
+
+- **Het lichaam:** De spanning valt weg (*flaccide immobiliteit*). De hartslag daalt, de bloeddruk zakt, de spieren worden slap, er treedt gevoelloosheid op en de persoon dissocieert (mentaal uitchecken, gevoel van "buiten het lichaam zweven", verdoving van pijn en emotie).
+- **In hechtingsdynamiek en relaties:** Dit is het moment dat iemand emotioneel volkomen 'weg' raakt, apathisch wordt, niet meer reageert of flauwvalt. Dit treedt op bij het gevoel van totale hopeloosheid en overweldiging.
 
 ## Situatie, reactie en adem
 
