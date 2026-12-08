@@ -47,7 +47,7 @@ Een concrete gespreksopener (zoals: *"Als jij je prettig voelt bij een rustige, 
 
 ## 3. Wat een profiel direct degradeert (rode vlaggen)
 
-- **Insta-Dom gedrag:** Eisen dat iemand je vanaf het allereerste bericht met *"Sir"* of *"Meester"* aanspreekt, of direct om gehoorzaamheid vragen vóórdat er enig vertrouwen is opgebouwd;
+- **Insta-Dom gedrag:** Eisen dat iemand je vanaf het allereerste bericht met *"Sir"* of *"Meester"* aanspreekt, of direct om gehoorzaamheid vragen vóórdat er enig vertrouwen is opgebouwd. Dat iemand op FetLife *"sub"* achter de naam heeft staan, betekent immers niet dat je die persoon zomaar als *jouw* sub kunt behandelen (zie [06: Situationele versus relationele rolbeleving](06-deconstructie-van-bdsm-en-het-speelveld.md)).
 - **Het kille fetish-menu:** Een profiel dat louter een afvinklijst van fysieke handelingen is zonder persoonlijke stem of visie;
 - **Cynisme en klagen:** Zinnen vol frustratie over *"nep-subs"* of *"tijdverspillers"*. Cynisme verraadt onzekerheid en bitterheid, geen ontspannen dominantie.
 

@@ -31,6 +31,9 @@ Heling bestaat niet uit het forceren van een verandering bij de oorspronkelijke 
    - [02: Grenzen, Zelfbehoud & Co-Regulatie](partner-van-een-partner-met-trauma/02-grenzen-en-zelfbehoud-voor-de-partner.md)
    - [03: Het Trauma-Adrenaline Dilemma (Veilig vs. Spannend)](partner-van-een-partner-met-trauma/03-het-trauma-adrenaline-dilemma-veilig-versus-spannend.md)
 
+5. [**Macht, misbruik en het herstel van agency**](macht-misbruik-en-herstel-van-agency.md)  
+   *De valkuil van 'posttraumatische groei', misverstand versus misbruik, schuld terugleggen, mannelijk slachtofferschap en parentificatie, kleine stapjes en herhaling (250 keer naar de weg vragen), en BDSM/ageplay als mogelijke herovering van agency zonder alles kapot te therapeutiseren.*
+
 ---
 
 ## Verbindingen in de workspace

@@ -50,6 +50,14 @@ Als de situatie zó overweldigend wordt dat ook vechten, vluchten of bevriezen g
 - **Het lichaam:** De spanning valt weg (*flaccide immobiliteit*). De hartslag daalt, de bloeddruk zakt, de spieren worden slap, er treedt gevoelloosheid op en de persoon dissocieert (mentaal uitchecken, gevoel van "buiten het lichaam zweven", verdoving van pijn en emotie).
 - **In hechtingsdynamiek en relaties:** Dit is het moment dat iemand emotioneel volkomen 'weg' raakt, apathisch wordt, niet meer reageert of flauwvalt. Dit treedt op bij het gevoel van totale hopeloosheid en overweldiging.
 
+### 2.2 Vormen van Frenzy: het op hol geslagen SEEKING-systeem
+
+Frenzy beperkt zich niet tot hechtingspaniek. Mensen hebben - net als dieren - een **SEEKING-systeem** dat op hol kan slaan, zeker wanneer een prikkel zich opstapelt of door anderen wordt versterkt:
+
+- **FoodFrenzy:** Je ziet het bij haaien in een *food frenzy*, mogelijk vergelijkbaar met het alledaagse menselijke gegeven dat mensen vaak smakelijker en enthousiaster eten wanneer ze samen met anderen aan tafel zitten.
+- **FuckFrenzy:** Denk aan een bol met slangen die in één grote *fuck frenzy* met absolute focus alleen nog maar met de seks bezig zijn. In menselijk verband is dat vergelijkbaar met een orgie, waarin de gedeelde prikkel de seksuele focus enorm kan verhogen. Of misschien zelfs met porno kijken, waarin het mannelijke orgasme waarschijnlijk niet voor niets *"the money shot"* wordt genoemd: blijkbaar is het ook voor mannen fijn of opwindend om een andere man te zien klaarkomen, volledig los van homoseksualiteit.
+- **Hechtings-Frenzy:** Datzelfde op hol geslagen zoeksysteem verklaart waarom bij hechtingsdreiging of gemis die gejaagde tunnelvisie ontstaat, waarin alles draait om *nu* contact of bevestiging krijgen.
+
 ## Situatie, reactie en adem
 
 Ademhaling kan een aanwijzing zijn voor spanning of herstel, maar is geen betrouwbare manier om een F-reactie vast te stellen. Het patroon verschilt per persoon en wordt ook beïnvloed door beweging, gezondheid en omgeving. Zie de tabel daarom als observatiekader: adem niet bewust inhouden of forceren om een reactie te testen.
@@ -72,7 +80,7 @@ Een ademobservatie vertelt op zichzelf niet wat iemand nodig heeft. Vraag het zo
 Wanneer een relatie abrupt eindigt of iemand wordt verlaten, reageert het hechtingssysteem niet met louter verdriet, maar met een acute neurochemische schok. Onderzoek van onder meer neurowetenschapper Helen Fisher en psycholoog David Sbarra toont aan:
 
 - **Fysieke pijnnetwerken:** Het brein activeert dezelfde somatosensorische gebieden (zoals de dorsale anterieure cingulaire cortex) als bij fysieke verwonding. Afwijzing *doet* letterlijk fysiek pijn.
-- **Chemische ontwenning:** Het hechtingssysteem functioneert biochemisch vergelijkbaar met een verslaving (oxytocine en dopamine). Het plotselinge wegvallen van de hechtingsfiguur resulteert in acute ontwenningsverschijnselen: intense rusteloosheid, slapeloosheid, fysiologische leegte en dwangmatig zoekgedrag.
+- **Chemische ontwenning — en de omdraaiing met verslaving:** Het hechtingssysteem functioneert biochemisch vergelijkbaar met een verslaving (oxytocine en dopamine). Andersom bekeken triggeren verslavende middelen juist het evolutionair oudere **verliefdheidssysteem** in ons brein: je ziet het middel (of de persoon) positiever dan die werkelijk is, maakt het op een hongerige manier enorm belangrijk in je hoofd en wilt er actief naartoe bewegen (*zo gezien lijkt verliefdheid niet op verslaving, maar lijkt verslaving op verliefdheid*). Het plotselinge wegvallen van de hechtingsfiguur resulteert in acute ontwenningsverschijnselen: intense rusteloosheid, slapeloosheid, fysiologische leegte en dwangmatig zoekgedrag.
 - **Cognitieve dissonantie & zoekgedrag:** Zeker wanneer de breuk gepaard gaat met tegenstrijdige signalen ("ik hou van je, maar ik ga"), raakt de neocortex ontregeld. Het brein blijft krampachtig zoeken naar betekenis en verklaringen om de paradox op te lossen.
 - **De noodzaak van een contactstop:** In de hechtingspsychologie is aangetoond dat 'zoeken naar contact' de herstelfase aanzienlijk verlengt. Elke interactie, hoe klein ook, triggert opnieuw de dopamine-craving (Frenzy) en reset de ontwenning. Een strikte contactstop is daarom geen vijandigheid, maar noodzakelijke somatische isolatie om het zenuwstelsel te laten kalmeren.
 

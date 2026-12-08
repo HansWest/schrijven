@@ -73,3 +73,8 @@ Als je niet te veel tegelijk opstart, maak je het behapbaar voor jezelf. Je leer
 - **Kennisbank Kink-Aware Coach (Hans West):**
   - [Oldskool BDSM-waarden, rituelen en gebruiken](../over-bdsm/19-oldskool-bdsm-waarden-rituelen-en-gebruiken.md) - *Over rust, protocol en de ethiek van verantwoordelijk leiderschap.*
   - [BDSM als co-creatie: de twee driehoeken en de twee O's](../over-bdsm/08-bdsm-als-cocreatie-de-twee-driehoeken.md) - *Over ontferming versus overgave in het spel.*
+
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)*

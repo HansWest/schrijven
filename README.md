@@ -32,9 +32,11 @@ schrijven/
 ├── over-bdsm/                             # BDSM & Kink theorieën (Gateau-model, Techniek/Betekenis)
 ├── cube-of-consent/                       # Het 4D Cube of Consent-model & afstemmingsdiagnostiek
 ├── over-trauma/                           # Jeugdtrauma, het zwarte gat & kikkers en veren
+├── over-depressie/                        # Depressie, mesolimbische dopamine, motivatie & gedragsactivatie
 ├── over-emoties/                          # Emotieleer (Frijda & Panksepp), themadossiers & somatische voltooiing
 ├── over-relaties/                        # Relaties starten, verdiepen & beëindigen (breuk, rouw & verlaten worden)
 ├── over-polyamorie/                       # Relatievormen & ethische non-monogamie
+├── polyamorie-nl/                         # Artikelen & community-oproepen voor Polyamorie NL
 ├── over-mannelijkheid-en-vrouwelijkheid/   # Mannelijkheid, vrouwelijkheid & polariteit voorbij de cultuuroorlog
 │
 ├── integrative-relationship-coaching/     # Methodieken, protocollen & werkbladen

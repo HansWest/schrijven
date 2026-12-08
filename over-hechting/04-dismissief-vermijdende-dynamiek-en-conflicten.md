@@ -135,3 +135,14 @@ Drie verborgen valkuilen in de omgang met een ontwijkende partner:
 1. **Verwar chemie niet met emotionele beschikbaarheid:** Een spannende vonk compenseert nooit voor het chronische onvermogen om aanwezig te zijn wanneer het moeilijk wordt.
 2. **Conflictvermijding die overslaat in kille afwijzing:** Het zenuwstelsel van de vermijder ervaart elk meningsverschil als een existentiële aanval, waardoor een gewoon praktisch gesprek escaleert naar minachting of sneren.
 3. **De verdwijntruc is straf, geen emotieregulatie:** Ruimte nemen die uitmondt in twee dagen kille radiostilte is geen gezonde zelfregulatie, maar een relationele bestraffing (*stonewalling*). Een volwassen partner kan prima tien of twintig minuten nodig hebben om af te koelen, maar biedt daarbij altijd **hechtingsgeruststelling**: *"Ik ben nu te overprikkeld om helder na te denken en ga even een blokje om, maar onze verbinding is veilig en over een half uur ben ik terug om rustig verder te praten."*
+
+---
+
+## 8. Aanvulling: De 'defectiveness'-wond, ontbrekende conflictreparatie en state vs. trait
+
+*(Nieuwe aanvulling op basis van aantekeningen over dismissief-vermijdende hechting)*
+
+- **De *defectiveness*-wond (identiteitsschaamte):** Veel dismissief-vermijdende mensen dragen een diepe *defectiveness*-wond uit een jeugd met chronische kritiek en weggewuifde emoties. De geïnternaliseerde schaamte raakt niet het gedrag (*"wat je deed is slecht"*), maar de identiteit (*"er is iets mis met mij / ik ben slecht"*).
+- **Triggers en verloop:** Waargenomen kritiek en heftige emotionaliteit bij de ander prikkelen deze wond direct. Wie als kind geen emotionele afstemming kreeg, ervaart emoties van de ander als alarmsignaal dat er iets goed mis is. Eerst volgt soms verdediging, of zelfs *fawning* en snelle verontschuldigingen, maar het eindresultaat is deactivering: afsluiten en wegvluchten. Omdat ze hun eigen emoties moeilijk kunnen voelen en verwerken, raken ze snel overspoeld door die van de ander.
+- **Geen ervaring met conflictreparatie:** Dismissief-vermijdenden groeiden vaak op in huishoudens waar conflicten niet werden uitgepraat: bij een probleem verspreidde iedereen zich en deed daarna alsof er niets aan de hand was, zonder formele reparatie. In volwassen relaties weten ze daardoor vaak niet *hoe* je een conflict repareert — en ze denken vaak niet eens dat repareren normaal is. Hun grootste relationele verlangen is dan ook **amicabiliteit en lichtheid**: geen ruzie, geen kritiek, makkelijk en vredig.
+- **Oplosbaar (*state*, geen vaste *trait*):** Dit zijn geen onveranderlijke persoonlijkheidskenmerken, maar toestandspatronen (*state*-niveau) die specifiek geactiveerd worden rond intimiteit — en dankzij de flexibiliteit van het brein zijn ze te bewerken en te verzachten.

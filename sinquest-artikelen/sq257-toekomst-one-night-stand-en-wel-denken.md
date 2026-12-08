@@ -128,3 +128,8 @@ Het legt haarscherp bloot hoe diep de patriarchale statusangst nog in ons cultur
 - **Kennisbank Kink-Aware Coach (Hans West):**
   - [Cube of Consent](../cube-of-consent/README.md) - *Kader voor doorlopende afstemming en consent.*
   - [BDSM als co-creatie: de twee driehoeken en de twee O's](../over-bdsm/08-bdsm-als-cocreatie-de-twee-driehoeken.md) - *Over actieve overgave en ontferming.*
+
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)*

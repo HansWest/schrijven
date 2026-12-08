@@ -24,6 +24,11 @@
    - [Theoretisch fundament in Kennisbank](../over-bdsm/19-oldskool-bdsm-waarden-rituelen-en-gebruiken.md)  
    - [Google Apps Script generator](oldskool-bdsm/create-google-slides.gs)
 
+4. [**ASS-online: Autisme, Energiebalans & Ontmaskeren**](ASS-online/README.md)  
+   *Modulaire online begeleidingsreeks (6 bijeenkomsten op loopnummer `01-` t/m `06-`, eenvoudig uitbreidbaar) met per bijeenkomst een prikkelarm PowerPoint-voorstel, werkblad en concreet huiswerk voor volwassenen met autisme én partners/naasten.*  
+   - [Overzicht, spelregels en inhoudsopgave](ASS-online/README.md)  
+   - [Kennisbankkoppeling `over-autisme/`](../over-autisme/README.md)
+
 ---
 
 ## Werkwijze

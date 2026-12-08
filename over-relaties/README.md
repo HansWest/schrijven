@@ -36,8 +36,9 @@ De artikelen over relatiebreuken richten zich op wat het einde van een relatie b
    *Wat er gebeurt wanneer de verbinding verbreekt: de neurobiologie van afwijzing, de paradox van zachte afwijzingen ("dankbaarheid"), het duaal procesmodel van rouw, de dynamiek van boosheid en verdriet, en het herwinnen van waardigheid.*
    - [01: Verlaten worden: neurobiologie, rouw en waardigheid](over-relaties-beeindigen/01-verlaten-worden-en-relatiebreuk.md)
 
-3. [**Relaties starten en daten (`over-relaties-starten/`)**](over-relaties-starten/)  
+3. [**Relaties starten en daten (`over-relaties-starten/`)**](over-relaties-starten/README.md)  
    *De contour van het gemis zichtbaar maken, daten zonder oude wonden op te zadelen aan een nieuwe partner, en helderheid over wederzijds verlangen.*
+   - [01: Tien waarheden over aantrekking en zelfrespect](over-relaties-starten/01-tien-waarheden-over-aantrekking-en-zelfrespect.md)
 
 ---
 

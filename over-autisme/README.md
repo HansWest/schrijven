@@ -45,6 +45,7 @@
 *Waarom er zoveel kinksters zitten in de ASS-hoek: houvast van expliciete kaders, checklists, safewords en sensorische afstemming.*
 - [01: Waarom kink en ASS elkaar vinden](over-sex-met-ass/01-waarom-kink-en-ass-elkaar-vinden.md)
 - [02: Valkuilen en praktijktips voor intimiteit met ASS](over-sex-met-ass/02-valkuilen-en-tips-voor-intimiteit.md)
+- [03: Prikkelverwerking, het 'masker-ja' en alexithymie in kink](over-sex-met-ass/03-prikkelverwerking-masker-ja-en-alexithymie-in-kink.md)
 
 ### 8. [Online sessies (`online-sessies/`)](online-sessies/README.md)
 *Kant-en-klare draaiboeken voor prikkelarme groepssessies via videoverbinding.*

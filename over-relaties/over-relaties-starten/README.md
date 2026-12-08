@@ -18,7 +18,14 @@ Gezonde relationele opbouw vraagt om een ander tempo:
 
 ## Diepgaande artikelen en praktijkgidsen
 
-Voor de concrete psychologie en gedragsmodellen van het daten verwijs ik naar de uitgewerkte dossiers in **Integrative Relationship Coaching (IRC)**:
+### In dit dossier
+
+1. [**01: Tien waarheden over aantrekking en zelfrespect**](01-tien-waarheden-over-aantrekking-en-zelfrespect.md)  
+   *Waarom aantrekking niet maakbaar is, waarom aanpassen en te veel inspanning te vroeg juist druk geven, en hoe zelfrespect en eigen ontwikkeling het fundament vormen.*
+
+### Praktijkgidsen in Integrative Relationship Coaching (IRC)
+
+Voor de concrete psychologie en gedragsmodellen van het daten verwijs ik daarnaast naar de uitgewerkte dossiers in **Integrative Relationship Coaching (IRC)**:
 
 1. [**01: Tempo, hechting en het schaamte-kompas in dating**](../../integrative-relationship-coaching/over-daten/01-tempo-hechting-en-het-schaamte-kompas.md)  
    *Waarom te snel gaan intimiteit vermoordt, hoe het autonome zenuwstelsel reageert op de drempels van ontmoeting, en hoe gezonde schaamte fungeert als veiligheidsgordel.*

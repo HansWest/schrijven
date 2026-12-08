@@ -17,6 +17,15 @@ Je hoeft niet te voldoen aan een reeks gephotoshopte reclame-idealen. Het gaat i
 ### Self-care voor twee
 Bovendien zie ik dat BDSM de motivatie voor zelfzorg (*self-care*) aanzienlijk kan vergroten. Je zorgt niet alleen goed voor je lijf voor jezelf, maar ook voor jouw speelpartner. Een onderdanige die zorgt voor voldoende slaap, goede hydratatie en gezonde voeding voorafgaand aan een zware sessie, doet dat vanuit toewijding aan het gezamenlijke spel. En een dominant die nuchter, uitgerust en gecentreerd aan het spel begint, eert daarmee de verantwoordelijkheid over de ander.
 
+### Grenzen en kwetsbaarheid leren kennen in de praktijk
+Juist door bewust met grenzen en overgave te spelen, bouw je tastbare zelfkennis op die ook buiten het spel doorwerkt:
+- **Grenzen opzoeken maakt ze zichtbaar:** Door in een afgestemde omgeving je grenzen actief op te zoeken, weet je veel beter waar ze werkelijk liggen - in plaats van er pas achter te komen wanneer iemand er onverwacht overheen dendert.
+- **Kwetsbaarheid in overgave (h)erkennen:** Door je kwetsbaarheid in overgave te onderzoeken, leer je hoe dat in je lijf voelt en kun je kwetsbaarheid veel eerder bij jezelf herkennen en erkennen.
+- **Relateren vanuit invoelendheid:** Juist doordat je je eigen grenzen en kwetsbaarheid van binnenuit kent, helpt dat ook om in het dagelijks leven vanuit grotere invoelendheid met andere mensen te relateren.
+- **Krachtig én aantrekkelijk (en je daarin veiliger voelen):** Zeker - misschien nog wel meer in een vrouwelijke rol dan in een mannelijke - kun je ervaren dat je tegelijkertijd *krachtig* én *sexy/aantrekkelijk* kunt zijn, en je in die rol zelfs veiliger kunt voelen dan voordat je daarmee speelde.
+- **Grotere rolflexibiliteit:** Omdat BDSM in de kern een spel is met rollen, helpt het om je eigen rolflexibiliteit te vergroten - je merkt dat je niet vastzit aan één manier van zijn, maar kunt schakelen tussen verschillende kanten van jezelf.
+- **Vaste rituelen als 'kanariepietjes' voor de relatie:** Wanneer ik merk dat ik een vast ritueel of afspraak in de BDSM-relatie ineens niet meer kan of wil uitvoeren zoals we gewend zijn, zegt dat vaak vroeg iets over de onderliggende **cake-relatie** (zie [Het Gateau-model](01-het-gateau-model-relatielagen.md)). Zo fungeert een ritueel als een vroeg waarschuwingssignaal dat er iets op de onderlaag aandacht vraagt.
+
 ### Mindfulness en executieve rust: 'heel effe niks'
 BDSM werkt in de praktijk als een van de meest effectieve vormen van mindfulness:
 - **Voor de onderdanige:** Vastliggen in touwen of simpelweg niet meer hoeven nadenken over wat je moet doen omdat de ander voor jou beslist. De denkende neocortex, die de hele dag piekert, plant en overweegt, schakelt tijdelijk terug (*transiënte hypofrontaliteit*). Je hoeft even helemaal *niets*.
@@ -226,16 +235,17 @@ Wanneer een beginner in een relatie terechtkomt met een dominante eikel die de n
 
 Juist **daarom** zijn openbare munches, community-bijeenkomsten en workshops van onschatbare waarde: om eigen, onafhankelijke contacten op te doen en ervaringen te spiegelen. En wanneer je een beklemmend onderbuikgevoel hebt over jouw dynamiek, is het raadzaam om dat gevoel voor te leggen aan een onafhankelijke coach of therapeut.
 
-### Het slingshot-effect en de binge-purge cyclus van de kast
-Wie te lang in de kast blijft terwijl de fantasieën steeds extremer worden (gevoed door porno en ongereguleerd door de realiteit), spant het elastiek van een katapult (*de slingshot*) steeds strakker aan. 
+### Het slingshot-effect en de binge-purge cirkel van de kast
 
-Als diegene vervolgens plotseling uit de kast breekt, gebeurt dat vaak met zo'n overweldigende vaart dat er ongelukken gebeuren:
-1. Men stort zich halsoverkop in contact met spannende figuren die niet goed getoetst zijn en grensoverschrijdend blijken.
-2. Na de pijnlijke grensoverschrijding duikt men vol schaamte en schrik weer diep terug de kast in: *"Dit nooit meer!"* (*purge*).
-3. In de kast loopt de seksuele en emotionele druk echter al snel weer op tot de volgende uitbarsting (*binge*).
-4. Zo ontstaat een slopend patroon waarin overspoeling en krampachtige onthouding elkaar blijven afwisselen zonder dat er een rustig evenwicht ontstaat. 
+> Een fetish leeft in je: spullen kun je in de container gooien, maar een verlangen niet.
 
-Een nuchtere gemeenschap, laagdrempelige munches en een veilige gespreksomgeving halen de spanning van de katapult af.
+Wie te lang in de kast blijft terwijl de fantasieën steeds extremer worden (gevoed door porno en ongereguleerd door de realiteit), spant het elastiek van de katapult (*de slingshot*) steeds strakker aan. Zodra de emmer overloopt en je loslaat, vlieg je met zo'n overweldigende vaart uit de kast dat er ongelukken gebeuren:
+1. **De binge:** Grote honger maakt roekeloos. In plaats van rustig af te tasten, stort je je halsoverkop in contacten met spannende figuren die niet goed getoetst zijn en grensoverschrijdend blijken.
+2. **De purge:** Die ervaring geeft pijn, spijt, schaamte... en angst voor de toekomst. Vanuit schrik en kwetsbaarheid gooi je alle spullen weg, wis je profielen en duik je terug de kast in: *"Dit nooit meer!"*
+3. **De stille drukopbouw:** Omdat een fetish in je leeft en je die niet met een vuilniszak weggooit (hooguit kunt laten uitdoven), loopt de druk van binnen in stilte weer op. Soms al na weken, en als de schrik groot genoeg was soms pas na jaren - of na een periode van depressie door langdurige zelfontkenning.
+4. **De herhaling:** Uiteindelijk vlieg je opnieuw met dezelfde lading te hard uit de kast, met vergelijkbare gevolgen.
+
+**Gedoseerd erkennen** - ondersteund door een nuchtere gemeenschap, laagdrempelige munches en een veilige gespreksomgeving - haalt de druk geleidelijker van de ketel, zodat je weer keuzes kunt maken met je gezonde verstand erbij. *(Zie ook [De Kink-GPS (Deel 11)](11-de-kink-gps-gezond-verlangen-versus-obsessie.md) voor de volledige uitwerking van de binge-purge cirkel.)*
 
 ### Nazorg als vakmanschap: biologische aftercare versus relationele debriefing
 Nazorg is geen optioneel toetje dat je erbij doet als er toevallig nog wat tijd over is; het is een verplicht, integraal onderdeel van het ambacht dat je vooraf met elkaar afspreekt. We onderscheiden hierin twee wezenlijke componenten:

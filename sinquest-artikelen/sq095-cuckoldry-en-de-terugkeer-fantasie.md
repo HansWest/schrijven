@@ -5,8 +5,10 @@
 
 Met enige regelmaat ben ik te horen op podcasts van Dirk: de SinQuest-podcast. Meestal zeg ik wel ongeveer wat ik wil zeggen ;-) Maar soms luister ik het terug en denk ik: *"dat was volgens mij niet **helemaal** duidelijk..."* Daarvoor zijn deze aanvullingen.
 
-SinQuest - Afl. 95 - Cuckolding sex
-We hebben het gehad over "Cuckolding", over vragen als: Waarom is het leuk? Of waarom is het dus niet meer leuk? Een klein maar fijne podcast over een redelijk breed onderwerp: het spelen met grenzen, met jaloezie van de ander, of van jezelf.
+SinQuest - Afl. 95 - Cuckolding sex  
+https://open.spotify.com/episode/0rxdxlN3kOpouTvdOWUmV4?si=02099af879424eb5
+
+We hebben het gehad over "Cuckolding", over vragen als: Waarom is het leuk? Of waarom is het dus niet meer leuk? Hoe hou je cuckolding menselijk? Een klein maar fijne podcast over een redelijk breed onderwerp: het spelen met grenzen, met jaloezie van de ander, of van jezelf.
 Ik denk dat dit een mooie podcast is voor beginners. Ook al zitten er hier 6 *ervaren* BDSM-ers bij elkaar, het gaat juist heel erg over de dingen die zij onderweg geleerd hebben en de fouten die zij zelf (of vrienden en vriendinnen) *eerder* hebben gemaakt.  
 Ja, ik haal wel een heftig voorbeeld aan, maar *suïcide* is helaas nou eenmaal iets dat gebeurt. En als we in ieder geval zin kunnen geven aan haar leed, dan is het een heel klein beetje minder zinloos geweest.
 
@@ -24,13 +26,13 @@ In gesprekken met stellen en mannen die deze dynamiek verkennen, zie ik vaak een
 
 ## 2. Emotioneel masochisme en de 'terugkeer-fantasie'
 
-Cuckoldry (en de vrouwelijke tegenhanger, cuckquean) is in wezen een vorm van **emotioneel masochisme**. Het draait om de hunkering die bewust niet direct vervuld wordt, om jaloezie die wordt omgesmeed tot opwinding.
+Cuckoldry (en de vrouwelijke tegenhanger, *cuckquean* - spreek het laatste stukje uit als *pedestr**ean*** en niet als *cuck**queen***, een rol die reuzenspannend kan zijn voor de Dom-kant en daarmee voor de sub-kant) is in wezen een vorm van **emotioneel masochisme**. Het draait om de hunkering die bewust niet direct vervuld wordt, om jaloezie die wordt omgesmeed tot opwinding.
 
 Jouw partner een ander zien neuken kan de erotische aantrekkelijkheid van die partner opeens enorm vergroten. Je ziet haar of hem begeerd worden door een ander, wat een krachtige hormonale en psychologische herwaardering teweegbrengt.
 
 Onder de opwinding van vernedering, voyeurisme of de taboedoorbreking van jaloezie, onder het voyeurisme van 'het te zien', met het exhibitionisme om 'het te *laten* zien', daaronder ligt bijna altijd één krachtig anker: **de 'hij/zij komt altijd bij mij terug'-fantasie.** De compersie om je partner die perverse kick te gunnen. Het idee dat jouw partner de wereld in mag trekken, aangeraakt mag worden door een ander, en vervolgens met rode wangen en vol verhalen weer in jouw armen kruipt, geeft een enorme kick van bevestiging. 'Hot-wifing' of 'uithoeren' fluistert onderliggend: *"Hij mag haar lichaam hebben gehad voor een paar uur, maar haar loyaliteit ligt bij mij."*
 
-Onder die perversie ligt soms een *romantiek* verscholen die mensen vaak niet herkennen: ik mag er op vertrouwen dat iemand zijn uiterste best doet om bij mij terug te keren. Op een grappige manier kan iemand door 5 of 10 mensen 'genomen' zijn, maar onderliggend monogaam 'van jou' zijn.
+Onder die perversie ligt soms een *romantiek* verscholen die mensen vaak niet herkennen: ik mag er op vertrouwen dat iemand zijn uiterste best doet om bij mij terug te keren. Op een grappige manier kan iemand door 5 of 10 mensen 'genomen' zijn, maar onderliggend monogaam 'van jou' zijn. Ook dingen als *partner sharing*, *wife-sharing* of 'uithoeren' kunnen daarom heel leuk zijn om samen te beleven - zeker dat *"dunnetjes overdoen"* waar ik het in de podcast over had, of het plezier van de *'terugneemseks'*.
 
 ---
 
@@ -50,11 +52,17 @@ En dan?
 
 Op dat moment ontbreekt het lustvolle element van gezonde erotische pijn. Er is geen opgetogen gevoel van: *"Wat was dit een intense, lekkere emotionele pijn"* of *"Wat fijn dat ik mijn partner op deze manier kon laten genieten van mijn overgave"*. In plaats daarvan ontmoet je een rauwe hechtingswond. Zeker wanneer er middelen in het spel zijn (zoals pillen/xtc of chemseks), kunnen grenzen plotseling zo ver verdoven dat je pas achteraf merkt dat je ver over je eigen grenzen bent heengegaan.
 
+Daarom moet ik ook even tegensturen op wat Dirk in één moeite door noemt wanneer hij lichamelijke pijn tegenover emotionele pijn zet die onderhuids gaat rotten en slecht uitpakt. Het eerste (fysieke en emotionele pijn *met consent*) valt natuurlijk onder BDSM. Dat tweede (emotionele pijn die onderhuids je levenskwaliteit molt) gebeurt soms helaas ook in het kader van BDSM, maar is vaak vooral een ongelukkig doorgesproken verhaal of misbruik zonder consent.
+
+Vandaar dat ik regelmatig zeg dat niet alleen *aftercare*, maar ook **debriefing** als aparte fase in een sessie zou mogen worden opgenomen. Daarin kun je bespreken wat voor jou op de lange termijn waarde toevoegt en wat je levenskwaliteit kost. Natuurlijk kun je blunderen - soms met de zweep, soms met de tepelklemmen - maar je kunt net zo goed blunderen met je woordkeuze bij vernedering. Dat je iemand *"mijn varkentje"* noemt, is misschien helemaal oké; maar iemand *"jouw klein vet varken"* noemen, kan net vol tegen het zere been van de slanke lijn zijn.
+
+En bij cuckolding is die emotionele pijn iets dat je voor je partner wilt doorstaan, of iets dat je uit emotioneel masochisme wilt meemaken. Dat het een spannend idee leek als fap-fantasie betekent nog niet automatisch dat je het in de praktijk ook een plek kunt geven als je partner voor jouw ogen met een ander neukt. Dat de dominante partner geniet van jouw pijn is emotioneel sadisme - mits met consent is daar weinig mis mee. Maar zodra jouw partner intens geniet van pijn die jij eigenlijk niet kunt integreren en die jouw levenskwaliteit ondermijnt, dan zou ik dat niet graag onder BDSM schuiven.
+
 ---
 
 ## 4. Knopjes in je hoofd: het perspectief bepaalt de lading
 
-De knoppen waar je aan draait, zijn in werkelijkheid knoppen in je hoofd. In mijn praktijk zie ik situaties waarin twee partners naar exact dezelfde seksuele situatie keken, maar ieder een totaal ander intern verhaal beleefden:
+De knoppen waar je aan draait, zijn in werkelijkheid knoppen in je hoofd waarmee je kunt spelen om dingen in het echt leuk te maken - of gewoon veilig in je eigen fantasie. In mijn praktijk zie ik situaties waarin twee partners naar exact dezelfde seksuele situatie keken, maar ieder een totaal ander intern verhaal beleefden:
 - De één beleefde het vanuit een gangbang-achtige bril: gericht op overvloed, fysieke geilheid en lust;
 - De ander beleefde het vanuit een cuckold-bril: gericht op exclusiviteit, emotionele overgave, vernedering en hechtingspijn.
 
@@ -63,6 +71,10 @@ Daarom is de cruciale vraag die ik mensen altijd voorleg:
 
 Het antwoord op die vraag bepaalt het verschil tussen een erotisch spel dat voedt, of een dynamiek die jouw zenuwstelsel beschadigt.
 
+### Jaloezie en de koffertjes-metafoor
+
+In dit verband is jaloezie natuurlijk een centraal thema, en het is belangrijk om te snappen dat de emotie **'jaloezie'** niet één ding is. Hier kom ik graag weer met de **koffertjes-metafoor**: het *gevoel* van een emotie (de koffer) heeft een *handvat* nodig (het label, het woord) om het goed te kunnen hanteren. Gevoelens zonder woorden zijn lastig vast te pakken. Voor jaloezie geldt bovendien dat het waarschijnlijk een grote koffer is met daarin een heel stel kleinere koffertjes, ieder met hun eigen handvat (zoals angst om vervangen te worden, onzekerheid, vergelijken, buitengesloten voelen of schaarste). Juist die kleinere koffertjes duidelijk krijgen voor jezelf is cruciaal als je grip wilt krijgen op die grote koffer met het label *jaloezie*.
+
 ---
 
 ## 5. Monogamie als verdoving voor hechtingsangst
@@ -70,7 +82,7 @@ Het antwoord op die vraag bepaalt het verschil tussen een erotisch spel dat voed
 Die behoefte aan waterdichte garantie is overigens niet uniek voor cuckolds; het is het fundament onder een groot deel van de traditionele monogamie.
 Let maar eens op hoe veel mensen over hun relatie praten: *"Ik hoef niet meer bang te zijn dat jij me verlaat, want wij hebben immers een monogame relatie."*
 
-We gebruiken het relationele contract dan niet als een bedding om elkaar te ontmoeten, maar als een **emotioneel verdovingsmiddel tegen existentiële angst**. We bouwen een hekwerk van afspraken, trouwbeloftes en sociale verwachtingen, in de hoop dat we de onderliggende angst voor afwijzing, eenzaamheid of verlies nooit hoeven te voelen.
+We gebruiken het relationele contract dan niet als een bedding om elkaar te ontmoeten, maar als een **emotioneel verdovingsmiddel tegen existentiële angst**. We bouwen een hekwerk van afspraken, trouwbeloftes en sociale verwachtingen, in de hoop dat we de onderliggende angst voor afwijzing, eenzaamheid of verlies nooit hoeven te voelen (ook al weten we wel dat ongeveer de helft van de huwelijken in een echtscheiding uitmondt, en we voor een aanzienlijk deel van die andere 50% toch ook niet graag onze hand in het vuur zouden steken).
 
 Maar een relatie is geen verzekeringspolis. De harde realiteit van het leven is dat niemand van jou is. Je bezit jouw partner niet. Zodra je een relatie gebruikt om jezelf te vrijwaren van angst, sluipt de verstikking erin:
 - Je gaat elkaars vrijheid inperken;
@@ -108,15 +120,17 @@ Wanneer een relatie niet langer dient als defensief schild tegen de buitenwereld
 **Integratie** als basis voor therapie is een belangrijk aspect van integratieve therapie.  
 Hilarion Petzold is een Duitse psycholoog en psychotherapeut, vooral bekend als de grondlegger van de [Integratieve Therapie](https://de.wikipedia.org/wiki/Hilarion_Petzold). Zijn naam is nauw verbonden met de Vrije Universiteit (VU) in Amsterdam, waar hij jarenlang als professor aan verbonden was (van 1979 tot 2004 hoogleraar psychologie, klinische bewegingstherapie en psychomotoriek aan de Vrije Universiteit Amsterdam; ook na zijn emeritaat bleef hij aan de VU verbonden als emeritus hoogleraar). Hij wordt beschouwd als een pionier op het gebied van onder andere drogentherapie (verslavingsbehandeling), gerontotherapie (ouderengeneeskunde) en creatieve therapieën en natuurtherapieën binnen de psychotherapie.
 
+
+Relateren is een **werk**woord. Doe kleine stapjes en ontdek wat bij jullie past!
+
+[Hans West](https://kinkawarecoach.com)
+
 ---
 
 ## Literatuur- en bronverwijzingen
 
-- **SinQuest Podcast (Hans West, Miss V & Dirk):** SinQuest #95: *Cuckoldry en relationele veiligheid* (te beluisteren via de [SinQuest hoofdpagina op Spotify](https://open.spotify.com/show/4EnS1R8Lxw8yMrOI6fe42p)).
+- **SinQuest Podcast (Hans West, Miss V & Dirk):** SinQuest #95: *Cuckoldry en relationele veiligheid* (te beluisteren via [Spotify](https://open.spotify.com/episode/0rxdxlN3kOpouTvdOWUmV4?si=02099af879424eb5)).
 - **Perel, E. (2006).** *Mating in Captivity: Unlocking Erotic Intelligence*. New York: HarperCollins. [Auteurswebsite Esther Perel](https://www.estherperel.com/mating-in-captivity)
-- **Kennisbank Kink-Aware Coach (Hans West):**
-  - [De erotische paradox en het mysterie van verlangen](../over-relaties/relatietheorieen/04-de-erotische-paradox-en-het-mysterie-van-verlangen.md) - *Over de spanning tussen geborgenheid en avontuur.*
-  - [Het tweelagenmodel in relatiedynamieken](../over-relaties/relatietheorieen/01-het-tweelagenmodel-in-relatiedynamieken.md) - *Over hechtingsbehoeften van het Zelf en beheersingsdrang van het Ik.*
-  - [Schuld, Beschuldiging, Schaamte en Openheid in de relatie](https://kinkinderelatie.com/2023/04/07/schuld-beschuldiging-schaamte-en-openheid-in-de-relatie/)
-  - [SinQuest #155 - Naar aanleiding van 2 best heftige podcasts (01)](https://kinkinderelatie.com/2025/02/22/naar-aanleiding-van-2-best-heftige-podcasts-01/)
-  - [Sprankel vs. Schrompel (in jullie relatie)](https://kinkinderelatie.com/2021/11/08/sprankel-vs-schrompel-in-jullie-relatie/)
+-
+*[Dit is een lijstje van de SinQuest Podcast waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)* 
+"

@@ -5,7 +5,7 @@
 
 Hoe loop je in je leven tegen een fetish aan? Soms weet je het al van kindsbeen af, maar minstens zo vaak ontdek je het pas gaandeweg via een partner of op latere leeftijd. In de podcastaflevering zei ik dat er twee manieren zijn... om er vervolgens drie te noemen. 
 
-In mijn artikel naar aanleiding van **SinQuest aflevering 266** (met Dirk en Miss V) werk ik die verschillende ontdekkingsroutes en de historische context nuchter uit:
+In mijn artikel naar aanleiding van **SinQuest aflevering 266** werk ik die verschillende ontdekkingsroutes en de historische context nuchter uit:
 
 - ***In* jezelf versus *via* de ander:** Ontdek je een fetish puur autonoom uit jezelf in die 'grote boze buitenwereld', of loop je ertegenaan via een partner (een vanilla partner of een date)? Dat zijn de twee polen.
 - **De route van het gunnen (de 'Maybe' die groeit):** Je partner heeft een specifieke voorkeur. Het staat je zelf niet echt tegen, maar het is typisch een 'maybe'. Je doet het in eerste instantie omdat je het de ander van harte gunt en geniet van diens opwinding. Maar door de ontspannen bedding en de herhaling kan het zomaar gebeuren dat je het gaandeweg zelf steeds leuker gaat vinden. In de weegschaal van Hot-Maybe-Not is ieder complimentje en ieder orgasme een extra gewichtje naar de 'Hot'-kant.
@@ -21,3 +21,8 @@ Benieuwd naar het complete artikel met alle details, achtergronden en bronverwij
 🌐 **Online:** [KinkindeRelatie.nl](https://kinkinderelatie.nl)  
 🎙️ **Beluister de podcast op Spotify:** [SinQuest #266 - Ontdekken wat echt bij je past](https://open.spotify.com/episode/4zQFtFyefbZKYFqEIfT9Y5?si=89931df6de28459a)  
 ⚖️ **Interactieve tool:** [KinkAwareCoach: Hot - Maybe - Not](https://hanswest.github.io/kink_aware_coach/hot-maybe-not/index.htm)
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/*
+

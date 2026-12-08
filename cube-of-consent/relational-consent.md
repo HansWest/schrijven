@@ -31,6 +31,12 @@ Consent wordt in het publieke debat vaak versmald tot een bureaucratisch formuli
 
 Dezelfde fysieke handeling (iemand vastbinden, slaan of bevelen geven) is **mét consent BDSM**; zonder consent is het **mishandeling of verkrachting**. De erotische en helende betekenis ontstaat uitsluitend door de relationele context en de fijnzinnige afstemming.
 
+### Helderheid over de beoogde relatie als basis voor consent
+
+In de [Cube of Consent](https://hanswest.github.io/kink_aware_coach/cube_of_consent/index.htm) betrek ik daarom ook de **helderheid over de beoogde relatie** als onderdeel van de **basis voor consent**. Juist mijn verwachtingen over *de toekomstige relatie* maken misschien dat ik iets wil doen met jou - of niet. Wanneer iemand die verwachtingen bewust troebel houdt of voorspiegelt wat er niet is, ontbreekt een wezenlijke voorwaarde onder de instemming.
+
+> Grenzen hebben is uiteindelijk ook een heel plat iets: **waar** en **wanneer** is **wat** leuk voor mij onder **welke voorwaarden**.
+
 ### Intentioneel consent: het gesprek over het 'waarom' en intentionaliteit vóór 'energie'
 
 Veel beginners en stellen maken de fout om consent te verengen tot een technische inventarislijst: hoeveel slagen met de peddel, hoe strak mag het touw en hoe lang duurt de scène?

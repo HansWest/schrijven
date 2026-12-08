@@ -73,19 +73,21 @@ Gezonde verlangens hebben een herkenbaar emotioneel verloop over de tijd:
 [ ERNA (Afterglow) ]  ──► Voldoening, zachtheid, verbinding, ontspannen landing
 ```
 
-#### Het alarmsignaal: de binge-purge-cirkel bij beginners
+#### Het alarmsignaal: de binge-purge cirkel
 
-De hunkering naar kinky ervaringen - een hunkering die vaak ontstaat door jarenlange ontkenning en onderdrukking van je eigen behoeften - leidt bij beginners regelmatig tot wat ik de **binge-purge cirkel** noem:
+> Juist het uitstellen van jouw kink-behoefte maakt dat je - omdat de druk zo ver is opgelopen - in één keer te hard uit de kast vliegt zodra de emmer overloopt.
 
-1. **De ontkenning:** Je probeert je verlangens weg te drukken en doet alsof ze niet bestaan.
-2. **De Binge:** De opgekropte honger breekt plotseling los. In een roes van opwinding schaf je in één klap voor honderden euro's aan kleding, materiaal en toys aan, en leg je halsoverkop contact met allerlei vreemden in de scene die aan die intense behoefte kunnen voldoen.
-3. **De Purge:** Vervolgens schrik je zó enorm van de intensiteit, de kwetsbaarheid en de plotselinge schaamte, dat je uit pure paniek alles weggooit (*purge*), profielen wist en jezelf weer strak in het 'keurig geregelde' gareel dwingt.
-4. **De herhaling:** Maar de onderliggende honger verdwijnt natuurlijk niet door spullen in de container te kieperen. De druk loopt in het geheim opnieuw op totdat het elastiek weer knapt en je - door de opgebouwde druk onvoorzichtig - halsoverkop opnieuw op zoek gaat.
+De hunkering naar kinky ervaringen - vaak gevoed door jarenlang wegduwen en ontkennen van je eigen behoeften - leidt regelmatig tot wat ik in mijn praktijk de **binge-purge cirkel** noem:
+
+1. **De ontkenning (de slingshot opspannen):** Je stopt je verlangen netjes in de kast en doet alsof het er niet is. Daarmee verdwijnt die behoefte natuurlijk niet; je spant alleen het elastiek van de **slingshot** steeds strakker aan.
+2. **De binge:** Tot je op een dag loslaat. De opgekropte honger komt er in één klap uit. In een roes bestel je 's nachts voor honderden euro's aan kleding, leer, latex of toys, en je stort je halsoverkop in afspraken met wildvreemden. Waar je normaal rustig had kunnen aftasten en stap voor stap had kunnen uitproberen, stap je nu te snel in onveilige situaties.
+3. **De purge:** Die roekeloze botsing met de realiteit geeft pijn, spijt, schaamte... en angst voor de toekomst. Vanuit de schrik en de kwetsbaarheid volgt de *purge*: je kiepert alle spullen in de container, wist al je profielen en zweert plechtig: *"Dit nooit meer!"*
+4. **De herhaling (een fetish leeft in je):** Alleen... je kunt je fetish-spullen wel in de vuilnisbak gooien, maar **een fetish leeft in je**. Die kun je niet zomaar weggooien; die kun je maximaal laten uitdoven. Omdat het verlangen van binnen blijft bestaan, loopt de druk in stilte weer op. En op. En op! Tot de behoefte opnieuw vol gas door je lijf giert. Soms al na weken; als de eerdere ervaring pijnlijk en eng genoeg was, soms pas na jaren - of zelfs pas na een depressie doordat je jezelf zo lang ontkende. Maar uiteindelijk vlieg je opnieuw te hard uit de kast, met dezelfde opgelopen lading en vergelijkbare gevolgen.
 
 ##### Roekeloosheid door opgekropte honger
-Door die enorme honger worden mensen soms roekeloos. Ze stappen in situaties die met een beetje gezonde voorzichtigheid prachtig hadden kunnen zijn, maar belanden nu in de handen van opportunistische eikels die misbruik maken van die honger. Een onverzadigde behoefte maakt je immers buitengewoon manipuleerbaar. Zo'n Binge-Purge-cyclus kan soms letterlijk decennia duren.
+Grote honger maakt roekeloos. Mensen stappen in situaties die met een beetje rustige voorzichtigheid prachtig hadden kunnen zijn, maar belanden nu soms recht in de handen van opportunistische eikels die misbruik maken van die honger. Een onverzadigde behoefte maakt je immers buitengewoon manipuleerbaar. Zo'n binge-purge cirkel kan soms letterlijk decennia duren.
 
-Als dit jouw patroon is, roept je interne GPS: *stop met rondjes rijden en doe eerst voorwerk aan de onderliggende schaamte en acceptatie.*
+**Gedoseerd erkennen** is de uitweg: het haalt de druk geleidelijker van de ketel, zodat je weer keuzes kunt maken met je gezonde verstand erbij. Als dit jouw patroon is, roept je interne GPS: *stop met rondjes rijden en doe eerst voorwerk aan de onderliggende schaamte en acceptatie.*
 
 ---
 
@@ -106,6 +108,37 @@ Uiteindelijk laat de Kink-GPS zich samenvatten in één existentiële toets:
 
 - **Verrijking voelt als expansie:** Meer levensenergie, sprankel, groei, speelsheid en diepere intimiteit.
 - **Beperking voelt als vernauwing:** Schrompel, obsessie, geheimhouding, angst en zelfverwijt.
+
+---
+
+## Aanwakkeren, laten uitdoven of naar het fantasierijk verbannen (fase 1, 2 en 3)
+
+> Ieder orgasme versterkt de fetish-gedachten waarmee je klaarkomt. Bewust omgaan met je fap-fantasieën is daarom een direct stuur voor je levensgeluk.
+
+Het idee dat je een fetish kunt aanleren óf gedeeltelijk kunt laten uitdoven roept in de BDSM-scene soms weerstand op - zeker bij mensen voor wie hun fetish diep verweven is met wie ze zijn. Toch vraagt de praktijk om nuance. Een legale fetish die heel belangrijk voor je is en als een **geaardheid** voelt? Daar raad ik je niet eens aan om te proberen vanaf te komen. Probeer niet tegen je aard in te gaan.
+
+Maar soms ligt het anders. Soms is een fetish minder centraal, of simpelweg niet te combineren met het (gezins)leven dat je óók wilt. En bij illegale of schadelijke voorkeuren vragen we als samenleving hoe dan ook dat iemand ze in het fantasierijk houdt en niet in de realiteit uitleeft. In mijn werkmodel onderscheid ik daarom drie gradaties van verankering:
+
+```
+┌─────────────────┬──────────────────────────────┬───────────────────────────────────────────┐
+│ GRADATIE        │ MATE VAN VERANKERING         │ REALISTISCHE KEUZE & STURING              │
+├─────────────────┼──────────────────────────────┼───────────────────────────────────────────┤
+│ Fase 1-fetish   │ Ontluikend / licht verankerd │ Bewust aanwakkeren óf laten uitdoven      │
+│                 │                              │ (uit je fap-fantasieën houden)            │
+├─────────────────┼──────────────────────────────┼───────────────────────────────────────────┤
+│ Fase 2-fetish   │ Stevig ingesleten            │ Uitdoven hangt erom; kost bij volhouden   │
+│                 │                              │ al snel een tiental jaren                 │
+├─────────────────┼──────────────────────────────┼───────────────────────────────────────────┤
+│ Fase 3-fetish   │ Diep verankerd / voelt als   │ Niet willen uitbannen: veilig uitleven    │
+│                 │ geaardheid                   │ óf bewust naar je fantasierijk verbannen  │
+└─────────────────┴──────────────────────────────┴───────────────────────────────────────────┘
+```
+
+1. **Fase 1-fetish (stuurbaar: aanwakkeren of laten uitdoven):** Een nieuwe of licht verankerde fetish kun je bewust kleiner en onbelangrijker maken in je leven door er niet eindeloos over door te denken en hem actief uit je masturbatiefantasieën (*fap-fantasieën*) te houden. Omdat ieder orgasme het neurale spoor versterkt ("105 orgasmes later is het een fetish"), geldt ook het omgekeerde: wat je niet seksueel bekrachtigt, dooft geleidelijk uit.
+2. **Fase 2-fetish (taai en langdurig):** Hier gaat het erom spannen of uitdoven nog haalbaar is. Zelfs als je er bewust op inzet, kost het doorgaans al snel een tiental jaren om zo'n stevig ingesleten voorkeur merkbaar naar de achtergrond te laten zakken.
+3. **Fase 3-fetish (kernverlangen / geaardheid):** Een diep verankerde fetish moet je waarschijnlijk niet willen uitbannen. Dat levert vrijwel alleen zelfhaat en de binge-purge cirkel op. Past deze fetish binnen veilige, legale en consensuele kaders, geef hem dan een gezonde plek. Is uitleven in de realiteit niet mogelijk of niet verenigbaar met de keuzes die je maakt, dan kun je hem wél bewust **naar je fantasierijk verbannen**.
+
+**Niet alles hoeft te worden uitgeleefd.** Sommige verlangens zijn juist geweldig en voedend puur als fantasie - zónder dat je ze naar de fysieke werkelijkheid hoeft te vertalen. Juist door dat onderscheid scherp te houden, houd je de regie over zowel je verlangen als je dagelijks leven.
 
 ---
 

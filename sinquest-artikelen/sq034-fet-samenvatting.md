@@ -20,4 +20,8 @@ In mijn artikel naar aanleiding van **SinQuest aflevering 34** (met Dirk, Bob va
 Benieuwd naar het complete artikel met alle achtergronden, praktijkvoorbeelden en kaders?
 
 👉 **Lees het volledige artikel op:** [KinkindeRelatie.nl](https://kinkinderelatie.nl)  
-🎙️ **Beluister de podcast op Spotify:** [# 34 - kink en red flags](https://open.spotify.com/episode/2In48Bv7CDu4neXvlBBmxl?si=3fefe925132d4204)
+🎙️ **Beluister de podcasts op Spotify:** [# 34 - kink en red flags](https://open.spotify.com/episode/2In48Bv7CDu4neXvlBBmxl?si=3fefe925132d4204)
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/*

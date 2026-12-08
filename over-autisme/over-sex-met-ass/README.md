@@ -25,6 +25,9 @@ BDSM en kink bieden daarentegen exact wat een autistisch brein nodig heeft om te
 - [**02: Valkuilen en praktijktips voor intimiteit met ASS**](02-valkuilen-en-tips-voor-intimiteit.md)  
   *Omgaan met sensorische over- en onderprikkeling in bed, monotropisme (hyperfocus), en het organiseren van expliciete aftercare.*
 
+- [**03: Prikkelverwerking, het 'masker-ja' en alexithymie in kink**](03-prikkelverwerking-masker-ja-en-alexithymie-in-kink.md)  
+  *Wisselende prikkelcapaciteit, het filterprobleem, zintuiglijke deprivatie als reset, de snelle 'ja' (ADHD), controleren op een 'masker-ja', en waarom grensgesprekken bij zondagochtendkoffie horen.*
+
 ---
 
 ## Verbindingen in de workspace

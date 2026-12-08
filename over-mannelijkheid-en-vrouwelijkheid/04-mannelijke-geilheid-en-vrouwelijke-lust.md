@@ -63,6 +63,9 @@ Een gezonde man schaamt zich niet voor zijn stijve lul of zijn honger. Geilheid 
   - De roofdierlijke man gebruikt seks om te nemen en te manipuleren.
   - De vitale man brengt zijn geilheid als een krachtig, gul geschenk: hij wil haar voluit beminnen, penetreren, laten kreunen en meenemen naar de toppen van extase.
 
+### Het belang van penisgrootte
+Mannen maken zich vaak druk om het verkeerde detail. Vrouwen zijn in de praktijk veel meer geïnteresseerd in de **tijd, energie en aandacht** die mannen aan seks besteden, dan in het formaat van hun pik. (En als het al uitmaakt, dan is het waarschijnlijk eerder **"vorm-aat"** dan lengte, want dikte is voor veel vrouwen belangrijker dan lengte.)
+
 ---
 
 ## 4. De post-MeToo klem: wanneer haar 'geen zin' zijn angst voor grensoverschrijding triggert

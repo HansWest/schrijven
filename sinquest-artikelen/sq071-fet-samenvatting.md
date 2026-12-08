@@ -19,4 +19,8 @@ In mijn artikel naar aanleiding van **SinQuest aflevering 71** (met Dirk) fileer
 Benieuwd naar het complete artikel met alle praktijkvoorbeelden en therapeutische kaders?
 
 👉 **Lees het volledige artikel op:** [KinkindeRelatie.nl](https://kinkinderelatie.nl)  
-🎙️ **Beluister de podcast op Spotify:** [SinQuest #071 - BDSM & sex: Afhankelijkheid of Verslaving](https://podcasters.spotify.com/pod/show/sinquest/episodes/Afl--71---BDSM-sex-Afhankelijkheid-of-Verslaving-e1g3du9)
+🎙️ **Beluister de podcasts op Spotify:** [SinQuest #071 - BDSM & sex: Afhankelijkheid of Verslaving](https://podcastsers.spotify.com/pod/show/sinquest/episodes/Afl--71---BDSM-sex-Afhankelijkheid-of-Verslaving-e1g3du9)
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/*

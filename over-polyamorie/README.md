@@ -12,7 +12,10 @@
 2. [**De rustige partner en de perverse prikkel in polyamorie**](de-rustige-partner-en-de-perverse-prikkel.md)  
    *Waarom emotionele instabiliteit en drama in meervoudige netwerken onbedoeld worden beloond met alle relationele zuurstof, het gevaar van de 'onderhoudsarme' partner, en hoe je stabiliteit bewaakt en eert.*
 
-3. [**Veel-liefdes boekje (aantekeningen en bronnen)**](veel_liefdes_boekje.md)  
+3. [**Cuckoldry, jaloezie en het zwaartepunt van de relatie**](cuckoldry-jaloezie-en-het-zwaartepunt-van-de-relatie.md)  
+   *Over emotioneel masochisme, de 'terugkeer-fantasie', grenzen tegenkomen in de praktijk, perspectiefwisselingen en het verschil tussen een defensief en ontwikkelingsgericht relatiezwaartepunt.*
+
+4. [**Veel-liefdes boekje (aantekeningen en bronnen)**](veel_liefdes_boekje.md)  
    *Ruwe notities en boekverwijzingen.*
 
 ---

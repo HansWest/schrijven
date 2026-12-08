@@ -83,3 +83,8 @@ Wanneer er frictie ontstaat in een relatie met BDSM-elementen, brengt de coach h
 2. Is dit een **Topping** probleem? (Het protocol wringt, verlangen naar andere intensiteit of rol).
 3. Is dit een **Trajectory** probleem? (Verschil in tempo en toekomstverwachting).
 4. Of is dit een **Cake** probleem? (Fundamentele schending van autonomie of onverenigbare levensdoelen).
+
+### Waarom een stevige cake-laag nodig is voor dominantie (en de valkuil van ondermijnen)
+Een deel van het vermogen om ontspannen dominant te zijn ligt direct in de onderliggende relatie: een partner die jou in de **cake-laag** onder de topping steunt. Als die cake-laag niet stevig en duidelijk is, wordt het veel lastiger om je zeker genoeg van je rol te voelen om je ook werkelijk dominant op te stellen.
+
+In de praktijk zie ik daarbij een opvallende valkuil: een partner die bewust of onbewust de ander op de cake-laag **ondermijnt**, in de hoop dat die partner vanuit boosheid een meer energieke en **leidende** rol pakt. Dat werkt zelden constructief; echte, ontspannen dominantie groeit juist vanuit een heldere, steunende bodem onder de topping.

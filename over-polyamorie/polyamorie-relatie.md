@@ -12,6 +12,8 @@ Kernpunten voor de klinische praktijk
 
 • Relationele veiligheid: Het ondermijnen van de fundamenten door te dreigen met de beëindiging van de relatie is destructief voor hechting. Dat geldt voor alle relatie structuren. Daarom waarschuw ik vaak tegen het gebruik van dreigementen diev de relationele fundamenten ondermijnen.
 
+• Vreemdgaan ('cheating') en het openen van een relatie: Vreemdgaan is in mijn ogen niet per se een reden om een relatie te beëindigen - sterker nog, stellen kunnen er samen beter uitkomen wanneer ze de onderliggende patronen eerlijk onderzoeken. Tegelijkertijd is vreemdgaan altijd de meest onmogelijke manier om je relatie te 'openen'.
+
 
 ## De anatomische relatiemetafoor
 

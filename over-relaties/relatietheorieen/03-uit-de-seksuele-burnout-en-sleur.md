@@ -81,6 +81,9 @@ Veel gangbare relatietherapie legt bij sleur de nadruk op nog zachter praten, la
 - Te veel harmonie en versmelting dooft het erotische vuur: waar geen afstand is, kan geen vonk overspringen.
 - Binnen kink-dynamieken wordt deze polariteit bewust en veilig geënsceneerd: de leiding nemen versus overgeven, plagen versus ontzeggen, afstand versus intensiteit. Soms is de remedie tegen sleur niet nóg zachter communiceren, maar het speels durven verkennen van taboes, controle en overgave.
 
+### Aanvulling: Het zondebok-mechanisme rond 'saaie' seks
+In langdurige relaties ontstaat vaak een wederzijds verwijt rond seksuele sleur: wanneer mannen hun intimiteitsbeleving vooral halen uit repeterende, vertrouwde seks (een beperkt repertoire, vaak alleen PIV), geven vrouwen geregeld aan geen zin meer te hebben in wat zij ervaren als *saaie seks*. Vervolgens wordt de Zwarte Piet makkelijk naar de vrouw geschoven (*"ze heeft geen zin meer"* of *"ze wil altijd weer iets anders en is nooit tevreden"*), terwijl het onderliggende patroon — een te smal repertoire en onuitgesproken behoefte aan intimiteit — onbesproken blijft (*Let's sue Disney*).
+
 ---
 
 ## 5. Het 4-fasen protocol tegen seksuele sleur

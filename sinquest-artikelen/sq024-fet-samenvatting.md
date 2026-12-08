@@ -20,4 +20,8 @@ In mijn artikel naar aanleiding van **SinQuest #024** (met Dirk, Iris, Bob en Li
 Benieuwd naar alle praktijkvoorbeelden, afstemmingskaders en de volledige uitwerking?
 
 👉 **Lees het volledige artikel op:** [KinkindeRelatie.nl](https://kinkinderelatie.nl)  
-🎙️ **Beluister de podcast op Spotify:** [SinQuest #24](https://open.spotify.com/episode/4zQFtFyefbZKYFqEIfT9Y5?si=89931df6de28459a)  
+🎙️ **Beluister de podcasts op Spotify:** [SinQuest #24](https://open.spotify.com/episode/4zQFtFyefbZKYFqEIfT9Y5?si=89931df6de28459a)  
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/*

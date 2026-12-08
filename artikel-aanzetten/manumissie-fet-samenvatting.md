@@ -1,4 +1,4 @@
-# Als de halsband weer af moet: manumissie, de lege troon en de klap voor je seksualiteit
+# [Als de halsband weer af moet: manumissie, de lege troon en de klap voor je seksualiteit](https://kinkinderelatie.com/2026/01/09/manumissie-en-verantwoordelijkheid-over-de-collaring-en-ontwenning/)
 
 > **Korte samenvatting & uitnodiging voor FetLife**  
 > *Geschatte leestijd van het volledige artikel: ca. 18 - 20 minuten (ongeveer 4.300 woorden)*  
@@ -42,7 +42,7 @@ In mijn nieuwe artikel duik ik diep in deze onderbelichte dynamiek:
 Wil je de volledige fysiologische onderbouwing, de letterlijke spreekkamer-scripts (mondvoorraad) voor het ritueel en de uitgebreide achtergronden lezen?
 
 - **Geschatte leestijd:** ca. 18 - 20 minuten  
-- **Lees het volledige artikel online op:** [KinkindeRelatie.nl](https://kinkinderelatie.nl)  
+- **Lees het volledige artikel online op:** [KinkindeRelatie.nl](https://kinkinderelatie.com/2026/01/09/manumissie-en-verantwoordelijkheid-over-de-collaring-en-ontwenning/)  
 - **Voor geinteresseerden in rituelen:** de (engelstalige) app [Ceremony Builder](https://hanswest.github.io/kink_aware_coach/ceremony_builder/index.htm)
 ---
 

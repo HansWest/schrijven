@@ -7,9 +7,7 @@
 
 ## 1. De kern: dominantie rust in zichzelf
 
-> *"Dominantie hoeft niets te bewijzen. Dus hoeft het ook niet zichtbaar te zijn. Je hoeft niemand iets te laten zien of te bewijzen.*  
-> *Als het lekker is om mijn sub trots aan de buitenwereld te tonen, dat is iets anders.*  
-> *Maar dominantie wordt niet groter wanneer je afhankelijk bent van de mate waarin iemand onder de indruk is van jou."*
+> *"Dominantie hoeft niets te bewijzen. Dus hoeft het ook niet 'zichtbaar te zijn'. Je hoeft immers aan niemand iets te laten zien of te bewijzen? Als het lekker is om je sub trots aan de buitenwereld te tonen, dat is iets anders. Dat is exhibitionisme. Maar je dominantie wordt niet groter wanneer je afhankelijk bent van de mate waarin iemand onder de indruk is van jou."*
 
 ### A. Innerlijke rust versus performatieve dominantie
 Er is een fundamenteel verschil tussen **authentieke dominantie** en **performatieve dominantie**:
@@ -61,9 +59,11 @@ Vraag bij elke regel of afspraak binnen de D/s-verhouding:
 - *"Dient deze regel ons, of dienen wij de regel?"*
 - Als een regel uitsluitend bestaat om macht uit te oefenen zónder dat het bedding, erotiek, rust of verbinding oplevert, is het een lege huls die de relatie uitholt.
 
-### C. Vrijheid door kaders en de devotee-mindset
+### C. Vrijheid door kaders, initiatief en de 'nee' uitnodigen
 
-Heldere grenzen zijn geen keurslijf, maar een geschenk. Pas wanneer de container betrouwbaar en helder staat, heeft de Dominant de vrijheid om te flowen, en kan de onderdanige zich vol vertrouwen laten vallen in de overgave van de devotee-mindset.
+> Dominantie is initiatief nemen, dus dominant zijn is onderzoeken wat jouw ruimte is: als je de 'nee' uitnodigt, dan krijg je ofwel een grens, ofwel je krijgt ruimte.
+
+Heldere grenzen zijn geen keurslijf, maar een geschenk. Juist doordat je als Dominant initiatief neemt én de 'nee' van de ander actief welkom heet, wordt de speelruimte helder. Pas wanneer de container betrouwbaar en helder staat, heeft de Dominant de vrijheid om te flowen, en kan de onderdanige zich vol vertrouwen laten vallen in de overgave van de devotee-mindset.
 
 ### D. Verantwoordelijkheid voor het ervaringsniveau
 

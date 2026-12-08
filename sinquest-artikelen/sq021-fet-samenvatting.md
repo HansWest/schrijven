@@ -23,4 +23,8 @@ In mijn artikel naar aanleiding van **SinQuest #021** (met Dirk, Irresistible Ir
 Benieuwd naar praktijkvoorbeelden, achtergronden en de therapeutische kaders?
 
 👉 **Lees het volledige artikel op:** [KinkindeRelatie.nl](https://kinkinderelatie.com/2026/11/26/sinquest-021-gedachten-en-overwegingen-bij-heilzame-elementen-uit-bdsm-de-therapeutische-container-en-consent-als-houding/)  
-🎙️ **Beluister de podcast op Spotify:** [# 21 - SM als (seks) Therapie](https://open.spotify.com/episode/3MITmGPZM6YGjZCv8qWqAc?si=20783ce23d204cce)  
+🎙️ **Beluister de podcasts op Spotify:** [# 21 - SM als (seks) Therapie](https://open.spotify.com/episode/3MITmGPZM6YGjZCv8qWqAc?si=20783ce23d204cce)  
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/*

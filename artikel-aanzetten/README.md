@@ -49,6 +49,18 @@
 14. [**Manumissie en verantwoordelijkheid: over de-collaring, ontwenning en de moed tot echt contact**](manumissie-en-verantwoordelijkheid-bij-de-collaring.md)  
     *Over het eervol beëindigen van een D/s-relatie, de neurobiologische ontwenning van regie en commando-seks, de lege troon van de Dominant, de valkuil van de dramadriehoek (Redder vs. Slachtoffer), en het verschil tussen manipulatieve games (plastic contact) en echt contact. (Zie ook de [FetLife samenvatting](manumissie-fet-samenvatting.md) en het actieve schrijfbestand [manumissie-en-verantwoordelijkheid-bij-de-collaring-01.md](manumissie-en-verantwoordelijkheid-bij-de-collaring-01.md)).*
 
+15. [**Zonder draaiboek uit elkaar: hoe bouw je een liefdevolle vriendschap na een relatie?**](vriendschappelijk-en-liefdevol-uit-elkaar-gaan.md)  
+    *Eerste artikelaanzet over het ontbreken van een cultureel script voor vriendschappelijke breuken, acht concrete stappen van geliefden naar liefdevolle exen (inclusief "fake it till you make it" en nieuwe partners welkom heten als groepsinspanning), mondvoorraad en uitwerkaantekeningen.*
+
+16. [**Internationale Vrouwendag (8 maart): juist in polyamorie en swingen**](internationale-vrouwendag-polyamorie-en-swingen.md)  
+    *Korte post voor 8 maart (International Women's Day) over seksuele autonomie zonder dubbele standaard, onzichtbare emotionele arbeid en waarom een vrije 'ja' alleen bestaat bij een makkelijke 'nee'.*
+
+17. [**Internationale Dag van de Weduwen (23 juni): de eenzame vrouw achter in de aula**](internationale-dag-van-de-weduwen-kink-en-bdsm.md)  
+    *Korte post voor 23 juni (International Widows' Day) voor kinksters en BDSM'ers over onzichtbare relaties, rouwen zonder loket wanneer een partner overlijdt, en praktische afspraken voor later.*
+
+18. [**De vijf patronen van codependency en de brug naar hechting**](codependency-patronen-en-hechting.md)  
+    *Kort artikel over de vijf CoDA-patronen van codependency (ontkenning, lage zelfwaarde, aanpassing, controle en vermijding), met directe bruggetjes naar hechtingspatronen en een overzichtstabel.*
+
 ---
 
 ## Werkwijze

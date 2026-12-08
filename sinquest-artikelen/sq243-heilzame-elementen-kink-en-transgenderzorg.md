@@ -27,7 +27,7 @@ Een ander, heel nuchter aspect is dat de verschillende behandelstappen (psycholo
 Als je lichamelijke stappen wilt zetten -hormonaal of operatief- stelt het zorgsysteem als harde eis dat je eerdere trajecten met een bepaalde minimale duur hebt doorlopen. Daarom is het van strategisch belang om al vroegtijdig met je huisarts en met psychologen in de GGZ in gesprek te gaan over jouw genderidentiteit - of beter gezegd: over de pijnlijke discrepantie tussen jouw biologische geslacht en jouw psychologische genderbeleving. Dat is essentieel voor een deugdelijke **dossiervoering**: alleen met een tijdig en zorgvuldig opgebouwd dossier worden dit soort stappen geaccepteerd en vergoed door zorgverzekeraars.
 
 ### 'Nieuw genderen' als levensreddend anker tegen suïcide
-Een heel ander en existentieel punt (waar we het later nog uitgebreider over hebben) is hoe uitzichtloosheid en wanhoop iemand tot suïcide kunnen drijven. Uit onderzoek naar genderdysforie blijkt dat wanneer er in iemands omgeving slechts **één persoon** is die jou consequent aanspreekt met de door jou gewenste gendervorm en voornaamwoorden, dit het suïciderisico met tientallen procenten kan verminderen.
+Een heel ander en existentieel punt (waar we het later nog uitgebreider over hebben) is hoe uitzichtloosheid en wanhoop iemand tot suïcide kunnen drijven. Uit onderzoek naar genderdysforie blijkt dat wanneer er in iemands omgeving slechts **één persoon** is die jou consequent aanspreekt met de door jou gewenste gendervorm en voornaamwoorden, dit de kans op suïcide al met zo'n **30%** kan verminderen.
 
 Dat is een hoopgevend gegeven, maar het legt ook een verantwoordelijkheid bij degene met de dysforie. Wanneer je merkt dat het verlangen zo groot wordt dat het begint te 'dringen' om over jouw genderdysforie te praten, is het echt de allerhoogste tijd om daarmee aan de slag te gaan! 
 
@@ -61,7 +61,7 @@ We mogen er als kinksters trots op zijn dat wij het consentgesprek maatschappeli
 Bij ieder pijnspel is een heldere briefing vooraf nodig om het in een veilig kader te plaatsen. Maar juist wanneer iemand om intense pijn vraagt om *"er weer tegenaan te kunnen"*, zijn duidelijke afspraken over verantwoordelijkheid en een zorgvuldige debriefing van levensbelang.
 
 ### Het taboe: pijn als snelle vluchtroute
-Het is een taboe-onderwerp dat ik toch meen te moeten benoemen, omdat ik in de praktijk regelmatig mensen hoor zeggen dat ze een harde BDSM-sessie *"even heel hard nodig hebben"* om zich weer goed te voelen. Daar is op zichzelf niets mis mee (het kan tijdelijk endorfinen en dopamine vrijmaken), maar het is gevaarlijk om het als een volwaardige 'oplossing' te presenteren zonder na te denken over:
+Het is een taboe-onderwerp dat ik toch meen te moeten benoemen, omdat ik in de praktijk regelmatig mensen hoor zeggen dat ze een harde BDSM-sessie *"even heel hard nodig hebben"* om zich weer goed te voelen. Daar is op zichzelf niets mis mee (het kan tijdelijk endorfinen, serotonine en dopamine vrijmaken), maar het is gevaarlijk om het als een volwaardige 'oplossing' te presenteren zonder na te denken over:
 1. De implicaties voor de relatie;
 2. De implicaties voor het spel;
 3. Het fundamentele belang van professionele therapie.
@@ -80,7 +80,7 @@ Een menselijk leven heeft meerdere kleuren nodig op het palet. Pijn of vernederi
 ### Pijn als therapie: de Siberische caning-studie
 De Russische neuroloog en toxicoloog dr. Sergei Speransky (verbonden aan de Novosibirsk State Medical Academy in Siberië) stelde ooit caning met wilgentakken voor als onderdeel van de behandeling bij zware depressie en verslaving. 
 
-Maar ik doe hem geen recht als ik *alleen* de lijfstraffen uit zijn aanpak benoem. Speransky was er heel duidelijk over dat intensieve psychologische coaching het absolute startpunt was. De caning was er vooral op gericht om via een massale endorfine-ontlading dat coachingtraject meer somatische 'impact' te geven, zodat de nieuwe inzichten werkelijk beklijfden in het zenuwstelsel. Pijn *kan* dus somatisch een rol spelen, maar uitsluitend als bedding binnen een veel groter therapeutisch geheel.
+Maar ik doe hem geen recht als ik *alleen* de lijfstraffen uit zijn aanpak benoem. Speransky was er heel duidelijk over dat intensieve psychologische coaching het absolute startpunt was. De caning was er vooral op gericht om via een massale endorfine-ontlading dat coachingtraject uhm... meer 'impact' te laten hebben ;-) zodat de nieuwe inzichten beter onthouden werden en werkelijk beklijfden in het zenuwstelsel. Pijn *kan* dus somatisch een rol spelen, maar uitsluitend als bedding binnen een veel groter therapeutisch geheel.
 
 ---
 
@@ -98,14 +98,14 @@ Ik heb in mijn eigen leven meegemaakt dat een depressieve masochistische vrouw b
 
 *Onder* de vraag of een handeling binnen het consent van de sub valt, ligt altijd de vraag of diezelfde handeling **binnen het consent van de Dom** valt:
 - *Wat zijn mijn grenzen als dominant?*
-- *Welke risico's wil ik niet lopen (uit de terechte angst 'dader' te worden?*
+- *Welke risico's wil ik niet lopen (uit de terechte angst 'dader' te worden)?*
 
 ### Zelfmedicatie, automutilatie en professionele grenzen
-Zoals Queen Jazz in de podcast terecht opmerkte: bij **'zelfmedicatie-middels-pijn'** ligt de verantwoording primair bij degene die de emotionele behoefte heeft aan die pijn. 
+Zoals Queen Jazz in de podcast terecht opmerkte: bij **'zelfmedicatie-middels-pijn'** ligt de verantwoording primair bij degene die de emotionele behoefte heeft aan die pijn. En het is ook goed om als sadist zelf steeds te blijven nagaan of deze manier van pijn toedienen wel een goed *gut feeling* geeft voor jou.
 
 Wanneer een dominant - zonder gedegen vakkennis en zonder therapeutische kaders - de grandioze fantasie gaat najagen dat hij therapeutje kan spelen en *"iemand wel even uit haar depressie mept"*, dan mogen we gerust spreken van levensgevaarlijke zelfoverschatting.
 
-Tegelijkertijd moeten we nuchter onder ogen zien dat pijn een krachtige copingstrategie kan zijn voor overweldigende emoties - precies zoals we zien bij **automutilatie**. Therapeuten die zich in hun benadering van zelfverwonding uitsluitend richten op het krampachtig *voorkomen* of verbieden van automutilatie, begaan een therapeutische kunstfout. In veel gevallen leidt dat namelijk juist tot een *grotere* kans op suïcide, omdat je een voor de cliënt overlevingsnoodzakelijke copingstrategie botweg van het palet veegt zónder een passend alternatief aan te bieden.
+Tegelijkertijd moeten we nuchter onder ogen zien dat pijn een krachtige copingstrategie kan zijn voor overweldigende emoties - precies zoals we zien bij **automutilatie**. Sommige mensen zullen hiervan schrikken of afwijzend reageren, en dat is hun goed recht. Ik zeg ook niet dat je ervoor moet kiezen, maar ik zeg ook niet dat je het gelijk maar moet afwijzen: het gaat erom het palet zo breed mogelijk te houden. Therapeuten die zich in hun benadering van zelfverwonding uitsluitend richten op het krampachtig *voorkomen* of verbieden van automutilatie, begaan een therapeutische kunstfout. In veel gevallen leidt dat namelijk juist tot een *grotere* kans op suïcide, omdat je een voor de cliënt overlevingsnoodzakelijke copingstrategie botweg van het palet veegt zónder een passend alternatief aan te bieden.
 
 Een verantwoorde professionele therapeutische aanpak zet zich niet af tegen de drang naar pijn, maar onderzoekt wat die pijn *brengt*. Samen kijk je dan of een **zorgvuldige dosering** minder littekens en schade oplevert, en onderzoek je of er minder invasieve **alternatieven** zijn die óók somatische verlichting bieden. 
 
@@ -127,6 +127,10 @@ En ook hier geldt: dit is uiteraard geen aanmoediging voor dominanten om te denk
 
 **Nee dus!** Het is niet het geweld dat heelt. Het is de **zorgzame intentie**, de onvoorwaardelijke holding en de veilige container van het spel die werkelijk heilzaam zijn.
 
+Ik hoop dat de aanvullingen helpen.
+
+Hans ([Kink Aware Coach .com](https://kinkawarecoach.com))
+
 ---
 
 ## Literatuur- en bronverwijzingen
@@ -142,3 +146,8 @@ En ook hier geldt: dit is uiteraard geen aanmoediging voor dominanten om te denk
   - [Handreiking: Kink en BDSM in de eerste- en tweedelijnszorg](../artikel-aanzetten/handreiking-eerste-en-tweedelijnszorg-kink.md) - *Over de diagnostische scheidslijn, disenfranchised grief en fysiologische drops.*
   - [Voorbij de praattherapie: de vier wegen van Petzold](../artikel-aanzetten/voorbij-de-praattherapie-de-vier-wegen-van-petzold.md) - *Waarom praten alleen niet heelt en lichaamsgerichte routes noodzakelijk zijn.*
   - [Cube of Consent](../cube-of-consent/README.md) - *Kader voor relationele afstemming, intenties en multidimensionaal consent.*
+
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)*

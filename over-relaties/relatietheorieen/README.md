@@ -24,7 +24,7 @@ Binnen deze map verken ik theorieën die helpen de complexiteit van relationele 
    *Waarom conventionele intimiteit vastloopt in automatische scripts, de 4 stappen van de Way-Out, waarom overpleasen een schending van zelf-consent is, gecontroleerde polariteit en het 4-fasen protocol (Yes/No/Maybe, Wheel of Consent & The Scene Container).*
 
 4. [**04: De erotische paradox: verlangen, afstand en het mysterie van de ander**](04-de-erotische-paradox-en-het-mysterie-van-verlangen.md)  
-   *Waarom liefde en verlangen elkaars tegenpolen kunnen worden; de lessen uit 20 jaar 'Mating in Captivity' (Esther Perel); hoe frictieloze technologie het erotische zenuwstelsel verdooft; erotiek als vitaliteit versus louter overleven; de 'Zes Huwelijken'; en een concreet zelfonderzoek naar de soevereiniteit van verlangen.*
+   *Waarom liefde en verlangen elkaars tegenpolen kunnen worden; waarom goede intimiteit geen goede seks garandeert; seksuele privacy, eb en vloed, doorlopend voorspel en het ontkrachten van de spontaniteitsmythe; de lessen uit 20 jaar 'Mating in Captivity' (Esther Perel); hoe frictieloze technologie het erotische zenuwstelsel verdooft; erotiek als vitaliteit versus louter overleven; de 'Zes Huwelijken'; en een concreet zelfonderzoek naar de soevereiniteit van verlangen.*
 
 5. [**05: Eenzaamheid, de grenzencultuur en de paradox van gezonde onveiligheid**](05-eenzaamheid-grenzen-en-sociale-inbedding.md)  
    *Contact zonder aanwezigheid; hoe doorgeschoten 'boundary-talk' ons geïsoleerd heeft geoptimaliseerd; de heiligverklaring van de eigen comfortzone; het onderscheid tussen needs, wants en nice-to-haves; en waarom gezonde relaties altijd een zekere existentiële spanning en contingentie dragen.*

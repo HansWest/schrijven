@@ -47,6 +47,9 @@ Twee mensen kunnen exact dezelfde fysieke handeling ondergaan, terwijl de intern
 - Voor persoon B kan diezelfde slag voelen als een zware **vernederende degradatie** (*humiliation*).
 - Voor persoon C kan het een **somatische ontlading** zijn van opgebouwde spierspanning en stress.
 
+### Betekenis boven sensatie: intensiteit is geen vereiste
+Pijn — en fysieke sensatie in het algemeen — is niet vanzelf fijn of negatief. **Veiligheid, vertrouwen en de betekenis** die je aan de prikkel geeft bepalen de ervaring. Daarmee geldt een belangrijk uitgangspunt voor het hele speelveld: **intensiteit is in BDSM geen vereiste, alleen betekenis.** Ook een zachte, subtiele of minimalistische handeling kan volwaardige BDSM zijn zodra de betekenislaag en relationele afstemming kloppen.
+
 ### Consent en grenzen onderhandelen
 Wanneer partners grenzen onderhandelen, ontstaat er vaak spraakverwarring als ze alleen in technieken praten:
 - *"Ik wil wel geslagen worden, maar niet als straf."* (Wel de sensatie, niet het narratief van fout-gedrag).
@@ -91,3 +94,21 @@ Voor de volledige analyse van deze belevingsdimensies, de dynamiek van emotionel
 * [**14: Emotionele S/M en de Zes Hongers van de Onderdanige**](14-emotionele-sm-en-de-zes-hongers-van-de-onderdanige.md)
 * [**15: Emotionele S/M: Dominante Holding en de Dynamische Boog**](15-emotionele-sm-dominante-holding-en-de-dynamische-boog.md)
 * [**16: Emotionele S/M: Het Polyvagale Model, de Multi-Track Equalizer en Dynamische Relatiestijlen**](16-emotionele-sm-polyvagaal-equalizer-en-relationele-stijlen.md)
+
+---
+
+## Aanvulling: Twaalf redenen waarom mensen (M/V/X) geslagen willen worden
+
+Dezelfde fysieke handeling (geslagen worden / impactplay) kan uit heel uiteenlopende motieven voortkomen:
+1. **Masochisme:** genieten van of zin hebben in heftigere prikkels (met of zonder seks; fysieke pijn of emotionele pijn/schaamte; soms verlichtend bij onrust of somberheid, maar dat hoeft natuurlijk niet).
+2. **Je begeerd voelen** door de heftigheid van de prikkels van een minnaar (bijvoorbeeld bij veelvoorkomende overmeesterings- of 'verkrachtings'-fantasieën).
+3. **Het gevoel liefde verdiend te hebben** met de pijn die je hebt opgebracht voor je Dom.
+4. **Je eigen kracht voelen** — merken dat je het kunt uithouden.
+5. **Overgave:** de pijn gunnen aan de sadistische ander.
+6. **Bevrijding van macho-gedrag** (met name bij mannen) door tijdelijk onderdanig of slaaf te mogen zijn.
+7. **Even de beslisdruk kwijt zijn** van dagelijkse verantwoordelijkheden (de drukke ouder of leidinggevende die eindelijk even niets hoeft te beslissen).
+8. **Even alleen beleven** en niet al dat denken.
+9. **Spelen met oude patronen** in een veilige, zelfgekozen bedding.
+10. **Intensiteit van connectie** — met jezelf en/of met de ander.
+11. **Eigen taboes 'moeten' onderzoeken en oprekken** (bijvoorbeeld 'verplichte' homo-erotische activiteiten).
+12. **Langdurig zintuiglijk intens bezig zijn** zonder dat het 'seks' hoeft te zijn.

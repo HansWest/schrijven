@@ -49,7 +49,7 @@ Om BDSM helder en veilig te navigeren - zowel persoonlijk als binnen coaching - 
     *Het spectrum (vanilla, stracciatella, kink), waarom het contract de overgang markeert, de gevaren van porno-kink, het Speeltuinmodel in 6 stappen, feestkaders en Dungeon Masters, de zware machines-regel voor middelengebruik, en emotioneel edgeplay.*
 
 11. [**11: De Kink-GPS: gezond verlangen versus aangeprate obsessie**](11-de-kink-gps-gezond-verlangen-versus-obsessie.md)  
-    *Zelfonderzoek en diagnostiek: de Waarom-nu check, de broodje-kaas-test voor consent, de emotionele tijdscan, de 4 fasen van de binge-purge cirkel bij beginners, de mythe van 'seksverslaving' (afhankelijkheid vs. eroticectomie), de drie functies van middelen (uppers, downers, trippers), en fetish-ontkoppeling bij chemsex.*
+    *Zelfonderzoek en diagnostiek: de Waarom-nu check, de broodje-kaas-test voor consent, de emotionele tijdscan, de 4 fasen van de binge-purge cirkel ('een fetish leeft in je'), het fase 1/2/3-model voor aanwakkeren, laten uitdoven en het fantasierijk, de mythe van 'seksverslaving' (afhankelijkheid vs. eroticectomie), de drie functies van middelen (uppers, downers, trippers), en fetish-ontkoppeling bij chemsex.*
 
 12. [**12: Op zoek naar je domina: valkuilen, verwachtingen en de match**](12-op-zoek-naar-je-domina-valkuilen-en-de-match.md)  
     *Van fantasie naar werkelijkheid: sub-frenzy ontzenuwen, de illusie van 'gratis' (pro vakvrouw vs particulier), waarom je eerst kennis koopt en geen spullen, en het alibi van BDSM.*

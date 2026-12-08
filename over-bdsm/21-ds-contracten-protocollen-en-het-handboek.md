@@ -251,6 +251,25 @@ Binnen een hedendaagse D/s-context betekent Manumissie daarom:
 
 ---
 
+## 10. Praktische randvoorwaarden in het dagelijks leven
+
+*(Aanvulling op basis van praktijk- en podcastreflecties)*
+
+### BDSM en ouderschap
+In onze cultuur hebben kinderen niet zoveel te maken met de seksualiteit van hun ouders, maar tegelijk geldt de nuchtere observatie: *"Wij 8-jarigen zien **alles!**"* Kinderen pikken vooral ongemakkelijke stiltes en geheimzinnigheid feilloos op. Het voorkomt veel spanning wanneer je op kindniveau helder maakt dat ouders soms *"spelletjes spelen"* (zoals *cops and robbers*). Daarmee haal je het stiekeme geheim eraf en ontstaat een normale ingang voor een gesprek mochten ze toch een keer iets zien of horen.
+
+### 24/7 zichtbaarheid in het openbaar
+Een beetje spelen met de dynamiek in het openbaar kan leuk zijn, maar de grens ligt bij ongevraagde omstanders: het mag gaan over wat voor de sub (of de Dom bij een brattende sub) spannend of ongemakkelijk voelt, **niet** over het ongemakkelijk maken van de omgeving.
+
+### Workshops, vaardigheid en leerhouding
+BDSM bevat ook kennis en vaardigheden (inclusief het aanleren van een stevige houding). Zowel privé als in de commerciële BDSM-wereld bestaat de misvatting dat het 'niet dominant' zou zijn om iets nog niet te weten. Die houding maakt onnieuwsgierig. Er zijn al sinds de jaren 70 workshops en trainingen (ook voor commerciële meesteressen); niet investeren in opleiding is meestal duurkoop.
+
+### Rituelen, structuur en neurodivergentie (ADD)
+- **Rituelen als relatiespiegel:** Doordat vaste rituelen (zoals ergens toestemming voor vragen) kleine irritaties meteen zichtbaar maken, dwingen ze stellen om ongenoegens eerder bespreekbaar te maken.
+- **Keerzijde bij ADD / neurodivergentie:** Dwingende structuur kan voor iemand met ADD juist uitputtend werken — maar ook diagnostisch of heilzaam zijn: wie merkt het eigen huis niet op orde te krijgen, kan dat gebruiken als nuchtere spiegel (*"Ben ik op dit moment wel in de mindset om een D/s-structuur te dragen?"*).
+
+---
+
 ## Literatuur- en bronverwijzingen
 
 - **Guy Baldwin (1993):** *Ties That Bind: The SM/Leather/Fetish Erotic Style*. Daedalus Publishing - *Grondlegger van Kink Aware Professionals; analyse van de psychologie van leather/SM, surrogaat-families en de deconstructie van starre Old Guard-mythen.*

@@ -38,6 +38,10 @@ Wanneer iemand onder zulke omstandigheden instemt, spreken we van **consent op v
 
 Je hebt ja gezegd tegen een spiegelpaleis. Je hebt ja gezegd tegen een afspraak waarvan de context werd verdraaid. En zodra de roes voorbij is en de realiteit indaalt, voelt het lichaam zich bedrogen, misbruikt en geschonden - precies omdat de relationele veiligheid een illusie bleek te zijn.
 
+Daarom betrek ik in de [Cube of Consent](https://hanswest.github.io/kink_aware_coach/cube_of_consent/index.htm) ook de **helderheid over de beoogde relatie** als onderdeel van de **basis voor consent**. Juist mijn verwachtingen over *de toekomstige relatie* maken misschien dat ik iets wil doen met jou - of niet.
+
+> Grenzen hebben is uiteindelijk ook een heel plat iets: **waar** en **wanneer** is **wat** leuk voor mij onder **welke voorwaarden**.
+
 ---
 
 ## 3. Het drama van de emotieverdubbelaar: jezelf de schuld geven
@@ -81,3 +85,8 @@ Zodra een van deze drie pijlers ontbreekt, is een 'ja' niets meer dan een holle 
   - [Cube of Consent](../cube-of-consent/README.md) - *Kader voor relationele afstemming, intenties en multidimensionaal consent.*
   - [De Emotieverdubbelaar: Affectlogica en escalerend denken](../over-emoties/de-emotie-verdubbelaar-en-affectlogica.md) - *Hoe secundaire zelfverwijten het trauma na manipulatie verdiepen.*
   - [De valkuil van troebele wederkerigheid](../artikel-aanzetten/de-valkuil-van-troebele-wederkerigheid.md) - *Over het gevaar van transactiedenken en emotionele afpersing.*
+
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)*

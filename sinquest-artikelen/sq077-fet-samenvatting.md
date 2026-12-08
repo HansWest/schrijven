@@ -23,4 +23,14 @@ In mijn artikel naar aanleiding van **SinQuest aflevering 77** (met Dirk en erva
 Benieuwd naar het complete artikel met alle observaties, therapeutische kaders en praktijktips?
 
 👉 **Lees het volledige artikel op:** [KinkindeRelatie.nl](https://kinkinderelatie.nl)  
-🎙️ **Beluister de podcast op Spotify:** [SinQuest #077 - Macht, seksueel misbruik en groei](https://open.spotify.com/show/4EnS1R8Lxw8yMrOI6fe42p)  
+🎙️ **Beluister de podcasts op Spotify:** [SinQuest #077 - Macht, seksueel misbruik en groei](https://open.spotify.com/show/4EnS1R8Lxw8yMrOI6fe42p)  
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/*
+
+
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)*

@@ -114,3 +114,8 @@ De kunst van kink is dan ook niet om het risico krampachtig naar nul te drukken 
   - [Oldskool BDSM-waarden, rituelen en gebruiken](../over-bdsm/19-oldskool-bdsm-waarden-rituelen-en-gebruiken.md) - *Over SSC, RACK en de ethiek van verantwoordelijk leiderschap.*
   - [Cube of Consent](../cube-of-consent/README.md) - *Kader voor risico-communicatie en afstemming.*
   - [BDSM als co-creatie: de twee driehoeken en de twee O's](../over-bdsm/08-bdsm-als-cocreatie-de-twee-driehoeken.md) - *Over actieve overgave en ontferming.*
+
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)*

@@ -54,10 +54,11 @@ Dit boek heeft de meeste aandacht gekregen in de loop der jaren maar er bestaan 
 
 ## Literatuur- en bronverwijzingen
 
-- **SinQuest Podcast (Hans West, Miss V & Dirk):** SinQuest #266: *Ontdekken wat echt bij je past* (te beluisteren via de [SinQuest hoofdpagina op Spotify](https://open.spotify.com/show/4EnS1R8Lxw8yMrOI6fe42p)).
 - **Krafft-Ebing, R. von (1886).** *Psychopathia Sexualis: Eine klinisch-forensische Studie*. Stuttgart: Verlag von Ferdinand Enke.
 - **Kaan, H. (1844).** *Psychopathia Sexualis*. Leipzig: Leopold Voss.
 - **Moreau de Tours, P. (1877).** *Des aberrations du sens génésique*. Paris: Asselin.
-- **Kennisbank Kink-Aware Coach (Hans West):**
-  - [Gedachten bij SinQuest #265: Schrikreacties bij kink, Hot-Maybe-Not en weerstand](sq265-schrikreacties-bij-kink-en-hot-maybe-not.md) - *Over de eerste schrikreactie bij taboes en erotische fantasieën.*
-  - [Deconstructie van BDSM: acroniem, polariteit en het speelveld](../over-bdsm/06-deconstructie-van-bdsm-en-het-speelveld.md) - *Over de erotische en psychologische ontleding van sadisme en masochisme.*
+
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)*

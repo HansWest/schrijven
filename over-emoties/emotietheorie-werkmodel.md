@@ -119,3 +119,11 @@ In de **Integratieve Therapie van Hilarion Petzold** - en zijn epistemische mode
 ## Relatie tot de andere emotiepagina's
 
 Dit werkmodel biedt een algemene kapstok. De [praktische gids Omgaan met emoties](omgaan-met-emoties.md) werkt herkennen en reageren verder uit; [Emoties, leren en gedrag](emoties-leren-en-gedrag.md) behandelt conditionering en bekrachtiging; de stukken over [angst](over-bang/README.md) en [schuld](over-schuld/README.md) werken enkele specifieke emoties uit.
+
+---
+
+## Aanvulling: De koffertjes-metafoor bij samengestelde emoties (zoals jaloezie)
+
+Gevoelens zonder woorden zijn lastig vast te pakken. In de praktijk helpt de **koffertjes-metafoor**: het *gevoel* (de koffer) heeft een *handvat* nodig (het woord of label) om het hanteerbaar te maken.
+
+Voor samengestelde emoties zoals **jaloezie** geldt bovendien dat het geen enkelvoudig gevoel is, maar een grote koffer met daarin meerdere kleinere koffertjes — elk met een eigen handvat (zoals angst om vervangen te worden, onzekerheid, vergelijken, buitengesloten voelen of schaarste). Pas wanneer je die kleinere koffertjes benoemt, krijg je er werkelijk grip op.

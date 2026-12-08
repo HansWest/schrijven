@@ -7,11 +7,9 @@
 
 ## 1. De paradox: *shame is killing* versus *that confusing mix of arousal & shame*
 
-In de psychologie en hechtingsleer geldt een gevleugelde uitspraak: **"Shame is killing."** En dat is biologisch geen overdrijving. Waar schuld gaat over wat je hebt *gedaan* (*"ik heb een fout gemaakt"*), raakt schaamte direct aan wie je *bent* (*"ik bén een fout, ik ben defect, ik hoor er niet bij"*). Het activeert de dorsale vagale shutdown van het zenuwstelsel: het hoofd zakt omlaag, de wangen branden, de ogen ontwijken contact en je wilt letterlijk door de grond zakken om aan de sociale afwijzing te ontsnappen.
+In de psychologie en hechtingsleer geldt een gevleugelde uitspraak: **"Shame is killing"**... letterlijk. En dat is biologisch geen overdrijving. Waar schuld gaat over wat je hebt *gedaan* (*"ik heb een fout gemaakt"*), raakt schaamte direct aan wie je *bent* (*"ik bén een fout, ik ben defect, ik hoor er niet bij"*). Het activeert de dorsale vagale shutdown van het zenuwstelsel: het hoofd zakt omlaag, de wangen branden, de ogen ontwijken contact en je wilt letterlijk door de grond zakken om aan de sociale afwijzing te ontsnappen.
 
-En toch... zit er aan schaamte een fascinerende erotische keerzijde. 
-
-Op FetLife bestaat er een immens populaire fetish-pagina met de veelzeggende titel:  
+Aan de andere kant kan het juist ook geil zijn. Op FetLife is er zelfs een aparte, immens populaire fetish voor aangemaakt met de veelzeggende titel:  
 > [**That confusing mix of arousal & shame**](https://fetlife.com/fetishes/703725)
 
 Hoe kan iets wat sociaal zo dodelijk voelt, tegelijkertijd een van de krachtigste erotische afrodisiaca zijn? 
@@ -43,7 +41,7 @@ Hier moeten we echter een levensgroot hekwerk neerzetten. Er is een wereld van v
 └──────────────────────────────┴──────────────────────────────────────────────┘
 ```
 
-Het is geen *rocket science*, maar in mijn coachingspraktijk zie ik het telkens weer misgaan: **jouw partner beschamen levert schaamte op bij je partner.** 
+Het is geen *rocket science*, maar in mijn praktijk zie ik het telkens weer misgaan: **jouw partner beschamen geeft schaamte bij je partner die je niet snel meer kwijt gaat zijn.** 
 
 En daarmee snijd je jezelf als geliefde keihard in de vingers. Als jij je partner belachelijk maakt om diens fantasieën, lichaam, onzekerheden of seksuele prestaties, vermoord je de erotiek. Een zenuwstelsel dat zich beschaamd voelt, sluit zich hermetisch af. Er is geen erectie, geen lubricatie en geen overgave meer mogelijk bij iemand die jou zojuist heeft beschaamd.
 
@@ -60,18 +58,18 @@ In theorie staat polyamorie natuurlijk voor vrijheid, openheid en communicatie. 
 - De rest van de groep vindt dat "ouderwets bezitterig", "mononormatief" of "onverwerkte hechtingsproblematiek";
 - Het gevolg: degene die aarzelt voelt zich niet alleen buitengesloten, maar gaat zich **schamen voor de eigen grenzen**.
 
-Dat geeft een giftige cocktail op van **schaamte en schuld** met gedachten als: *"Zij vinden dit allemaal doodnormaal; waarom ben ik zo bekrompen dat ik hier buikpijn van krijg? Ik ben een slechte polyamoirist."*
+Dat levert een giftige cocktail op van **schaamte en schuld** met gedachten als: *"Zij vinden dit allemaal doodnormaal; waarom ben ik zo bekrompen dat ik hier buikpijn van krijg? Ik ben een slechte polyamorist."*
 
-Met name rond het thema **couple privilege** (het feitelijke voorrecht dat een bestaand stel heeft ten opzichte van nieuwe partners) ontstaat hierdoor makkelijk spanning. En als partners niet meer durven uitspreken wat ze voelen uit angst om 'beschamenis' over zich heen te krijgen van de polycule, dan wordt de emotionele kloof alleen maar méér onoverbrugbaar.
+Met name rond **couple privilege** (het feitelijke voorrecht dat een bestaand stel heeft ten opzichte van nieuwe partners) - en vooral met het schuldgevoel dat je kunt krijgen als jij iets wilt wat de andere partner niet wil, of omgekeerd - ontstaat hierdoor makkelijk spanning. En als partners niet meer durven uitspreken wat ze voelen uit angst om beschaming over zich heen te krijgen van de polycule, dan wordt de emotionele kloof alleen maar onoverbrugbaarder.
 
 ---
 
 ## 4. De helende kracht van de *ReDo*
 
-Wat kan je doen je als schaamte de dynamiek heeft vergiftigd? Dan is er binnen relationele coaching een prachtig en eenvoudig instrument: **de ReDo (het opnieuw doen)**.
+Wat kan je doen als schaamte de dynamiek heeft vergiftigd? Dan is er binnen relationele coaching een prachtig en eenvoudig instrument: **de ReDo (het opnieuw doen)**.
 
-Natuurlijk, we zijn geen computers: de *UnDO* bestaat niet1. Maar wanneer er een interactie is geweest waarin iemand zich beschaamd voelde (door een botte opmerking, bijvoorbeeld, of een grap ten koste van de ander, of een situatie waarin iemands grenzen werden weggelachen), dan helpt het niet om te blijven debatteren over wie er gelijk had. 
-DAn kan je beter zo snel mogelijk (als mogelijk!) de *ReDo* doen. Door letterlijk te zeggen:  *"Stop. Dit ging helemaal verkeerd. Maar wat ik eigenlijk had willen zeggen is..."*
+Natuurlijk, we zijn geen computers: de *UnDO* bestaat niet. Maar wanneer er een interactie is geweest waarin iemand zich beschaamd voelde (door een botte opmerking, bijvoorbeeld, of een grap ten koste van de ander, of een situatie waarin iemands grenzen werden weggelachen), dan helpt het niet om te blijven debatteren over wie er gelijk had.  
+Dan kan je beter zo snel als je het door hebt (als mogelijk!) de **ReDo** doen: terugkomen op je beschaming en zeggen wat je eigenlijk wilde zeggen, maar dan zonder die beschaming - letterlijk: *"Stop. Dit ging helemaal verkeerd. Maar wat ik eigenlijk had willen zeggen is..."* Zo kun je zoveel mogelijk schaamte voorkomen voordat die zich vastzet.
 
 Een ReDo geeft het zenuwstelsel een corrigerende ervaring in het hier-en-nu. Je veegt de schaamte niet onder het tapijt, maar haalt de giftige angel eruit door ter plekke een warme, respectvolle bedding te bieden. Dat herstelt de hechtingsveiligheid sneller dan urenlang intellectualiseren.
 
@@ -84,3 +82,8 @@ Een ReDo geeft het zenuwstelsel een corrigerende ervaring in het hier-en-nu. Je 
 - **Kennisbank Kink-Aware Coach (Hans West):**
   - [De emotieverdubbelaar: affectlogica, meta-emoties en escalerend denken](../over-emoties/de-emotie-verdubbelaar-en-affectlogica.md)
   - [Cube of Consent](../cube-of-consent/README.md)
+
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)*

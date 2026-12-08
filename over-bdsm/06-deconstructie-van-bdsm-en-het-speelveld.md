@@ -57,6 +57,17 @@ De subjectieve beleving van de letters varieert sterk per individu en per relati
   - Van een puur incidentele, technische speelband (twee mensen die samen één avond touwtechnieken of impact verkennen)
   - Tot een 24/7 D/s-relatie met een diep gedeeld fundament (gezamenlijk huishouden, kinderen, financiën, zie het [Gateau-model](01-het-gateau-model-relatielagen.md)).
 
+### C. Situationele versus relationele rolbeleving (en persoonlijke afstemmingsassen)
+Binnen de scene bestaat een wezenlijk verschil in hoe **relationeel** iemands BDSM-rol is:
+- **Situationele / seksuele rolbeleving:** Sommige mensen kunnen hun rol (bijv. sub of Dom) direct voelen vanuit seksuele behoefte of spelzin, vrijwel ongeacht met wie zij spelen.
+- **Relationele rolbeleving:** Andere mensen willen juist een specifieke persoonlijke band - en hebben die band ook werkelijk nodig om overgave of leiderschap überhaupt te kunnen opbrengen.
+
+> Dat iemand op FetLife *"sub"* achter zijn of haar naam heeft staan, betekent nadrukkelijk **niet** dat je die persoon zomaar als *jouw* sub kunt behandelen.
+
+Naast deze relationaliteit van de rol zijn er nog twee persoonlijke assen die in de zoektocht naar een partner en in relatietherapie sterk bepalen of afstemming soepel loopt:
+- **Opwindingstempo (*Fast ignition* versus *Slow burners*):** Mensen die snel 'aangaan' tegenover mensen die meer tijd, opbouw en opwarming nodig hebben.
+- **Emotioneel energietemperament (*Duikboten* versus *High flyers*):** Mensen die eerder neigen naar verstilling, diep/groot gevoel en naar binnen keren (soms tot somberheid toe), tegenover mensen die in enthousiasme, activiteit en extraversie bij wijze van spreken een dubbele looping maken. Wanneer het verschil op een van deze assen te groot wordt ervaren, vraagt dat bewuste taal en afstemming tussen partners.
+
 ---
 
 ## 3. Consent, gelijkwaardigheid en polariteit
@@ -135,9 +146,60 @@ Binnen de belevingswereld van de masochist onderscheid ik twee fundamentele moti
 2. **Masochisme vanuit Overgave en Dienstbaarheid:**  
    De fysieke pijn is op zichzelf niet lekker of plezierig. De voldoening zit in de **symbolische betekenis**: het verdragen van de sensatie als een offer voor de Dominant, als uiting van toewijding, of om te voldoen aan een diepe behoefte aan geleide vernedering en reiniging (zie [Document 02: Techniek-Betekenis](02-techniek-versus-betekenis.md)).
 
+### Nuances in pijnbeleving: regie, stressregulatie, rol-asymmetrie en de veiligheidsparadox
+De rode draad in gezond pijnspel blijft **vertrouwen, veiligheid en betekenis**: pijn wordt dragelijk of zelfs plezierig door wat de sadist ermee doet en welke intentie erachter zit. In de praktijk vallen daarbij vijf belangrijke nuances op:
+- **Controle en zelfbeeld:** Het laten toebrengen van pijn hoeft iemands zelfwaarde niet aan te tasten — juist wanneer het een eigen keuze is en de regie bij jezelf blijft (en niet door *masking*, aanpassing of dwang bij de ander terechtkomt).
+- **Pijn als 'medicatie' bij stress:** Sommige mensen gebruiken pijn bij hoge stress als regulatiemiddel, waarbij drie motieven onderscheiden kunnen worden:
+  1. **Ontspanning** (fysieke ontlading van opgebouwde spanning);
+  2. **Regie en draaglijkheid** (pijn draaglijker maken door het gevoel de pijn zelf in de hand te hebben);
+  3. **Agressie naar zichzelf** (naar binnen gerichte agressie — een belangrijk signaal om scherp op te blijven in zelfonderzoek en begeleiding).
+- **Sadisme, masochisme en seksualiteit (rol-asymmetrie):** Sadisme en masochisme stellen niet altijd dezelfde voorwaarden aan aantrekkingskracht of gender. Zo kan iemand in een masochistische rol een seksuele klik nodig hebben ongeacht gender, terwijl sadistisch plezier bij bepaalde partners (bijv. een mannelijke of non-binaire partner) juist wegvalt en ongemak geeft. Ook zijn sadisme en masochisme voor veel mensen niet tegelijkertijd beleefbaar.
+- **De schijnbare tegenstelling tussen veiligheid en onveiligheid:** Veiligheid maakt pijn dragelijk, terwijl onvoorspelbaarheid en chaos juist de spanning voeden — mede omdat het rationele denken dan stilvalt. Die twee sluiten elkaar niet uit: de **relationele veiligheid** is de bedding waarbinnen gecontroleerde onvoorspelbaarheid kan werken.
+- **Wederzijds welbevinden als relationele kern:** Aandacht voor wederzijds welbevinden achteraf vormt de kern van pijnspel — niet alleen in vaste relaties, maar óók bij korte ontmoetingen (zie [Document 03: Neurochemie, Drop & Aftercare](03-neurochemie-drop-en-aftercare.md)).
+
 ---
 
-## 6. Verbindingen binnen de kennisbank
+## 6. Taboo-play, thigmofilie en makkelijke stopwoorden
+
+### Taboo-play en ageplay als volwassen rollenspel
+Binnen BDSM raken vormen als *ageplay*, *family play*, verhoor- of 'verkrachtings'-scenario's direct aan maatschappelijke taboes. Juist de lading van het verbodene geeft in een jonge levensfase soms kriebels die zich later seksualiseren (*Neurons that fire together, wire together* - en 105 orgasmes later is het een fetish).
+
+Toch is **taboo-play** wezenlijk iets anders dan misbruik, net zo min als agentje en diefje spelen een misdrijf is. Twee dingen maken het volledige verschil:
+1. **De intentie:** geil plezier, speelsheid en het verkennen van grenzen, in plaats van het toebrengen van echte schade;
+2. **Volwassen consent:** duidelijke rollen tussen instemmende volwassenen die de gevolgen kunnen overzien.
+
+### Thigmofilie
+Een bruikbaar begrip binnen bondage, omsluiting en fysiek spel is **thigmofilie**: een sterke behoefte aan fysiek contact en de geborgenheid van een kleine, omsloten ruimte (afgeleid van het Oudgriekse werkwoord *thingano*, aanraken). Voor veel onderdanigen verklaart dit waarom strak ingepakt worden, touw of een kleine ruimte diep kalmerend werkt voor het zenuwstelsel.
+
+### Makkelijke stopwoorden en wakkere spelleiding
+Een stopwoord moet moeiteloos en reflexmatig over de lippen komen, juist wanneer iemand door adrenaline of endorfines niet meer helder kan nadenken. Gebruik als dominant daarom bij voorkeur het eigen, vertrouwde stopwoord van je speelpartner in plaats van een nieuw, exotisch woord te eisen. En belangrijker nog: **merk je als dominant dat je partner in een non-verbale subspace wegzakt, dan stop of vertraag je uit jezelf** - daar heb je geen verbaal stopwoord voor nodig.
+
+---
+
+## 7. De driehoek van seks, zelf-definitie en het label BDSM
+
+*(Aanvulling op basis van praktijk- en podcastreflecties)*
+
+### De driehoek van seks: intimiteit, frictieseks en fetish-seks
+Veel verwarring rond BDSM en intens spel ontstaat doordat we in onze cultuur nogal snel doen alsof seks maar één ding is. In de praktijk werkt een eenvoudige driehoek met drie verschillende ingangen verhelderend:
+- **Intimiteit (verbinding):** nabijheid, warmte, gezien worden, aanraking en emotionele afstemming; de lichamelijke prikkel is ondergeschikt aan het samenzijn.
+- **Frictieseks (fysieke lust en ontlading):** de directe, frictie-gebaseerde kant van seks — geilheid, fysieke spanning, vooral gericht op klaarkomen.
+- **Fetish-seks (prikkel, lading en spel):** opwinding of voldoening uit een specifiek materiaal, scenario, taboe, machtsdynamiek of pijnprikkel.
+
+Soms ligt de nadruk op één hoek, soms op twee, en soms komen ze alle drie samen — maar dat *hoeft* niet. Bij impactplay of vrijwillig lijden geniet iemand vaak een uur lang intens in de hoek van **fetish-seks** en ervaart tegelijk diepe **intimiteit**, zonder dat er een seconde genitale **frictieseks** aan te pas komt. Voor stellen voorkomt het hardop benoemen van de hoek waarin je vanavond zit onnodige misverstanden.
+
+> *"Als je in je seksualiteit alleen van porno leert, of als je in de romantische liefde alleen van Disneyfilms leert, dan ben je slecht geïnformeerd!"*
+
+### Zelf-definitie en de 'heerlijke rommeligheid van relaties'
+Labels binnen BDSM zijn nooit strakke hokjes. Mensen kunnen impactplay als *"zonder meer prettig"* ervaren en zichzelf toch niet als masochistisch zien; ze kunnen bont-en-blauw geslagen worden en dat gevoelsmatig juist als het **tegenovergestelde** van huiselijk geweld beleven; of ze bepalen als sub zelf in hoeverre ze aan D/s-regels voldoen en ervaren toch een 24/7-relatie. Dat is de *heerlijke rommeligheid van relaties*.
+
+### Het label BDSM als kanaal voor 'Vanilla' — en het taboe op sekswerk
+- **BDSM als kanaal:** Ook in 'vanilla' relaties spelen soms heftige machtsdynamieken of intense seksuele handelingen (zoals verwurging) onder het mom van geile seks. Minder afstandelijk kijken naar het label BDSM kan helpen om die energie bewuster en veiliger te kanaliseren in plaats van dat machtsproblemen ontsporen.
+- **Weerstand tegen het label sekswerk:** De grote maatschappelijke weerstand tegen sekswerk maakt dat betaalde seksuele of kinky diensten vaak krampachtig anders worden genoemd — terwijl sekswerk tegelijkertijd een van de grotere uitgaveposten in onze samenleving is.
+
+---
+
+## 8. Verbindingen binnen de kennisbank
 
 - [**01: Het Gateau-Model**](01-het-gateau-model-relatielagen.md) - Hoe de 'Band' (Cake) en de rollen van D/s (Topping) zich tot elkaar verhouden.
 - [**02: Techniek versus Betekenis**](02-techniek-versus-betekenis.md) - Waarom dezelfde impact (slag) voor de één primair genot is en voor de ander toewijding/overgave.

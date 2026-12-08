@@ -1,4 +1,0 @@
-Esther Perell benoemt wat we vroeger wel **frustratie intolerantie** noemden. we streven naar een frictionless world.
-
-Samenvatting
-Esth betoog is dat de samenleving alles makkelijker heeft gemaakt behalve het samenzijn: een "frictieloze" samenleving haalt juist de stappen weg die het leren vormen, zoals het benoemen, het identificeren en het internaliseren. Mensen zijn niet perfect en zullen teleurstellen, tegenspreken en uitdagen, maar het is door daarmee te werken en naast elkaar te blijven staan dat verbinding ontstaat; elk obstakel — een plan, een verwachting, het gevoel van een ander — wordt nu steeds sneller als iets gezien dat uit de weg moet. Een deelnemer vulde aan dat mensen moeten leren dat dopamine ook bij het leren van dingen hoort en niet alleen bij het bereiken van dingen, en dat juist zij verder komen in deze wereld.

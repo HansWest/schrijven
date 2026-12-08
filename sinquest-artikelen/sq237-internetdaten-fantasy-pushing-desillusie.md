@@ -98,9 +98,27 @@ Hoe kom je hieruit als je tóch online contact wilt leggen? Door radicaal te wei
 
 ---
 
+## 6. Hechtingspatronen in actie en Slow Dating
+
+> Patronen in daten ontstaan regelmatig door hechtingsstijl in actie...
+
+Achter de manier waarop we daten - of we juist te snel escaleren in dates, of juist weer afhaken omdat *"het het niet helemaal is"* - zitten vaak duidelijke hechtingspatronen. Dat afhaken op kleine imperfecties is regelmatig ook een subtiele manier om onszelf op afstand te houden bij meer vermijdende hechtingspatronen.
+
+Als je serieus aan het daten bent, of aan het daten bent met hechtingsproblematiek, dan raad ik vaak **Slow Dating** aan (*awareness-dating*). Daarbij helpt het om eerlijk naar jezelf te kijken:
+- Wat is het patroon dat bij mij in de weg staat, en wat wil ik daaraan veranderen?
+- Of zeg ik wel dat ik wil daten, maar wil ik eigenlijk helemaal geen echte verdieping van contact? Want uiteindelijk is het toch vaak ons *gedrag* dat laat zien wat er aan de hand is in de binnenwereld.
+- En wat we aantrekkelijk vinden in onze partner(s) is vaak veelzeggend over wat onze onderliggende behoefte *eigenlijk* is.
+
+---
+
 ## Literatuur- en bronverwijzingen
 
 - **SinQuest Podcast (Hans West, Miss V & Dirk):** SinQuest #237: *Internetdaten en de datingdesillusie* (te beluisteren via de [SinQuest hoofdpagina op Spotify](https://open.spotify.com/show/4EnS1R8Lxw8yMrOI6fe42p)).
 - **Kennisbank Kink-Aware Coach (Hans West):**
   - [Gedachten en overwegingen bij SinQuest #79: Schaamte & Seks](sq079-schaamte-en-seks.md) - *Over het belang van vertraging en het tempo-kompas.*
   - [De valkuil van troebele wederkerigheid](../artikel-aanzetten/de-valkuil-van-troebele-wederkerigheid.md) - *Over de dynamiek van transactiedenken en contactarmoede.*
+
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)*

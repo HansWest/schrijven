@@ -26,7 +26,7 @@ Ook de route naar seksualiteit wordt bij neurodiversiteit sterk gekleurd door se
 
 Neem een klassiek voorbeeld als **tongzoenen**. In de neurotypische 'vanilla'-scripting wordt zoenen gezien als de vanzelfsprekende eerste opstap naar erotiek. Maar voor iemand met tactiele of smaak-overgevoeligheid kan een natte tong in de mond op slag voelen als een sensorische verschrikking: klam, onvoorspelbaar en *"gewoon goor"*.
 
-Dat betekent niet dat er geen verlangen is. Het betekent dat het lichaam op een andere manier wakker gekust moet worden:
+Dat betekent niet dat er geen verlangen is. De manier waarop je tot seksualiteit komt, kan vanuit gevoel zijn of juist vanuit berekening en bewuste keuze. Het lichaam moet simpelweg op een eigen manier wakker worden:
 - Soms begint het bij het lijf (via stevige, voorspelbare druk of duidelijke handelingen) en moeten het hart en het hoofd later aanhaken;
 - Soms begint het bij het hoofd (fantasieën, duidelijke kaders, kinky afspraken) en heeft het fysieke lijf tijd nodig om te ontdooien;
 - Soms begint het bij affectieve verbinding en moet de sensoriek voorzichtig worden afgetast.
@@ -47,7 +47,7 @@ Let er maar eens op wat er gebeurt rondom alledaagse routines:
 De klassieke valkuil is dat de ene partner de procescontrole niet kan loslaten: *"Als jij het niet precies doet zoals ik het in mijn hoofd heb, doe je het fout."* 
 
 Maar volwassen partnerschap vraagt om **de kunst van het verdragen**:
-1. **Beoordeel op het resultaat, niet op de route:** Als de badkamer schoon is en de rekeningen zijn betaald, doet het er niet toe of het met een tandenborstel of met Excel is gebeurd.
+1. **Beoordeel op het resultaat, niet op de route:** Als de badkamer schoon is en de rekeningen zijn betaald, doet het er niet toe of het met een tandenborstel of met Excel is gebeurd (zolang het natuurlijk geen trucje is om er extra tijd mee kwijt te zijn en we uren tegen elkaar gaan wegstrepen).
 2. **Kijk toe zonder in te grijpen:** Gun jouw partner de ruimte om het op zijn of haar eigen tempo en manier te doen (inclusief het maken van 'fouten' in jouw ogen).
 3. **Durf te leunen:** Gun jezelf dat jouw partner jou mag aanvullen. Juist het vertrouwen dat de ander de taak volbrengt - ook al wijkt de methode af - maakt dat je de last van het managen echt van je schouders kunt laten glijden.
 
@@ -80,7 +80,7 @@ En wat gebeurt er als je 's avonds thuiskomt?
 - Jouw sociale batterij staat op min tien procent;
 - Je ploft als een 'dood vogeltje' apathisch op de bank, niet meer in staat om een woord uit te brengen of een knuffel te verdragen.
 
-Voor de partner die de hele dag heeft uitgekeken naar contact, voelt dit als een keiharde klap en een oneerlijke afwijzing: *"Voor je collega's heb je alle gezelligheid van de wereld, maar voor mij heb je helemaal niets over."*
+Voor de partner die de hele dag heeft uitgekeken naar contact, voelt dit als een keiharde klap en een oneerlijke afwijzing: *"Voor je collega's heb je alle gezelligheid van de wereld, maar voor mij heb je helemaal niets over."* Dat geldt overigens net zo goed voor neurotypische relaties: als je al je energie aan de kinderen of aan je werk geeft en er niets meer overblijft voor je partner, schuurt dat precies op dezelfde plek.
 
 Het helpt enorm om dit patroon eerlijk te erkennen:
 - Zie de lege batterij niet als een gebrek aan liefde, maar als een fysiologische uitputting;
@@ -95,7 +95,7 @@ In vriendschappen laten we elkaar over het algemeen wonderbaarlijk makkelijk vri
 
 Maar zodra het om een liefdesrelatie gaat, schieten we opeens in een eisende kramp. We verwachten dat de ander exact denkt, voelt, reageert en opruimt zoals wij dat willen.
 
-Liefdesrelaties kunnen een hoop leren van vriendschappen:
+Liefdesrelaties — en net zo goed werkrelaties — kunnen een hoop leren van vriendschappen, zeker ook om **masking** zoveel mogelijk te voorkomen:
 - **Ken elkaars gebruiksaanwijzing:** Wees glashelder over jouw specifieke handleiding (*"als ik zó reageer, betekent het X; als ik dít nodig heb, werkt Y"*);
 - **Accepteer de eigenaardigheden:** Stop met vechten tegen de natuurlijke bedrading van jouw partner;
 - **Laat elkaar vrij om te zijn wie je bent:** Echte intimiteit is niet dat we samensmelten tot één identiek wezen, maar dat twee verschillende mensen met plezier en mildheid leren samenleven.
