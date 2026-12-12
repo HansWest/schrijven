@@ -67,3 +67,15 @@ Een gezonde relatie is geen statisch contract waarin je achterover kunt leunen i
 
 Dat is wat een scherpe cliënt in mijn praktijk ooit kernachtig samenvatte als de **"gezond-onveilige relatie"**: gezond, omdat er diepe liefde en integriteit is; 'onveilig', omdat de liefde levend en autonoom blijft en nooit verwordt tot een vanzelfsprekende gevangenis.
 
+### Aanvulling: 'Relateren' als werkwoord en gezond-onveilig versus ongezond-onveilig
+
+*(Nieuwe aanvulling op basis van vervolgaantekeningen over gezonde relaties)*
+
+- **'Relateren' in plaats van 'relatie':** Zie een relatie niet als een vaststaand bezit, maar als een doorlopend werkwoord - één continu gesprek waarin angst, verdriet en opwinding onvermijdelijk meekomen zodra je je kwetsbaar verbindt.
+- **Tweezijdige introspectie bij triggers:** Omdat partners elkaar onvermijdelijk boos maken en raken, vraagt een trigger om zelfonderzoek aan *beide* kanten:
+  1. *Waarom raak ík hierdoor getriggerd?* (Welke reactie ontstaat er in mij?)
+  2. *Waarom trigger ik de ander?* (Ben ik me ervan bewust wat ik doe, en hoe kan ik op een andere, directere manier uitnodigen wat ik blijkbaar graag van mijn partner wil?)
+- **Gezond-onveilig versus ongezond-onveilig:** De kernvraag is niet *"Is mijn relatie veilig?"*, maar in welke vorm van onzekerheid je samen zit:
+  - **Gezond-onveilig relateren:** Je weet niet met garantie wat de toekomstige uitkomst wordt, maar je voelt het gegronde vertrouwen dat de ander samen met jou *wil blijven relateren*.
+  - **Een ongezond-onveilige relatie:** Jij of je partner eist krampachtig de zekerheid dat jullie altijd bij elkaar zullen blijven en/of de garantie dat de ander je nooit pijn zal doen (bijvoorbeeld door je ooit te verlaten).
+

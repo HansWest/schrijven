@@ -23,6 +23,9 @@ Gezonde relationele opbouw vraagt om een ander tempo:
 1. [**01: Tien waarheden over aantrekking en zelfrespect**](01-tien-waarheden-over-aantrekking-en-zelfrespect.md)  
    *Waarom aantrekking niet maakbaar is, waarom aanpassen en te veel inspanning te vroeg juist druk geven, en hoe zelfrespect en eigen ontwikkeling het fundament vormen.*
 
+2. [**02: Tien principes voor duurzaam daten en persoonlijke ontwikkeling**](02-tien-principes-voor-duurzaam-daten.md)  
+   *Mindsets en gedragingen boven snelle trucjes: oprechte nieuwsgierigheid, meditatie tegen aanspreekspanning, logistiek, stijl als communicatie, specifieke directheid, voorbij het White Knight-ideaal, leergierigheid in bed en nuchter omgaan met feedback.*
+
 ### Praktijkgidsen in Integrative Relationship Coaching (IRC)
 
 Voor de concrete psychologie en gedragsmodellen van het daten verwijs ik daarnaast naar de uitgewerkte dossiers in **Integrative Relationship Coaching (IRC)**:

@@ -41,7 +41,16 @@ KNOWN_CLOUDFLARE_DOMAINS = [
     "guilford.com",
     "harpercollins.com",
     "github.com",
-    "wikipedia.org"
+    "wikipedia.org",
+    "facebook.com"
+]
+
+# Eigen/bekende domeinen met afwijkend SSL-certificaat (bijv. doorverwijsdomeinen)
+KNOWN_SSL_EXEMPT_DOMAINS = [
+    "kinkinderelatie.nl",
+    "kinkawarecoach.com",
+    "praatmethans.nl",
+    "kinkytalks.nl"
 ]
 
 def extract_title(html_text):
@@ -111,7 +120,7 @@ def check_url_content(url, timeout=10):
         try:
             req = urllib.request.Request(url, headers=headers)
             ctx = None
-            if "kinkinderelatie.nl" in url:
+            if any(domain in url for domain in KNOWN_SSL_EXEMPT_DOMAINS):
                 import ssl
                 ctx = ssl.create_default_context()
                 ctx.check_hostname = False
@@ -137,7 +146,7 @@ def check_url_content(url, timeout=10):
                 continue
             for domain in KNOWN_CLOUDFLARE_DOMAINS:
                 if domain in url:
-                    if e.code in [403, 429, 503]:
+                    if e.code in [400, 403, 429, 503]:
                         return True, f"Domein actief [HTTP {e.code} bot-bescherming door {domain}]"
             return False, f"HTTP Error {e.code}: {e.reason}"
         except Exception as e:

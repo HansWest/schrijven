@@ -72,3 +72,23 @@ Wat werkt dan wél wanneer de emotionele golven hoog gaan?
 
 Wanneer een man deze rust belichaamt, hoeft de vrouw niet langer de controle te grijpen uit angst. Zij kan ontspannen in het vertrouwen dat er een rots staat die niet breekt.
 
+---
+
+## 5. Aanvulling: Initiatief, aandachtsregie en eigen koers door de relatiefasen heen
+
+*(Nieuwe aanvulling op basis van boeknotities over verschuivingen in initiatief, aandacht en respect over relatiefasen - [exacte boektitel/auteur nog te verifiëren door auteur])*
+
+### 1. Initiële dating en eigenwaarde
+- Wie een eerste uitnodiging volledig vrijblijvend insteekt, plaatst de ander ongemerkt bij voorbaat in de rol van beoordelaar van zijn waarde. Een man die zijn eigen waarde kent, kiest zelf een duidelijke richting of plek en nodigt haar uit om daarbij aan te sluiten.
+- De sociale omgeving van de vrouw observeert en toetst vaak hoe standvastig een man blijft; haar eigen ontspanning en houding stemmen daar mede op af.
+
+### 2. Regie over communicatie en aandacht
+- Aandacht en bereikbaarheid zijn waardevol zolang ze voortkomen uit keuze en niet uit reflexmatige plicht. Door niet op elk bericht onmiddellijk op de sprong te staan en een gesprek ook zelf af te ronden, blijft contact een levendige prikkel in plaats van een uitputtende verplichting waaraan voldaan moet worden (zie ook [Tien waarheden over aantrekking en zelfrespect](../over-relaties/over-relaties-starten/01-tien-waarheden-over-aantrekking-en-zelfrespect.md)).
+- Bij onredelijk gedrag of frictie werkt direct sussen of reflexmatig geruststellen averechts; sterker is om rustig de spiegel terug te geven (bijvoorbeeld door te vragen of zij zelf vindt dat haar gedrag deze reactie rechtvaardigt).
+
+### 3. Dynamiek op de lange termijn: leiderschap en eigen doelen
+- **Omgaan met kleine provocaties of 'liefdestesten':** Reageer niet overdreven of dramatisch, maar pas je investering van tijd en aandacht rustig aan op hoe het contact verloopt. Zodra gevolgen helder gekoppeld blijven aan gedrag, herstelt de balans sneller dan via eindeloze discussies.
+- **De valkuil van *"alles voor haar doen om haar te behouden"*:** Op de lange termijn boet een man aan respect in wanneer hij zichzelf wegcijfert uit verlatingsangst; dat wordt eerder als *needy* ervaren dan als liefdevol.
+- **Wrok bij wegvallend richtinggevoel:** Wanneer de man stopt met richting geven en de vrouw het gevoel krijgt dat zij de hele relatie moet dragen, groeit bij haar wrok en dooft het fysieke verlangen uit.
+- **Eigen missie als anker:** Uiteindelijk hecht een partner zich dieper aan een man die doelen nastreeft die er werkelijk toe doen - ongeacht of zij toekijkt of niet.
+

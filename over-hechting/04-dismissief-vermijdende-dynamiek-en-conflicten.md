@@ -145,4 +145,27 @@ Drie verborgen valkuilen in de omgang met een ontwijkende partner:
 - **De *defectiveness*-wond (identiteitsschaamte):** Veel dismissief-vermijdende mensen dragen een diepe *defectiveness*-wond uit een jeugd met chronische kritiek en weggewuifde emoties. De geïnternaliseerde schaamte raakt niet het gedrag (*"wat je deed is slecht"*), maar de identiteit (*"er is iets mis met mij / ik ben slecht"*).
 - **Triggers en verloop:** Waargenomen kritiek en heftige emotionaliteit bij de ander prikkelen deze wond direct. Wie als kind geen emotionele afstemming kreeg, ervaart emoties van de ander als alarmsignaal dat er iets goed mis is. Eerst volgt soms verdediging, of zelfs *fawning* en snelle verontschuldigingen, maar het eindresultaat is deactivering: afsluiten en wegvluchten. Omdat ze hun eigen emoties moeilijk kunnen voelen en verwerken, raken ze snel overspoeld door die van de ander.
 - **Geen ervaring met conflictreparatie:** Dismissief-vermijdenden groeiden vaak op in huishoudens waar conflicten niet werden uitgepraat: bij een probleem verspreidde iedereen zich en deed daarna alsof er niets aan de hand was, zonder formele reparatie. In volwassen relaties weten ze daardoor vaak niet *hoe* je een conflict repareert — en ze denken vaak niet eens dat repareren normaal is. Hun grootste relationele verlangen is dan ook **amicabiliteit en lichtheid**: geen ruzie, geen kritiek, makkelijk en vredig.
-- **Oplosbaar (*state*, geen vaste *trait*):** Dit zijn geen onveranderlijke persoonlijkheidskenmerken, maar toestandspatronen (*state*-niveau) die specifiek geactiveerd worden rond intimiteit — en dankzij de flexibiliteit van het brein zijn ze te bewerken en te verzachten.
+- **Oplosbaar (*state*, geen vaste *trait*):** Dit zijn geen onveranderlijke persoonlijkheidskenmerken, maar toestandspatronen (*state*-niveau) die specifiek geactiveerd worden rond intimiteit - en dankzij de flexibiliteit van het brein zijn ze te bewerken en te verzachten.
+
+---
+
+## 9. Aanvulling: Neurobiologische 'pruning' van kwetsbaarheid, botsing met angstig-vermijdend en het relatieverloop
+
+*(Nieuwe aanvulling op basis van vervolgaantekeningen over afwijzend-vermijdende hechting)*
+
+### De neurobiologie van emotionele kwetsbaarheid (*pruning*)
+Voor een afwijzend-vermijdende (*dismissive avoidant*) partner is emotionele kwetsbaarheid vaak een volstrekt onbekend concept - vergelijkbaar met het beschrijven van water aan iemand die er nog nooit mee in aanraking is geweest:
+- **Wegsnoeien van ongebruikte paden (*pruning*):** Wanneer kwetsbaarheid en co-regulatie in de vroege jeugd zijn uitgeschakeld, snoeit het brein ongebruikte neurale verbindingen weg. Daardoor ontbreken vaak letterlijk de banen om toegang te krijgen tot eigen emoties, ze te begrijpen en er woorden aan te geven.
+- **Neuron voor neuron opbouwen:** In therapie of coaching moet daarom bij de absolute basis worden begonnen door het vermogen en de hersenchemie rond kwetsbaarheid stap voor stap opnieuw aan te leggen. *(Openstaande onderzoeksvraag: hoe lang duurt het in de praktijk feitelijk om dit vermogen neuron voor neuron op te bouwen?)*
+
+### Dynamiek tussen angstig-vermijdend (*fearful avoidant*) en afwijzend-vermijdend
+- In de conflictcyclus ervaart de angstig-vermijdende partner chronisch onvervulde behoeften, terwijl de afwijzend-vermijdende partner buiten de relatie vaak *people-pleast*, opgaat in werk of hobby's, weinig emotionele verbinding maakt en conflictherstel uit de weg gaat.
+- Wanneer de angstig-vermijdende partner uitlegt wat nodig is (emotionele nabijheid en kwetsbaarheid), klinkt dat voor de afwijzend-vermijdende partner als een vreemde taal: diegene vat 'nabijheid' puur fysiek of praktisch op (bijvoorbeeld naast elkaar op de bank zitten) en heeft geen referentiekader voor een ander soort relationele nabijheid.
+
+### Mogelijk fasenverloop in de relatie ("van de klif")
+*(Niet bij iedereen identiek, maar een veelvoorkomend patroon)*
+1. **Sterk begin en het 'van-de-klif'-moment:** Aanvankelijk attent en betrokken, waardoor de partner zich geliefd en verzorgd voelt. Na een mijlpaal (*hallmark*-moment) vallen aandacht, affectie en afstemming plotseling weg, terwijl de vermijdende partner ontkent dat er iets mis is.
+2. **Blijven zonder echt commitment:** Wil niet echt vertrekken maar ook geen volle emotionele toewijding geven, en houdt een *situationship*-achtige toestand in stand (soms zelfs tot in een huwelijk), vaker gedreven door sociale verwachting dan door eigen verlangen - zeker naast een angstig gehechte partner die blijft trekken.
+3. **Afleiding en onbewuste verwaarlozing:** Stort zich op werk of hobby's en grijpt elk excuus aan om intimiteit en affectie te mijden, vaak zonder zich bewust te zijn van de emotionele verwaarlozing.
+4. **Conflict activeert schaamte:** Kritiek of onvrede raakt direct de eigen *defectiveness*-wond (*"ik ben niet genoeg"*), wat leidt tot onderdrukking in plaats van gesprek.
+5. **Defensief afsluiten en eindeloze cyclus:** Sluit volledig af in de hoop dat de ander het onderwerp laat rusten en vergeet. De partner wordt kritischer, de vermijdende partner afstandelijker - terwijl diegene simpelweg niet kan voorleven hoe wederkerige affectie en afstemming eruitzien, omdat dat referentiekader zelf ontbreekt.
