@@ -34,12 +34,6 @@ Sluit af met:
 
 Kan je de inhoud van deze .md vertalen naar een .htm die door wordpress (Dus dat is geen div's en SPAN's) en css is niet nodig)x gebruikt kan worden (schema's moeten misschien vertaald worden naar tables)
 
-### schrijfstijl-verbeteringen
-
-
-kijk naar de veranderingen die ik heb doorgevoerd en vertaal dat naar algemeenheden ter verbetering van de schrijfstijl
-
----
 
 ## FET samenvatting
 
@@ -52,11 +46,17 @@ Sluit af met:
 *[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)* 
 "
 
+====
+
+### schrijfstijl-verbeteringen
+
+kijk naar de veranderingen die ik heb doorgevoerd en vertaal dat naar algemeenheden ter verbetering van de schrijfstijl
+
 ---
 
 ## Vaste structuur sq*.md gelijktrekken
 
-Trek de actieve `sq*.md` gelijk met de vaste opbouw van de eerdere SinQuest-artikelen (zonder inhoudelijk veel te veranderen -anders dan schrijffoutjes- en ZEKER zonder iets tussen `<@>` en `</@>` te veranderen):
+Trek de actieve `sq*.md` gelijk met de vaste opbouw van de eerdere SinQuest-artikelen (zonder nummering, en zonder inhoudelijk veel te veranderen -anders dan schrijffoutjes- en ZEKER zonder iets tussen `<@>` en `</@>` te veranderen):
 1. **Eén H1-kop** (`# SinQuest #<NNN>: <titel>`) — geen dubbele subkoppen of plakresten.
 2. **Direct bovenaan een intro-blockquote** met datum/duur, de **directe Spotify-link** (`🎙️ **Direct luisteren:** [...]`) en een korte cursieve samenvatting van de thema's.
 3. **De vaste SinQuest-intro** (`Met enige regelmaat ben ik te horen op podcasts van Dirk...`).
