@@ -62,6 +62,9 @@ HET ZELF NEGATIEF (-) │  ANGSTIG-         │ ANGSTIG-          │
 5. [**05: Angstig-vermijdende hechting (FA): de sabotagecyclus, de verraadwond en de muur van pijn**](05-angstig-vermijdende-sabotage-en-de-verraadwond.md)  
    *Waarom mensen met fearful avoidance hun eigen relaties saboteren; verlangen vs. angst voor pijn; de sabotagecyclus; stonewalling als 'pomp-test'; en het helen van de verraadwond.*
 
+6. [**06: De vijf patronen van 'codependency' door de bril van hechting**](06-codependency-door-de-bril-van-hechting.md)  
+   *Kritische kanttekening bij het AA-/CoDA-begrip codependency ('blaming the victim'), middelengebruik als versneller van bestaande relatiepatronen, de vijf CoDA-patronen (ontkenning, lage zelfwaarde, aanpassing, controle en vermijding) herleid tot hechtingsreacties, en draagkracht oefenen (o.a. een time-out 'toekomst geven').*
+
 ---
 
 ## Praktische koppelingen elders in de workspace

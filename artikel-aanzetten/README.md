@@ -58,8 +58,20 @@
 17. [**Internationale Dag van de Weduwen (23 juni): de eenzame vrouw achter in de aula**](internationale-dag-van-de-weduwen-kink-en-bdsm.md)  
     *Korte post voor 23 juni (International Widows' Day) voor kinksters en BDSM'ers over onzichtbare relaties, rouwen zonder loket wanneer een partner overlijdt, en praktische afspraken voor later.*
 
-18. [**De vijf patronen van codependency en de brug naar hechting**](codependency-patronen-en-hechting.md)  
-    *Kort artikel over de vijf CoDA-patronen van codependency (ontkenning, lage zelfwaarde, aanpassing, controle en vermijding), met directe bruggetjes naar hechtingspatronen en een overzichtstabel.*
+18. [**De vijf patronen van codependency door de bril van 'hechting' bekeken**](_gebruikt-in-westcoaching/codependency-patronen-en-hechting.md) *(gepubliceerd op WestCoaching)*  
+    *Uitgewerkt artikel (Quick & Longer Version) met een kritische kanttekening bij het AA-/CoDA-begrip codependency ('blaming the victim'), 'de codependencies' (ontkenning, lage zelfwaarde, aanpassing, controle en vermijding) herleid tot hechtingsreacties, en concrete oefenvaardigheden per patroon.*
+
+19. [**Sekswerk (deel 1): Sekswerk als keuze - voorbij schaamte, 'redders' en de herhalingsdwang-kaart**](sekswerk-01-keuze-redders-herhalingsdwang-en-plan-b.md)  
+    *Verschil tussen noodzaak/angst en autonome keuze (Deci & Ryan), waarom 'redders' omslaan naar 'aanklagers' (Karpman), weerwoord op de herhalingsdwang-kaart (Freud) en een concreet Plan B tegen hypervigilantie rond exposure.*
+
+20. [**Sekswerk (deel 2): Starten met sekswerk - KvK, geldzaken, vergunningen en je privacy bij registratie**](sekswerk-02-starten-kvk-geldzaken-vergunning-en-privacy.md)  
+    *Praktisch starten (exploitant vs. zelfstandig), inschrijven onder 'Overige dienstverlening', boekhouding en zakelijke bankrekening, en waakzaamheid rond gemeentelijke registratie (casus Den Haag / Autoriteit Persoonsgegevens & PROUD).*
+
+21. [**Sekswerk (deel 3): Gezond werken - soa-testen, vaccinaties en PrEP als gewone beroepsbescherming**](sekswerk-03-gezondheid-soa-testen-vaccinaties-en-prep.md)  
+    *Voorbij het soa-stigma: medische preventie als normaal beroepsrisico (vergelijkbaar met de zorg), gratis en anoniem testen via de GGD, het GGD-outreachberichtje, hepatitis B, HPV, PrEP en herpes (het koortslipvirus).*
+
+22. [**Sekswerk (deel 4): Online klanten vinden zonder jezelf weg te geven - platformen, advertenties en digitale veiligheid**](sekswerk-04-online-klanten-vinden-en-digitale-veiligheid.md)  
+    *Nederlandse advertentieplatformen en centrale werkomgevingen, wat er wél en nooit in je advertentie hoort, onherkenbaar fotograferen en het waterdicht scheiden van werk en privé.*
 
 ---
 
