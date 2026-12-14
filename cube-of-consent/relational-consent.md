@@ -17,7 +17,7 @@ En andersom is *affirmative legal consent* uiteindelijk de laatste noodmaatregel
 
 Maar in de levende praktijk van een intieme of kinky relatie schieten statische definities tekort:
 - We weten allemaal dat een speelpartner soms uit een eerste schrikreflex *"nee"* zegt tegen iets wat hij of zij diep vanbinnen eigenlijk wel wil en aankan, maar nog net niet durft.
-- En we weten evenzeer dat iemand soms *"ja"* zegt om de verkeerde redenen: uit angst om de ander teleur te stellen, uit pleasen, of vanuit een fawning-reflex.
+- En we weten evenzeer dat iemand soms *"ja"* zegt om de verkeerde redenen: uit angst om de ander teleur te stellen, uit pleasen, of vanuit een fawning-reflex. Juist bij ongelijkwaardige relaties is de **onderliggende emotie** (komt de instemming voort uit *angst*, of uit *lust en gunnen*?) een cruciale graadmeter voor werkelijk vrij consent.
 
 Betekent dit dat we consent maar overboord moeten gooien of dat we in een permanente staat van onveiligheid verkeren? Zeker niet. 
 

@@ -160,6 +160,25 @@ Maar zodra een spel **niet-ingewijde derden** betrekt (mensen die nergens van we
 
 ---
 
+## Aanvulling: Kink ontdekken, historische nuance en specifieke spelrisico's
+
+*(Nieuwe aanvulling op basis van vervolgaantekeningen over kink-ontdekking en risicobewustzijn)*
+
+### Manieren om kink te ontdekken
+Kink ontstaat of ontwaakt grofweg langs twee routes:
+- **Van binnenuit:** Een verlangen of gevoel dat al lang sluimert en op een gegeven moment een naam of vorm krijgt.
+- **Via een partner:** Je komt ermee in aanraking doordat een partner het inbrengt. Soms gaat er direct een plotseling belletje rinkelen (*"hé, dit past bij mij"*); vaker is het een kwestie van **gunnen** en rustig verkennen op de *Hot / Maybe / Not*-weegschaal.
+
+### Historische nuance rond de vroege seksuologie
+In veel populaire verhalen wordt Richard von Krafft-Ebing (*Psychopathia Sexualis*, 1886) genoemd als het startpunt van de medische beschrijving van seksuele variaties. Historisch gezien bouwde hij voort op eerdere auteurs, onder wie **Heinrich Kaan** (1844) en **Paul Moreau de Tours** (1877). Die vroege literatuur pathologiseerde vrijwel alles buiten voortplantingsseks - een erfenis waar we vandaag nog steeds van loskomen.
+
+### Aanvullende medische en porno-risico's
+- **Breathplay en bagging:** Naast choking brengt ook *bagging* (een zak over het hoofd) specifieke gevaren met zich mee: kleine zakken sluiten direct af, maar ook bij grote zakken stapelt CO2 zich snel op en kan vocht/condensatie of paniek tot acuut gevaar leiden (naast risico's als *bronchial drowning* bij vloeistofspel en druk op de baroreceptoren in de hals).
+- **Porno-normalisatie:** In porno worden extreme handelingen (zoals *waterboarden* in halfzit of wurgen binnen vanilla seks) genormaliseerd zonder de medische risico's of voorafgaande onderhandeling te tonen.
+- **Toiletplay (scat) versus golden showers:** Waar *golden showers* (plasseks) bij gezonde spelers relatief eenvoudig binnen *safer sex*-kaders te houden zijn, brengt *scat* (ontlasting) door darmbacteriën en pathogenen beduidend hogere infectie- en hygiënerisico's met zich mee die strikte voorzorg vereisen.
+
+---
+
 ## Verwijzingen en samenhang
 
 - [02: De Techniek-Betekenis Splitsing](02-techniek-versus-betekenis.md) - *Waarom handeling en betekenis twee verschillende dimensies zijn.*

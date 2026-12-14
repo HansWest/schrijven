@@ -128,6 +128,19 @@ In **Integratieve Relatiecoaching (IRC)** combineer ik deze vier wegen direct in
 
 ---
 
+## Aanvulling: Identiteitspilaren, seksualiteit in therapie en werken met somberheid
+
+*(Nieuwe aanvulling op basis van vervolgaantekeningen over therapie en coaching)*
+
+- **Seksualiteit en spiritualiteit als identiteitspilaren:** Binnen het integratieve mensbeeld (Petzold) zijn zowel seksualiteit als spiritualiteit/zingeving wezenlijke pijlers van identiteit, niet losse bijkomstigheden (naast lichamleijkheid, sociaal netwerk, materie en prestatie).
+- **Seksualiteit in therapie als no-go en narrationen versus narratieven:** In de spreekkamer blijft seksualiteit als fysieke handeling uiteraard een strikte no-go. Tegelijkertijd helpt het onderscheid tussen persoonlijke *narrationen* (iemands eigen levensverhaal) en grotere *narratieven* (culturele of professionele kaders) om ruimte te maken voor het *spreken* over seksualiteit zonder te pathologiseren.
+- **Praten over somberheid, werken met "X" en einde-leven-gedachten:**
+  - Er zijn twee wezenlijk verschillende manieren om over somberheid te praten: erin blijven rondcirkelen (versterkend) versus het van een kleine afstand onderzoeken.
+  - **Werken met "X":** Door een beladen of pijnlijk thema tijdelijk een neutrale werknaam ("X") te geven, ontstaat er ademruimte om het te bekijken zonder direct overspoeld te raken.
+  - **Einde-leven-gedachten:** In begeleiding werkt het versterken van redenen om *wél te leven* vaak vruchtbaarder dan uitsluitend hameren op *niet mogen sterven*.
+
+---
+
 ## 5. Literatuur en bronvermelding
 
 - **Petzold, H. G. (1993a).** *Integrative Therapie. Modelle, Theorien und Methoden für eine schulenübergreifende Psychotherapie*.  

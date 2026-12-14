@@ -207,6 +207,19 @@ Om de rijkdom van oldskool BDSM praktisch bruikbaar te maken voor vandaag, hante
 
 ---
 
+## Aanvulling: Self-collars, de paradox van de doorbitch en feest-etiquette
+
+*(Nieuwe aanvulling op basis van vervolgaantekeningen over scene-cultuur)*
+
+- **Self-collars en 'vanilla vetting':** Naast een halsband die door een Dominant wordt omgedaan, kiezen sommige onderdanigen bewust voor een *self-collar* als symbool van eigen autonomie en toewijding aan zichzelf. Daarnaast helpt *vanilla vetting* (iemand eerst in een gewone, dagelijkse context leren kennen) om te zien hoe betrouwbaar iemand is buiten de roes van een speelfeest.
+- **Van vrijhaven naar mainstream en de paradox van de doorbitch:** De kinkscene ontstond als vrijhaven voor misfits en neurodivergente mensen die na jaren van *masking* eindelijk het gevoel hadden: *"ik kom thuis"*. Naarmate feesten en dresscodes (zoals rubber of latex) meer mainstream werden, ontstond de paradox van de *doorbitch*: wat ooit bedoeld was als vrije expressie, dreigt soms om te slaan in een nieuw verplicht uniform.
+- **Respect en feest-etiquette in de praktijk:**
+  - *De Stradivarius-metafoor:* Wie een kostbaar instrument in handen krijgt, gaat er met uiterste zorg en aandacht mee om - zo werkt respect ook op de speelvloer.
+  - *Foto's en meekijken:* Op een feest geldt dat je altijd eerst toestemming vraagt voordat je dichtbij gaat staan meekijken of (waar überhaupt toegestaan) een foto maakt.
+  - *Eerste contact:* Onpersoonlijke copy-paste-berichten (en manosfeer-achtige jachtmentaliteit) staan haaks op de zorgvuldigheid die BDSM vraagt.
+
+---
+
 ## Literatuur- en bronverwijzingen
 
 - **BDSM History:** [Eras, figures, and how the subculture was built](https://bdsm-history.com/) & [Postwar leather scenes](https://bdsm-history.com/eras/postwar) - *Gedocumenteerde analyse van de naoorlogse subculturen en de relativering van latere 'Old Guard'-claims.*

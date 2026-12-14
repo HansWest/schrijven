@@ -1,0 +1,19 @@
+In mijn tweede kerststukje naar aanleiding van de **SinQuest Kinky Kerstcoach (#149, #150 en #151 - voor Tweede Kerstdag)** denk ik nog even verder over de laatste drie afleveringen van onze kerst-miniserie met Dirk.
+
+Een greep uit wat voorbijkomt:
+- **De grenzen van FetLife en *'You are next on the menu'*:** waarom ergens een ondergrens trekken helemaal niet verkeerd is, én waarom kinksters de opschuivende politieke seksnegativiteit niet moeten onderschatten;
+- **Breathplay, toiletplay en wat beelden normaliseren:** onverwachte risico's bij *bagging* en halsslagaders, het grote verschil in *safer sex* tussen toiletplay en *golden showers*, en wat er misgaat als mensen porno-beelden klakkeloos nadoen;
+- **Eer, respect en etiquette op feestjes (en in berichten):** mijn Stradivarius-vergelijking, waarom voor meekijken op een feestje precies dezelfde regel geldt als voor aanraken (*eerst vragen!*), en hoe luie copy-paste-berichten nieuwkomers de scene uit jagen;
+- **Seksualiteit in therapie en kerstbreuken:** waarom voelen in therapie altijd mag maar handelen een absolute *no-go* is (*narrationen* vs. *narratieven*), plus één scherpe vraag als je relatie rond de feestdagen kraakt;
+- **Santa-Claws en *'Fight'* versus boosheid:** waarom een felle sneer aan het kerstdiner vaak geen boosheid is maar een kat boven op de kast die ruimte zoekt - afgesloten met een tijdloze kerstwens (*"Het zijn net mensen!"*).
+
+Nieuwsgierig naar het volledige tweede deel?  
+👉 **Lees het hele artikel op:** [KinkindeRelatie.nl](https://kinkinderelatie.nl) *(directe artikellink nog in te vullen na publicatie)*  
+🎙️ **Beluister deel 4 t/m 6 op Spotify:** [SinQuest #149](https://open.spotify.com/episode/54lomLZKKUBCcnUB4coBxq?si=021f2a07769d4700) · [SinQuest #150](https://open.spotify.com/episode/66PPitHVUyb43GP7Jc4rK6?si=d77ee9c4b88f4cf9) · [SinQuest #151](https://open.spotify.com/episode/7uzDOzW6XcLI9UicgIF55O?si=7341de10b6f441d4)
+
+Met dank aan Dirk voor deze hele kerstreeks - en een mooie Tweede Kerstdag (of welk moment van het jaar je dit ook leest)!  
+Hans
+
+---
+
+*[Dit is een lijstje van de SinQuest Podcasts waar ik achteraf nog even over heb nagedacht↗](https://kinkinderelatie.nl/sinquest/)* 

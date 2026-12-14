@@ -98,6 +98,28 @@ Een onervaren Dominant raakt hierdoor van slag en vreest zijn gezag te verliezen
 
 ---
 
+## Aanvulling: Service-Dom versus fetish-dispenser, de nasmaak en drie soorten meesters
+
+*(Nieuwe aanvulling op basis van vervolgaantekeningen over dominantie)*
+
+### Service-Dom versus fetish-dispenser
+Een belangrijke valkuil bij het ontwikkelen van dominantie is het verschil tussen een **service-Dom** en een **fetish-dispenser**:
+- **Service-Dom:** Iemand die de eigen lust en voldoening haalt uit het dienen van de fantasie of het genot van de onderdanige, maar wél handelt vanuit een **autonome lust** en eigen grenzen.
+- **Fetish-dispenser:** Iemand die puur op afroep een kunstje of scenario uitvoert voor de projecties van de ander, zonder eigen gedragen lust of innerlijk kompas. Wanneer een onderdanige vooral op zoek is naar een fetish-dispenser (sub-projectie), voelt het contact al snel leeg en instrumenteel.
+
+### De nasmaak zegt veel over de kwaliteit
+Een bruikbare graadmeter voor gezonde dominantie (en gezond spel in het algemeen) is de **nasmaak**:
+- Voelde het spel als een kortstondige **sugar rush** gevolgd door een lege **sugar crash** (geschrompeld, uitgeput of vervreemd)?
+- Of voelen beide partners zich achteraf **gegroeid**, gegrond en dichter bij zichzelf?
+
+### Drie soorten meesters in de scene
+In de praktijk van de BDSM-scene zijn dominante spelers grofweg in drie groepen te verdelen:
+1. **Mooie mensen:** Zorgvuldige, gegronde spelers die vanuit relatie, zelfkennis en ontferming leiden.
+2. **Pannenkoeken:** Op zich welwillende mensen die schade aanrichten door onkunde, slordigheid of gebrek aan zelfreflectie.
+3. **Eikels:** Mensen die het BDSM-speelveld bewust gebruiken om zonder scrupules hun eigen ongezonde machtslust uit te leven ten koste van de ander.
+
+---
+
 ## Voor coaches en therapeuten: wetenschappelijke context
 
 Voor professionals die cliënten begeleiden bij het ontwikkelen van leiderschap en dominantie:

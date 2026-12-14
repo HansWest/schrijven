@@ -79,6 +79,16 @@ Voor sommige overlevers speelt BDSM een bijzondere rol in het heroveren van agen
 
 ---
 
+## Aanvulling: 'Kille mist' bij narcisme, vergeven als kwijtschelding en ouderpatronen
+
+*(Nieuwe aanvulling op basis van vervolgaantekeningen over relationeel herstel)*
+
+- **Geen 'grey rock', maar 'kille mist':** In de omgang met sterk narcistische of manipulatieve personen wordt vaak de *grey rock*-methode aangeraden (jezelf zo saai en onbewogen mogelijk maken). Een rots biedt echter nog steeds een hard oppervlak om tegenaan te botsen of op te klimmen. **Kille mist** is vaak effectiever: ongrijpbaar, zonder houvast, geen emotionele brandstof en geen strijdvlak.
+- **Het geven uit vergeven:** Vergeven betekent niet dat wat gebeurd is goed was, en ook niet dat je de relatie moet voortzetten. Het is eerder het **kwijtschelden van een openstaande rekening** omdat je nuchter erkent dat de ander *emotioneel failliet* is en die schuld toch nooit gaat kunnen terugbetalen. Daarmee bevrijd je vooral jezelf.
+- **Relatie-issues van ouders herhalen:** We herhalen in onze volwassen relaties vaker de *relatie-dynamiek tussen onze ouders* dan uitsluitend een losse vader- of moederbinding.
+
+---
+
 ## Verbanden in de kennisbank
 
 - [Wat is trauma? Van 'hier-en-nu' naar 'daar-en-toen'](traumareacties-en-herinneringen.md) - *Hersenstam, tijdstempel en manieren van herinneren.*

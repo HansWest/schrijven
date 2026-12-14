@@ -79,3 +79,16 @@ Dat is wat een scherpe cliënt in mijn praktijk ooit kernachtig samenvatte als d
   - **Gezond-onveilig relateren:** Je weet niet met garantie wat de toekomstige uitkomst wordt, maar je voelt het gegronde vertrouwen dat de ander samen met jou *wil blijven relateren*.
   - **Een ongezond-onveilige relatie:** Jij of je partner eist krampachtig de zekerheid dat jullie altijd bij elkaar zullen blijven en/of de garantie dat de ander je nooit pijn zal doen (bijvoorbeeld door je ooit te verlaten).
 
+### Aanvulling: Schitteren versus inschikken, kinky vriendschappen en chosen family
+
+*(Nieuwe aanvulling op basis van vervolgaantekeningen over autonomie en verbinding)*
+
+- **De dialectiek tussen Schitteren en Inschikken:** Een ervaren Gestalt-therapeute (55) verwoordde de keerzijde van doorgeschoten zelfontwikkeling treffend: *"Ik ben zo goed geworden in mezelf zijn, dat ik onbruikbaar ben geworden als partnermateriaal."* Gezond relateren vraagt om een voortdurende beweging tussen twee polen:
+
+| Autonome pool: Schitteren | Verbindende pool: Inschikken |
+| :--- | :--- |
+| Eigen ruimte, eigen tempo en authenticiteit bewaken | Ruimte maken voor de ander, afstemmen en meebewegen |
+| Valkuil bij doorslaan: geïsoleerd geoptimaliseerd, onbruikbaar als partner | Valkuil bij doorslaan: jezelf wegcijferen, fawning en wrok |
+
+- **Kinky vriendschappen naast vanilla en chosen family:** Niet alles hoeft binnen één partnerrelatie of binnen je oorspronkelijke familie te passen. Kinky vriendschappen naast je vanilla-netwerk en het opbouwen van een *chosen family* doorbreken isolement en sluiten aan bij het bekende perspectief van Dan Savage (*"It gets better"*): verbinding groeit vaak pas echt zodra je de mensen vindt bij wie je niet hoeft te maskeren.
+

@@ -82,7 +82,18 @@ Veel gangbare relatietherapie legt bij sleur de nadruk op nog zachter praten, la
 - Binnen kink-dynamieken wordt deze polariteit bewust en veilig geënsceneerd: de leiding nemen versus overgeven, plagen versus ontzeggen, afstand versus intensiteit. Soms is de remedie tegen sleur niet nóg zachter communiceren, maar het speels durven verkennen van taboes, controle en overgave.
 
 ### Aanvulling: Het zondebok-mechanisme rond 'saaie' seks
-In langdurige relaties ontstaat vaak een wederzijds verwijt rond seksuele sleur: wanneer mannen hun intimiteitsbeleving vooral halen uit repeterende, vertrouwde seks (een beperkt repertoire, vaak alleen PIV), geven vrouwen geregeld aan geen zin meer te hebben in wat zij ervaren als *saaie seks*. Vervolgens wordt de Zwarte Piet makkelijk naar de vrouw geschoven (*"ze heeft geen zin meer"* of *"ze wil altijd weer iets anders en is nooit tevreden"*), terwijl het onderliggende patroon — een te smal repertoire en onuitgesproken behoefte aan intimiteit — onbesproken blijft (*Let's sue Disney*).
+In langdurige relaties ontstaat vaak een wederzijds verwijt rond seksuele sleur: wanneer mannen hun intimiteitsbeleving vooral halen uit repeterende, vertrouwde seks (een beperkt repertoire, vaak alleen PIV), geven vrouwen geregeld aan geen zin meer te hebben in wat zij ervaren als *saaie seks*. Vervolgens wordt de Zwarte Piet makkelijk naar de vrouw geschoven (*"ze heeft geen zin meer"* of *"ze wil altijd weer iets anders en is nooit tevreden"*), terwijl het onderliggende patroon - een te smal repertoire en onuitgesproken behoefte aan intimiteit - onbesproken blijft (*Let's sue Disney*).
+
+### Aanvulling: Prestatiedruk in seks en jezelf ONT-MOETEN
+
+*(Nieuwe aanvulling op basis van vervolgaantekeningen over prestatiedruk)*
+
+- **De dubbele valkuil van prestatiedruk:** Bij mannen leidt prestatiedruk al snel tot de vicieuze erectie-cirkel (controleren of het lukt, waardoor de spanning stijgt en de erectie juist wegvalt). Bij vrouwen leidt dezelfde druk er geregeld toe dat zij pijn of ongemak verdragen om het mannelijk ego te sparen.
+- **Porno als slechte leermeester en vertrutting:** Mainstream porno laat het echte handwerk weg (fluffers, pauzes, oepsies, grenzen en aftercare blijven buiten beeld), terwijl taal op sociale media tegelijk vertrut (*"seggs"*). Dat vergroot de kloof tussen fantasiewereld en echte lijven.
+- **Van buitenaf kijken naar van binnenuit voelen:** Prestatiedruk ontstaat zodra je jezelf van buitenaf gaat beoordelen in plaats van van binnenuit te beleven. Praktische tegenbewegingen:
+  - **Jezelf ONT-MOETEN:** Bewust het *moeten* uit het contact halen (*"goed is goed genoeg"*; ook in sekswerk werkt een eigen niche beter dan copycat-gedrag of de marketingmythe van "de beste zijn").
+  - **De toon van de innerlijke criticus verzachten:** Merk op *hoe* je tegen jezelf praat tijdens spanning.
+  - **De toekomstige-ik oefening:** Kijk vanaf een rustig moment in de toekomst met mildheid terug op het huidige moment.
 
 ---
 
