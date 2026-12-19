@@ -52,12 +52,14 @@ In tegenstelling tot het klassieke *Wheel of Consent* (Betty Martin), dat met 2 
 
 De Driver-as ($D$) is niet louter een wiskundige variabele; het is de plek waar consent het meest kwetsbaar en persoonlijk wordt.
 
-Wanneer de Driver `"me"` is, betekent dit: **ik spreek uit dat ik dit wil.**  
-Niet dat ik het toesta. Niet dat ik het tolereer. Niet dat ik het 'wel best' vind. Maar dat ik het *verlang*.
+Wanneer de Driver `"me"` is, betekent dit: **ik spreek hardop uit dat ík dit verlang, en waarom.**  
+Niet dat ik het 'toesta'. Niet dat ik het tolereer. Niet dat ik het 'wel best' vind. Maar dat ik het **verlang**, en **waarom**.
+
+> **Zeggen wat je wilt en waarom is kwetsbaar, onafhankelijk van je rol.**
 
 Dat is een fundamentele daad van kwetsbaarheid:
-- Een **Dominant** die zegt: *"Ik wil jou vastbinden"* stelt zich bloot aan afwijzing, oordeel of de angst om als aanmatigend, opdringerig of dominant-agressief gezien te worden.
-- Een **sub** die zegt: *"Ik wil vastgebonden worden"* stelt zich evenzeer bloot aan schaamte, oordeel of de angst om als zwak, 'afwijkend' of medeplichtig gezien te worden.
+- Een **Dominant** die zegt: *"Ik wil jou vastbinden omdat ik jouw hulpeloosheid wil zien"* stelt zich bloot aan afwijzing, oordeel of de angst om als aanmatigend, opdringerig of dominant-agressief gezien te worden.
+- Een **submissive** die zegt: *"Ik wil vastgebonden worden omdat ik jouw kracht wil voelen als mij overweldigt"* stelt zich evenzeer bloot aan beschaming, oordeel of de angst om als zwak, 'afwijkend' of medeplichtig gezien te worden.
 
 Dit zijn volkomen symmetrische daden van zelfonthulling. De kwetsbaarheid hoort niet bij één rol; zij hoort bij degene die eerlijk de Driver-positie opeist.
 
@@ -145,30 +147,30 @@ Gebruik het standaard format:
 
 ---
 
-## 7. De acht didactische kernstaten (+ / - teaching shortcuts)
+## 7. De acht didactische kernstaten: clear (`+`) versus druk (`-`)
 
-Om het model overdraagbaar te houden zonder direct 48 namen te introduceren, comprimeer ik de vier actievectoren met een **`+` (zuiver/aligned)** of **`-` (mismatch/druk)** markering:
+Om het model overdraagbaar te houden zonder direct 48 namen te introduceren, comprimeer ik de vier actievectoren met een **`(+)` (clear/zuiver/aligned)** of **`(-)` (mismatch/druk)** markering:
 
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
 │                        DE 8 ONDERWIJSSTATEN VAN CONSENT                                │
-├──────┬───────────────────────────────┬────────────────────────────┬────────────────────┤
-│ CODE │ NAAM                          │ WIE / WAAROM               │ KERNRISICO         │
-├──────┼───────────────────────────────┼────────────────────────────┼────────────────────┤
-│  1+  │ Direct Self-Directed Taking   │ Ik handel. Omdat ik wil.   │ Impact-blindheid   │
-│  1-  │ Pressure-Driven Taking        │ Ik handel. Uit verwachting.│ Resentment & crash │
-├──────┼───────────────────────────────┼────────────────────────────┼────────────────────┤
-│  2+  │ Clear Other-Directed Service  │ Ik handel. Omdat jij wilt. │ Gever-uitputting   │
-│  2-  │ Approval-Seeking Service      │ Ik handel. Voor goedkeuring│ Verborgen contract │
-├──────┼───────────────────────────────┼────────────────────────────┼────────────────────┤
-│  3+  │ Clear Self-Receiving          │ Jij handelt. Omdat ik wil. │ Passieve drift     │
-│  3-  │ Compliance-Based Receiving    │ Jij handelt. Omdat ik moet.│ Freeze & dissociatie│
-├──────┼───────────────────────────────┼────────────────────────────┼────────────────────┤
-│  4+  │ Willing Other-Expression      │ Jij handelt. Omdat jij wil.│ Grensvervaging /   │
-│      │ Allowing                      │ Ik sta vrijwillig toe.     │ over-tolerantie    │
-│  4-  │ Obligation-Based Allowing     │ Jij handelt. Ik sta toe    │ Consent-erosie &   │
-│      │                               │ uit 'should'-verplichting. │ shutdown           │
-└──────┴───────────────────────────────┴────────────────────────────┴────────────────────┘
+├───────┬───────────────────────────────┬────────────────────────────┬───────────────────┤
+│ CODE  │ NAAM                          │ WIE / WAAROM               │ KERNRISICO        │
+├───────┼───────────────────────────────┼────────────────────────────┼───────────────────┤
+│ 1(+)  │ Clear Self-Directed Taking    │ Ik handel. Omdat ik wil.   │ Impact-blindheid  │
+│ 1(-)  │ Pressure-Driven Taking        │ Ik handel. Uit verwachting.│ Wrok & 'leegloop' │
+├───────┼───────────────────────────────┼────────────────────────────┼───────────────────┤
+│ 2(+)  │ Clear Other-Directed Service  │ Ik handel. Omdat jij wilt. │ Gever-uitputting  │
+│ 2(-)  │ Approval-Seeking Service      │ Ik handel. Voor goedkeuring│ Verborgen rekening│
+├───────┼───────────────────────────────┼────────────────────────────┼───────────────────┤
+│ 3(+)  │ Clear Self-Receiving          │ Jij handelt. Omdat ik wil. │ Te passief worden │
+│ 3(-)  │ Compliance-Based Receiving    │ Jij handelt. Omdat ik moet.│ Freeze & dissociat│
+├───────┼───────────────────────────────┼────────────────────────────┼───────────────────┤
+│ 4(+)  │ Willing Other-Expression      │ Jij handelt. Omdat jij wil.│ Grensvervaging /  │
+│       │ Allowing                      │ Ik sta vrijwillig toe.     │ over-tolerantie   │
+│ 4(-)  │ Obligation-Based Allowing     │ Jij handelt. Ik sta toe    │ Consent-erosie &  │
+│       │                               │ uit 'should'-verplichting. │ shutdown          │
+└───────┴───────────────────────────────┴────────────────────────────┴───────────────────┘
 ```
 
 ### Verdieping van risico's en krachten per staat:
@@ -190,7 +192,7 @@ Om het model overdraagbaar te houden zonder direct 48 namen te introduceren, com
 
 Om alle verwarring en aannames uit te sluiten, moet elke handeling of sessie uitgesproken kunnen worden in één eenvoudige zin:
 
-> **"[Actor] doet dit bij [Ontvanger], voor het lichaam van [wiens lichaam], omdat [wie] het wil, om het hart/de geest van [wie] te voeden."**
+> **"[Actor] doet dit bij [Ontvanger], voor het lichaam van [wiens lichaam], omdat [wie] het wil, met betekenis voor [wie]."**
 
 *Praktijkvoorbeelden:*
 - *"Ik masseer jou, voor jouw lichaam, omdat jij erom vroeg, en het voedt mijn verlangen om voor je te zorgen."*
@@ -242,6 +244,10 @@ Binnen de Cube of Consent is het onderscheid tussen harde en zachte grenzen bepa
   Dit zijn handelingen of dynamieken die spannend zijn, nieuwsgierigheid wekken maar ook schroom of vrees oproepen (*"misschien, onder voorwaarden, als de klik en veiligheid er zijn"*).  
   *De dynamiek van de zachte grens:* Hier is consent een **soms fluïde concept**. Het beweegt mee met de staat van het zenuwstelsel, de opgebouwde roes en het onderlinge vertrouwen. Juist hier vindt **Consent Seduction** plaats: de dominante partner nodigt actief de "nee" uit in de zachte grenzen en benoemt signalen van aarzeling direct hardop, maar pikt tegelijkertijd de twijfel op om samen op het scherp van de snede te spelen - mits dit nooit botst met de harde grenzen.
 
+### Ordinary me versus scene me
+
+In een sessie word je een beetje iemand anders. Natuurlijk is dat vooral je zelf*-beeld* dat verandert; jij 'zelf' blijft wie je eigenlijk bent. Maar afspraken die je maakt midden in de roes van het spel (door de *'scene me'*), beloven nogal eens iets méér dan je alledaagse 'ik' (*'ordinary me'*) de volgende ochtend kan dragen. *Daarom* maak je structurele afspraken altijd vóór de sessie, voor de seks, met de kleren nog aan - en evalueer je ook pas weer wanneer het stof een beetje is neergedwarreld.
+
 ---
 
 ## 11. Play-state diagnostiek (druk versus spel in realtime)
@@ -256,7 +262,7 @@ Gebruik deze zes check-vragen tijdens het spel. Als **twee of meer antwoorden "n
 6. Weten beide partners nog in welke staat ze zich bevinden (`+` of `-`)?
 
 **De Reset-zin bij twijfel:**  
-> *"Pauze. Ik wil even checken of we nog in de spel-staat zitten, of dat er stiekem druk is binnengeslopen."*
+> *"Pauze... (of 'Oranje') Laten we even checken of we nog in de play-state zitten, of dat er 'moeten' is binnengeslopen."*
 
 ---
 
@@ -295,6 +301,13 @@ Gebruik deze zes check-vragen tijdens het spel. Als **twee of meer antwoorden "n
 3. Bleven de drijfveer en degene voor wie het was zuiver uitgelijnd?
 4. Bleef het gezag binnen de afgesproken container?
 5. Welke ene formulering zou onze helderheid de volgende keer vergroten?
+
+### Vier laagdrempelige oefeningen om de lagen zelf te voelen
+Net als bij het Wheel of Consent van Betty Martin landt de Cube of Consent pas echt wanneer je de nuances niet alleen **cognitief snapt**, maar **in je eigen lijf ervaart** (gewoon met de kleren aan op de bank):
+1. **Dezelfde aanraking, andere intentionaliteit (*Laag 1*):** Eén partner legt een hand of onderarm op tafel. De ander raakt diezelfde plek drie keer één minuut aan met ongeveer dezelfde druk, maar telkens met een andere intentie: *waarderend*, *liefdevol* en *dwingend*. Bespreek na afloop wat beiden merkten - zonder het woord *'energie'* te gebruiken.
+2. **Het 'Ik wil'-experiment (*Laag 3: Driver & troebele wederkerigheid*):** Spreek af dat het woord *"we"* vijf minuten verboden is. Oefen om de beurt met een klein verzoek in de pure ik-vorm mét het *waarom* (*"Ík wil jouw hand vasthouden, omdat..."*). De ander ademt één keer rustig uit en voelt of het een eerlijke 'ja' of 'nee' is.
+3. **De één-ademtoets op een moment van afgelopen week (*Alle 4 lagen*):** Kies een echt moment van afgelopen week, vul ieder voor zich de één-ademzin in en spreek ze hardop uit. De verschillen laten ***zonder verwijt*** zien waar ongemerkt andere aannames speelden.
+4. **Droog oefenen met de 'moeten'-reset (*Spel-staat vs. druk-staat*):** Oefen de reset-zin één keer op een doodnormaal, rustig moment (*"Pauze... (of 'Oranje') Laten we even checken of we nog in de play-state zitten, of dat er 'moeten' is binnengeslopen"*), met een ontspannen reactie van de ander (*"Fijn dat je checkt, laten we even voelen"*). Dat verlaagt de drempel enorm voor wanneer het er ***echt*** toe doet.
 
 ---
 

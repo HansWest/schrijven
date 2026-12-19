@@ -33,7 +33,9 @@ Dezelfde fysieke handeling (iemand vastbinden, slaan of bevelen geven) is **mét
 
 ### Helderheid over de beoogde relatie als basis voor consent
 
-In de [Cube of Consent](https://hanswest.github.io/kink_aware_coach/cube_of_consent/index.htm) betrek ik daarom ook de **helderheid over de beoogde relatie** als onderdeel van de **basis voor consent**. Juist mijn verwachtingen over *de toekomstige relatie* maken misschien dat ik iets wil doen met jou - of niet. Wanneer iemand die verwachtingen bewust troebel houdt of voorspiegelt wat er niet is, ontbreekt een wezenlijke voorwaarde onder de instemming.
+In de [Cube of Consent](https://hanswest.github.io/kink_aware_coach/cube_of_consent/index.htm) betrek ik daarom ook de **helderheid over de beoogde relatie** als onderdeel van de **basis voor consent**. Juist mijn verwachtingen over *de toekomstige relatie* maken misschien dat ik iets wil doen met jou - of niet. De relatiecontainer is een van de belangrijkste dingen die bepaalt wat je voor iemand wilt doen met een goed gevoel.
+
+Bovendien is die relatiecontainer niet statisch: een relatie kan **gevoelsmatig veranderen** door wat je voor iemand gedaan hebt, of door wat je met iemand hebt kunnen doen. Wanneer de relatie vervolgens onvoldoende besproken wordt, of wanneer iemand verwachtingen bewust troebel houdt of voorspiegelt wat er niet is, ontbreekt een wezenlijke voorwaarde onder de instemming.
 
 > Grenzen hebben is uiteindelijk ook een heel plat iets: **waar** en **wanneer** is **wat** leuk voor mij onder **welke voorwaarden**.
 

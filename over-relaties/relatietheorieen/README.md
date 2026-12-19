@@ -35,6 +35,9 @@ Binnen deze map verken ik theorieën die helpen de complexiteit van relationele 
 7. [**07: Totale overheersing, het verlies van waarheid en relationeel gaslighting (Hannah Arendt)**](07-totale-overheersing-en-het-verlies-van-werkelijkheid.md)  
    *De parallel tussen Hannah Arendts The Origins of Totalitarianism (1951) en toxische partnercontrole; het verschil tussen gewone tirannie en totale overheersing; hoe isolatie en ideologische logica het onderscheidingsvermogen slopen; en de dynamiek van coercive control.*
 
+8. [**08: Het Split Attraction Model (SAM): dimensies van aantrekking en relationele helderheid**](08-het-split-attraction-model-dimensies-van-aantrekking.md)  
+   *Het ontkoppelen van seksuele en romantische aantrekkingskracht, de zes dimensies van aantrekking (romantisch, seksueel, sensueel, esthetisch, emotioneel, intellectueel), neurobiologische en sociologische context (Lisa M. Diamond, Canton Winer), kritische kanttekeningen en de centrale vijf-vragen-oefening.*
+
 ---
 
 ## Verbanden elders in de workspace
