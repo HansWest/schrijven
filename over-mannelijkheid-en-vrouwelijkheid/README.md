@@ -46,9 +46,14 @@ Deze kennisbank kiest voor een nuchtere, diepgaande en constructieve benadering:
 7. [**07: Submissie, invloed en de fysiologie van mannelijke rust**](07-submissie-invloed-en-mannelijke-rust.md)  
    *Overgave als hefboom voor invloed versus machtsstrijd; de vijf pijlers van relationele vrede; waarom sussen en pleasen respect vernietigt; en de valkuil van de emotieloze robotstem.*
 
+8. [**08: De 8 fases van femicide: geen beschuldiging, wel een lens**](08-de-8-fases-van-femicide-macht-en-verantwoordelijkheid.md)  
+   *De patronen van dr. Jane Monckton-Smith als spiegel voor mannen die bewust met macht, intimiteit en overgave spelen.*
+
 ---
 
 ## 3. Verbindingen binnen het schrijfarchief
+
+- [**Relaties starten: Goede mannen, zelfstandige vrouwen en de kunst van echte afstemming**](../over-relaties/over-relaties-starten/03-goede-mannen-zelfstandige-vrouwen-en-afstemming.md) - *Patronen tussen mannen en vrouwen bij daten en ná de 'Pink Psychosis': Good Guy-script vs. attunement, diepgang vs. harmonie, moederrol, fawning en pijn verdragen.*
 
 - [**BDSM & Kink: Dominantie hoeft niets te bewijzen**](file:///Users/mbp13/Programmeren/schrijven/over-bdsm/04-dominantie-hoeft-niets-te-bewijzen.md) - *Innerlijke kalme autoriteit zonder haantjesgedrag of performatieve dwang.*
 - [**BDSM & Kink: Polariteit als erotische motor**](file:///Users/mbp13/Programmeren/schrijven/over-bdsm/06-deconstructie-van-bdsm-en-het-speelveld.md) - *Hoe asymmetrisch rollenspel binnen gelijkwaardigheid polariteit verdiept.*

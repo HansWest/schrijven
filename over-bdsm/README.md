@@ -18,8 +18,8 @@ Om BDSM helder en veilig te navigeren - zowel persoonlijk als binnen coaching - 
 
 ## Documenten in deze kennisbank
 
-1. [**01: Het Gateau-Model (Vier Relatielagen)**](01-het-gateau-model-relatielagen.md)  
-   *Het vier-lagenmodel uit KinkAwareCoach: Cake (Levensfundament), Trajectory (Gedeelde Richting), Topping (Dynamiek/D/s) en Here-and-Now (Het Moment & Consent).*
+1. [**01: Het Gateau-Model (Relatielagen)**](01-het-gateau-model-relatielagen.md)  
+   *Het lagenmodel uit KinkAwareCoach: Cake (Gelijkwaardig levensfundament én gezamenlijke weg / trajectory), Topping (Dynamiek/D/s) en Here-and-Now (Het Moment & Consent).*
 
 2. [**02: De Techniek-Betekenis Splitsing (Technique-Meaning Split)**](02-techniek-versus-betekenis.md)  
    *Waarom de fysieke handeling (de techniek) losstaat van de emotionele/symbolische betekenis (overgave, straf, zorg, transformatie, spel).*

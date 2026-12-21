@@ -79,7 +79,7 @@ Hoewel wederkerigheid harmonieus klinkt, fungeert het in de praktijk vaak als ca
 1. **Diffusie van verantwoordelijkheid:** Als *"we het allebei willen"*, hoeft niemand de kwetsbaarheid te nemen om volmondig te zeggen: *"Ík wil dit nu van jou."*
 2. **Dekmantel voor verborgen verplichting:** Vaak verbergt het een asymmetrische druk: *"Jij wilt deze handeling, en ik wil dat jij tevreden bent (of wil ruzie voorkomen), dus overtuig ik mezelf maar dat ik het ook wil."* Dit glijdt af naar *approval-seeking* (`2-`) of verplichtend toestaan (`4-`).
 3. **Zuivere Wederkerigheid vs. Troebele Wederkerigheid:**  
-   - Zuivere wederkerigheid houdt de **Driver-as binair** (`me` of `you`): degene wiens verlangen de vonk was voor deze specifieke handeling, claimt het eigenaarschap van de vraag.
+   - Zuivere wederkerigheid houdt de **Driver-as binair** (`me` of `you`): degene wiens verlangen de initiator was voor deze specifieke handeling, claimt het eigenaarschap van de vraag.
    - Tegelijkertijd verwelkomt het model **Meaning (B2) als `both`**: beide partners kunnen diepe, verschillende emotionele en relationele vervulling ontlenen aan een handeling die door één van beiden is geïnitieerd.
 
 ### Intentioneel consent: het 'waarom' en de overlap van intenties
@@ -215,7 +215,7 @@ Vrijwel alle consent-incidenten ontstaan door het samenvouwen van twee verschill
    *De realiteit:* Het lichaam reageert fysiologisch autonoom. Fysieke respons is géén bewijs van emotionele instemming.
 3. **De Troebele Wederkerigheid Valkuil (Initiatief verwarren met Gedeeld Genot):**  
    *De valkuil:* Zich verschuilen achter *"We willen dit toch allebei"*, zodat niemand verantwoordelijkheid hoeft te nemen voor het verzoek.  
-   *De realiteit:* Eén persoon claimt de vonk (`Driver: me/you`); beiden mogen genieten van de vrucht (`Meaning: both`).
+   *De realiteit:* Eén persoon is de initiator (`Driver: me/you`); beiden mogen genieten van de vrucht (`Meaning: both`).
 4. **De Tolereren ↔ Drijven Valkuil (Toestaan verwarren met Verlangen):**  
    *De valkuil:* Denken: *"Ik heb mijn safeword niet gebruikt, dus ik zal het wel gewild hebben."*  
    *De realiteit:* Tolereren is passief toestaan (`Vector 4`); Drijven is actief willen (`Driver`). Stoprechten vervangen nooit het daadwerkelijke verlangen.

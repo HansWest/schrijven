@@ -40,6 +40,20 @@ In de Integratieve Therapie van **Hilarion Petzold** (1993a, Band II) wordt het 
 3. **Het Repressiemodel van Ziekte:**  
    Wanneer expressieve impulsen van het organisme (primaire emoties zoals verdriet, woede of behoefte aan nabijheid) stelselmatig gewelddadig worden onderdrukt of *structureel geen relationele resonantie* ontvangen, slaat de fysiologische energie noodgedwongen naar binnen. Dit leidt tot chronische neuromusculaire kramp, somatisatie en dorsale shutdown (zie ook [Grondslagen van Integratieve Therapie](../over-therapie/grondslagen-integratieve-therapie-en-coaching.md)).
 
+### Het puntenstelsel: de drie H's uit de trauma-theorettes van Hans
+Om dat samenspel van aanleg, acute inslag en cumulatieve belasting nuchter en tastbaar uit te leggen, gebruik ik graag een simpel puntenstelsel rond **drie H's**:
+
+| Factor | Wat het betekent | Cijfermatig beeld |
+| :--- | :--- | :--- |
+| **H**ereditair | Aangeboren gevoeligheid en basis-draagkracht van je zenuwstelsel | Je startbalans / gevoeligheid van de schaal |
+| **H**eftigheid (*Te Veel*) | Eén grote, overweldigende klap, slecht voorbereid en met weinig steun bij de integratie | `1 x -1500` (klassieke PTSS) |
+| **H**erhaling (*Te Vaak*) | *Chinese water torture*: steeds opnieuw kleine, schijnbaar onschuldige tikjes | `1500 x -1` (cumulatieve uitholling) |
+
+- **Integreren vs. vastlopen:** Jouw aangeboren natuur krijgt in het leven nu eenmaal negatieve ervaringen te verduren (*life sucks sometimes*). Veel daarvan kunnen we integreren wanneer er redelijke voorbereiding en emotionele verwerking is. Het gaat mis wanneer iets **Te Veel** is, **Te Vaak** gebeurt, of - bij **CPTSS** - **Te Vaak Te Veel** is: het combineert de slechte kanten van zowel heftigheid als herhaling.
+- **De vermenigvuldigingsfactoren (Her-traumatiseren, Herstel en Hoop):**
+  - **Her-traumatiseren** brengt een vervelende *negatieve vermenigvuldigingsfactor* binnen: een nieuwe klap op een oude, onverwerkte wond weegt veel zwaarder dan een op zichzelf staande tegenslag.
+  - **Herstel** draait om het gericht zoeken naar `(+)`-ervaringen op verschillende niveaus, zodat de oude negatieve ervaringen relatief steeds onbelangrijker worden. Daarbij kan **Herstel** ook **Hoop** genereren - en hoop werkt juist als een *positieve vermenigvuldigingsfactor*.
+
 ---
 
 ## 2. De falende tijdstempel: 'hier-en-nu' versus 'daar-en-toen'

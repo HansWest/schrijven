@@ -63,6 +63,12 @@ Het kantelmoment is die subtiele verschuiving waarbij de scène niet langer voel
 
 Het tijdig waarnemen van dergelijke kantelmomenten voorkomt dat de wip de verkeerde kant op slaat en een louterende ervaring omslaat in een nare flashback met een zware kater achteraf.
 
+### Herhaald 'kleine-t'-traumatisch spel: wanneer hoofd, hart en lijf niet gelijk lopen
+
+Een vaak onderschatte gelaagdheid van BDSM is dat we in het spel regelmatig en herhaald (**kleine `'t'`**) traumatische prikkels toedienen aan het **levende lichaam** (het *reptielenbrein* / de hersenstam) of aan het **hart** (het *emotionele brein*), ook al hebben we daar in ons **hoofd** (het verhalende, denkende brein / het *Ik*) hele 'leuke', vrijwillige en consensuele redenen voor.
+
+Juist omdat die verschillende hersenlagen dezelfde handeling niet automatisch op dezelfde manier wegen, kan dat herhaalde spel **sporen nalaten en tegenstrijdige reacties losmaken** (zoals plotselinge twijfel, onverklaarbare afweer, somberheid of fysieke spanning dagen later) - precies zoals ook in de **Herhaling**-factor van de [drie H's van trauma](../over-trauma/traumareacties-en-herinneringen.md) beschreven staat. Dat risico wordt aanzienlijk groter wanneer de **emotionele en/of rationele container** rondom het spel (achteraf bezien) onvoldoende duidelijk of stevig was.
+
 ---
 
 ## 4. Praktische handvatten voor de onderdanige (sub)

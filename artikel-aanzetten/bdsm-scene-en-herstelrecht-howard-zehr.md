@@ -6,12 +6,14 @@
 
 ## Andere vragen stellen wanneer het misgaat
 
-Wanneer er in de BDSM-scene iets misgaat, schieten we makkelijk in de **schuld-vraag** en het klassieke '**straf-denken**'. De vragen die dan op tafel komen - op social media, op munches of in de wandelgangen - zijn voorspelbaar:
-1. Welke regel is er overtreden?
+Wanneer er in de BDSM-scene iets misgaat, schieten we makkelijk in de **schuld-vraag** en het klassieke **'straf-denken'**. De vragen die dan op tafel komen - op social media, op munches of in de wandelgangen - lijken op het gewone strafrecht:
+1. Welke regel (of ongeschreven norm) is er overtreden?
 2. Wie heeft het gedaan (wie is de schuldige)?
 3. Welke straf of sociale uitsluiting verdient die persoon?
 
-De pionier van het **herstelrecht (*restorative justice*)**, **Howard Zehr**, laat in zijn klassieker *The Little Book of Restorative Justice* zien dat we daarmee vaak precies de *verkeerde* vragen stellen. In plaats van ons blind te staren op overtreding en straf, draait herstelrecht de lens om:
+En juist in BDSM wringt die eerste vraag extra hard: **het veld waarin gespeeld wordt is helemaal niet 'geregeld'.** Er bestaat geen universeel wetboek voor kink. Het speelveld bestaat uit onderling onderhandelde afspraken, grenzen die vaak fluïde zijn, impliciete verwachtingen, wisselende omgangsvormen, en regelmatig forse ervqaringsverschillen en blinde vlekken. Juist daardoor loopt het klassieke *"welke regel is er overtreden?"*-denken in onze scene razendsnel vast in welles-nietes en verontwaardiging.
+
+In het **herstelrecht** *(restorative justice)*, stelt Zehr dat we vaak precies de *verkeerde* vragen stellen. In plaats van ons blind te staren op regels, overtreding en straf, draait herstelrecht de lens om:
 1. **Wie heeft er schade ondervonden?**
 2. **Wat zijn de behoeften van de mensen die geraakt zijn?**
 3. **Wie heeft welke verantwoordelijkheid?**
@@ -31,7 +33,7 @@ Zehr vat herstelrecht samen in drie overzichtelijke pijlers:
 | **2. Behoeften (*Needs*)** | Wat hebben de betrokkenen nodig? | Veiligheid, erkenning, eerlijke informatie, steun, autonomie en ruimte om te herstellen. |
 | **3. Verplichtingen (*Obligations*)** | Wie heeft welke verantwoordelijkheid? | Niet alleen degene die schade veroorzaakte, maar ook de gemeenschap zelf (om niet weg te kijken en kaders te bewaken). |
 
-Juist die derde pijler vind ik sterk voor onze scene: **de gemeenschap is geen neutrale toeschouwer.** Ook onze *herd* draagt medeverantwoordelijkheid - zowel in het opvangen van wie geraakt is, als in het onderzoeken van de cultuur en machtsverhoudingen waarin het kon gebeuren. Want zieke systemen hebben zieke uitkomsten. niet alleen in de slcahtoffers maar ook de daders, in de zin dat zij mogelijk niet zo 'ziek' waren als de scene dan denkt, en hoe zij een N-'diagnose' verdienen.
+Juist die derde pijler vind ik sterk voor onze scene: **de gemeenschap is geen neutrale toeschouwer.** Ook onze *herd* draagt medeverantwoordelijkheid - zowel in het opvangen van wie geraakt is, als in het onderzoeken van de cultuur en machtsverhoudingen waarin het kon gebeuren. Want zieke systemen hebben zieke uitkomsten. Niet alleen bij de slachtoffers, maar ook bij de daders - in de zin dat zij mogelijk niet zo 'ziek' waren als de scene dan denkt, en of zij wel zo makkelijk een N-'diagnose' verdienen.
 
 ---
 
@@ -50,15 +52,21 @@ Herstelrecht is geen verzoeningsdwang. Veiligheid en autonomie gaan altijd boven
 
 > **Herstel betekent niet automatisch verzoening, bemiddeling of terugkeer in de scene.** 'Herstel van de scene' als geheel is niet belangrijker dan de veiligheid van degene die de schade opliep.
 
-Tegelijkertijd verdient ook een veroorzaker een vorm van 'herstel': een snelle N-'diagnose' (*'narcist'*) die in de scene uit terechte verontwaardiging is ontstaan, hoeft niet levenslang te blijven plakken wanneer iemand werkelijk verantwoordelijkheid neemt en aantoonbaar leert - maar dat staat los van automatische toegang tot kwetsbare anderen.
+Tegelijkertijd is **oprechte erkenning en zichtbaar leren van de veroorzaker** juist óók van groot belang voor degene die geraakt is. Wanneer een veroorzaker werkelijk en zonder defensiviteit erkent wat er is gebeurd en aantoonbaar leert, legt dat de verantwoordelijkheid terug waar die hoort - de geraakte hoeft niet langer te twijfelen aan de eigen waarneming, en de angst dat het bij een volgende partner opnieuw gebeurt wordt kleiner. Dat kan diep helend werken, *ook zonder* dat er ooit verzoening of een gesprek aan tafel volgt (een gesprek zónder echte erkenning werkt immers juist vaak hertraumatiserend). En andersom verdient ook een veroorzaker ruimte om niet door stommiteiten op social media veroordeeld en met een makkelijke N-'diagnose' (*'narcist'*) 'weggezet' te worden, uit al dan niet terechte verontwaardiging, wanneer diegene echt verantwoordelijkheid neemt en leert - al blijft dat losstaan van automatische toegang tot kwetsbare anderen.
 
 > **Herstel van de één mag nooit belangrijker worden dan de veiligheid en autonomie van de mensen die (risico op) schade lopen door herhaling.**
+
+En precies daarin schuilt nog een grote winst voor de hele gemeenschap: een *herd* die werkelijk wil leren van fouten - en die ook ruimte en vergeving kan hebben voor menselijke stupiditeiten - geeft goedbedoelende veroorzakers mogelijk ook de **moed om met hun eigen fouten naar buiten te komen**. Zodat niet alles uit angst voor afrekening onder het tapijt verdwijnt, en de hele scene kan leren van de inschattingsfouten die mensen soms nu eenmaal maken.
+
+Tegelijkertijd is het belangrijk om nuchter te erkennen dat van precies deze oprechtheid en bereidheid tot vergeving óók **misbruik** gemaakt kan worden: door de hufters die met een mooi, glad verhaal van spijt de boel proberen te misleiden. Precies daarom tellen oprechte stappen om de verantwoording te nemen voor het herstel van degene die schade opliep, en **zichtbaar, volgehouden ander gedrag** in de tijd.
+
+En laten we ook daar niet naïef over doen: er bestaat in onze BDSM-scene géén centrale instantie die bepaalt wie er wel of geen 'toegang' krijgt. In werkelijkheid ligt die verantwoordelijkheid versnipperd - bij **organisatoren** die over hun eigen deurbeleid gaan (zonder echte onderzoeksbevoegdheid), bij **workshopgevers en 'docenten'** die menselijke feilbaarheid en beiderzijdse verantwoordelijkheid actief in hun lessen meenemen, bij **vriendenkringen en peergroups** die hun eigen afweging maken, en uiteindelijk bij **iedere speler zelf** in wie je wel of niet vertrouwt. Juist omdat er geen centrale rechter is, blijft het zo belangrijk om dat spanningsveld eerlijk te benoemen in plaats van te doen alsof we het met één 'gelijk' kunnen oplossen.
 
 ---
 
 ## Tot slot
 
-Het gedachtegoed van Howard Zehr geeft een prachtige, menselijke bodem onder het omgaan met schade in onze gemeenschap. Maar binnen een scene waarin we bewust spelen met macht en overgave, werkt herstelrecht pas echt goed als we het aanvullen met nuchtere aandacht voor **machtsmisbruik, informele hiërarchie en preventie**. Zodat onze *herd* niet alleen leert herstellen wanneer het misgaat, maar ook steeds beter wordt in het voorkomen ervan.
+Het gedachtegoed van Howard Zehr geeft misschien een menselijke bodem onder het omgaan met schade in onze 'scene'. Maar binnen de BDSM-wereld waarin we bewust spelen met macht en overgave, werkt herstelrecht waarschijnlijk beter als we het aanvullen met nuchtere aandacht voor **machtsmisbruik, informele hiërarchie en preventie**. Zodat onze *herd* niet alleen leert herstellen wanneer het misgaat, maar ook steeds beter wordt in het voorkomen ervan.
 
 ---
 

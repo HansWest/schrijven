@@ -26,6 +26,9 @@ Gezonde relationele opbouw vraagt om een ander tempo:
 2. [**02: Tien principes voor duurzaam daten en persoonlijke ontwikkeling**](02-tien-principes-voor-duurzaam-daten.md)  
    *Mindsets en gedragingen boven snelle trucjes: oprechte nieuwsgierigheid, meditatie tegen aanspreekspanning, logistiek, stijl als communicatie, specifieke directheid, voorbij het White Knight-ideaal, leergierigheid in bed en nuchter omgaan met feedback.*
 
+3. [**03: Goede mannen, zelfstandige vrouwen en de kunst van echte afstemming**](03-goede-mannen-zelfstandige-vrouwen-en-afstemming.md)  
+   *Terugkerende patronen bij daten én in de fase ná de 'Pink Psychosis': het Good Guy-script vs. attunement, diepgang vs. harmonie, de allergie voor de moederrol, fawning, beschermingsmuren rond pijn, sociale conditionering en de zelfspiegel tussen hoofd en lijf.*
+
 ### Praktijkgidsen in Integrative Relationship Coaching (IRC)
 
 Voor de concrete psychologie en gedragsmodellen van het daten verwijs ik daarnaast naar de uitgewerkte dossiers in **Integrative Relationship Coaching (IRC)**:
