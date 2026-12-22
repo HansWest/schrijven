@@ -169,6 +169,19 @@ Kink ontstaat of ontwaakt grofweg langs twee routes:
 - **Van binnenuit:** Een verlangen of gevoel dat al lang sluimert en op een gegeven moment een naam of vorm krijgt.
 - **Via een partner:** Je komt ermee in aanraking doordat een partner het inbrengt. Soms gaat er direct een plotseling belletje rinkelen (*"hé, dit past bij mij"*); vaker is het een kwestie van **gunnen** en rustig verkennen op de *Hot / Maybe / Not*-weegschaal.
 
+### De eerste schrikreactie bij het delen van verlangens en 'leuk voor wie?' *(nieuwe aanvulling)*
+Wanneer iemand voor het eerst een kinky fantasie op tafel legt, reageert de partner soms met een felle eerste schrikreactie (*"Wat?! Wil jij dát?!"*). Veel mensen klappen dan direct dicht en concluderen dat het onderwerp voorgoed taboe is.
+- **Schrik is vaak geen definitieve afwijzing:** Bij taboe-fantasieën schrikken mensen in eerste instantie vaak van hun eigen kwetsbaarheid en van het onbekende - inclusief het idee dat zoiets misschien ook bij henzelf iets spannends zou kunnen raken. Als je zelf rustig blijft ademen, niet in de verdediging schiet en de ander ruimte geeft om van de eerste schrik te bekomen, blijkt onder die eerste schriklaag regelmatig alsnog nieuwsgierigheid te zitten.
+- **Breng het leuk - en vraag: leuk *voor wie*?** Breng je je kink als iets problematisch of schaamtevols, dan is de kans groot dat je partner dat gevoel overneemt. En denk verder dan alleen je eigen kick: een verlangen (zoals latex) landt veel makkelijker wanneer je ook meedenkt hoe het *voor de ander* leuk en aantrekkelijk kan zijn (bijvoorbeeld hoe sexy of begeerd de partner zich daarin in jouw ogen mag voelen).
+
+### Het Hot-Maybe-Not model en de 3x-regel *(nieuwe aanvulling)*
+Om het keukentafelgesprek zonder druk te voeren, werkt het **Hot-Maybe-Not model** (zie ook de lokale tool [KinkAwareCoach: Hot - Maybe - Not](https://hanswest.github.io/kink_aware_coach/hot-maybe-not/index.htm)):
+- **Hot:** Wat vind je spannend en wil je graag verkennen?
+- **Maybe (de 3x-regel):** Wat is neutraal genoeg om **minstens drie keer** serieus te proberen voordat je er een definitief oordeel over velt? De eerste keer is vaak onwennig, de tweede keer begin je het te begrijpen, en pas rond de derde keer merk je hoe je lijf er echt op reageert. Juist in *Maybe* zitten vaak de mooiste ontdekkingen.
+- **Not:** Wat wil je nu absoluut niet? (Hard limit voor nu - respecteer de absolute 'nee', zonder druk of overtuigen.)
+
+Door elkaars lijsten naast elkaar te leggen zoek je puur naar **overlap** en nieuwe ideeën, zonder elkaar ergens van te hoeven overtuigen.
+
 ### Historische nuance rond de vroege seksuologie
 In veel populaire verhalen wordt Richard von Krafft-Ebing (*Psychopathia Sexualis*, 1886) genoemd als het startpunt van de medische beschrijving van seksuele variaties. Historisch gezien bouwde hij voort op eerdere auteurs, onder wie **Heinrich Kaan** (1844) en **Paul Moreau de Tours** (1877). Die vroege literatuur pathologiseerde vrijwel alles buiten voortplantingsseks - een erfenis waar we vandaag nog steeds van loskomen.
 

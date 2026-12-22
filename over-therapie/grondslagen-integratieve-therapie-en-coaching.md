@@ -139,9 +139,16 @@ In **Integratieve Relatiecoaching (IRC)** combineer ik deze vier wegen direct in
   - **Werken met "X":** Door een beladen of pijnlijk thema tijdelijk een neutrale werknaam ("X") te geven, ontstaat er ademruimte om het te bekijken zonder direct overspoeld te raken.
   - **Einde-leven-gedachten:** In begeleiding werkt het versterken van redenen om *wél te leven* vaak vruchtbaarder dan uitsluitend hameren op *niet mogen sterven*.
 
+### De mythe van 'weerstand' en cliënten met een sterke eigen wil *(nieuwe aanvulling)*
+- **Weerstand ontstaat alleen wanneer iemand duwt:** In de hulpverlening wordt het label 'weerstand' vaak gebruikt om een gebrek aan flexibiliteit bij de begeleider te maskeren (vgl. Steve de Shazer, *The death of resistance*, 1984; William R. Miller & Stephen Rollnick, *Motivational Interviewing*, 2012). Natuurkundig gezien is er alleen weerstand als er iets duwt: zodra een coach of therapeut stopt met duwen en de autonomie van de cliënt respecteert (wij zien iemand immers maar een paar uur in een heel leven), verdwijnt die 'weerstand' meestal direct en ontstaat er ruimte voor echte samenwerking. *(In de praktijk wordt aan William R. Miller vaak de parafrase toegeschreven dat hij zelden cliënten met weerstand ziet, maar wel veel therapeuten met een gebrek aan flexibiliteit.)*
+- **Waarom cliënten met een sterke eigen wil (zogenaamde 'alfamannen') waardevol zijn in coaching:** Mensen die in de spreekkamer de regie willen houden - of dat nu vanuit een natuurlijke dominantie is of als pantser uit vroegere onveiligheid - hebben daar emotioneel logische (*'emo-logische'*) redenen voor. Als begeleider werkt meegaan in de machtsstrijd averechts; het gevecht ontspannen naast je neerleggen en nieuwsgierig vragen wat die strijd hen brengt opent het gesprek. Juist cliënten met een krachtige eigen wil zijn daarna vaak opvallend trouw aan verandering: waar een volgzame cliënt braaf 'ja' knikt en een week later weer meewaait met de omgeving, kiest iemand met een sterke autonomie - zodra de logica echt landt - vanuit eigen overtuiging en houdt die koers ook vast.
+
 ---
 
 ## 5. Literatuur en bronvermelding
+
+- **de Shazer, S. (1984).** *The death of resistance*. Family Process, 23(1), 11-17. [DOI: 10.1111/j.1545-5300.1984.00011.x](https://doi.org/10.1111/j.1545-5300.1984.00011.x)
+- **Miller, W. R., & Rollnick, S. (2012).** *Motivational Interviewing: Helping People Change* (3rd ed.). New York: Guilford Press (ISBN: 978-1-60918-227-4).
 
 - **Petzold, H. G. (1993a).** *Integrative Therapie. Modelle, Theorien und Methoden für eine schulenübergreifende Psychotherapie*.  
   - Band I: *Klinische Philosophie: Daseinsanalyse, Phänomenologie, Hermeneutik*. Paderborn: Junfermann Verlag.

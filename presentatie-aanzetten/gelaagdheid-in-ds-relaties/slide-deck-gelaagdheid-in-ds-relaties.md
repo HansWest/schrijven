@@ -397,11 +397,13 @@ Rustige werkslide met vier open vragen:
 
 *(10 minuten - schrijf of praat in alle rust; helemaal vrijwillig om iets te delen.)*
 
+**Liever samen met kaartjes praten?** Open op één telefoon de **Consent Discussion Deck** (`hanswest.github.io/kink_aware_coach/consent_discussion_deck/` -> *Duo handover* of *Solo mode*, filter *BDSM*) en trek 1 of 2 kaarten om samen te bespreken.
+
 **Kernvraag:**  
 *📱 Slido Poll 3 (`slido.com` · `#CODE`): Op welke laag mag er het eerst weer een rustig gesprek komen? (Cake & gezamenlijke weg / Topping / Here-and-Now / Ik ben solo of oriënterend)*
 
 > **Sprekersnotities:**  
-> *"We nemen nu tien minuten voor het belangrijkste deel van deze workshop: jullie eigen praktijk. Als je alleen bent, gebruik deze vragen lekker voor jezelf of voor wat je zoekt in een toekomstige dynamiek. Als je samen bent, kies er één of twee uit om zachtjes over door te praten. Aan het eind van de tien minuten kun je - als je wilt - in onze derde en laatste Slido-poll anoniem aantikken op welke laag jullie het eerst eens rustig willen praten. En vergeet niet: je kunt nu ook nog anoniem een vraag in de Slido Q&A zetten voor het laatste kwartier."*
+> *"We nemen nu tien minuten voor het belangrijkste deel van deze workshop: jullie eigen praktijk. Als je alleen bent, gebruik deze vragen lekker voor jezelf of voor wat je zoekt in een toekomstige dynamiek. Als je samen bent, kies er één of twee uit om zachtjes over door te praten. En als je zin hebt in een speelse gespreksstarter op één telefoon: open even de Consent Discussion Deck, zet hem op Duo handover en filter op BDSM - dan krijg je direct een kaartje over bijvoorbeeld de vier lagen van consent, folding versus fawning, of de drie-dagen-check om samen door te spreken. Aan het eind van de tien minuten kun je - als je wilt - in onze derde en laatste Slido-poll anoniem aantikken op welke laag jullie het eerst eens rustig willen praten. En vergeet niet: je kunt nu ook nog anoniem een vraag in de Slido Q&A zetten voor het laatste kwartier."*
 
 ---
 
@@ -432,6 +434,7 @@ Drie kernankers om mee naar huis te nemen:
 - 🤝 **Bouw samen en blijf praten:** een gezonde D/s-relatie groeit mee met wie jullie worden.
 
 **Gratis lokale zelfonderzoek-tools (geen account, blijft op je eigen apparaat):**
+- **Consent Discussion Deck** (*Solo* & *Duo handover*): `hanswest.github.io/kink_aware_coach/consent_discussion_deck/`
 - **Cube of Consent:** `kinkawarecoach.com` -> *Cube of Consent*
 - **Love & Desire Matcher** (incl. *Split Attraction Model*): `kinkawarecoach.com` -> *Love & Desire Matcher*
 - **Meer lezen:** `kinkinderelatie.nl` | `kinkawarecoach.com`
