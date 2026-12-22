@@ -303,19 +303,22 @@ Drie korte casussen op het scherm:
 
 ---
 
-## Slide 15: relationeel consent in de praktijk
+## Slide 15: relationeel consent in de praktijk (vier lagen)
 
-**Kop:** Voorbij het eenmalige 'ja' of 'nee'
+**Kop:** Voorbij het eenmalige 'ja' of 'nee' - vier lagen van consent
 
 **Visueel:**  
-Een korte weergave van relationeel consent (verwijzend naar de *Cube of Consent*):
-- **Wie doet wat bij wie?** *(en met welke concrete **intentionaliteit** - niet vaag over 'energie')*
-- **Wie was de initiator?** *(voorkom 'troebele wederkerigheid': "we willen dit toch allebei?!")*
-- **Wat betekent het voor ieder van ons?**
-- **De relatiecontainer telt mee:** helderheid over wat de relatie voor jullie is, bepaalt mede wat je met een goed gevoel wilt geven.
+Een overzichtelijke tabel met de vier lagen van relationeel consent (verwijzend naar de *Cube of Consent*):
+
+| Laag | Kernvraag | Let hierop |
+| :--- | :--- | :--- |
+| **1. Container** | Onder welke voorwaarden en in welke relatie? | Tijd, privacy, safewords, aftercare, debriefing én de relatiecontainer |
+| **2. Emotioneel doel & intentie** | Met welke intentie, en hoe willen we ons voelen? | Concrete intentionaliteit (geen vage 'energie') en helder wie de *initiator* is. Wat betekent dit voor de relatie? |
+| **3. Handelingen** | Wat gebeurt er concreet met wie, door wie? | Concrete acties, intensiteit en grenzen - passend bij laag 1 en 2 |
+| **4. Somatisch, tijd & herhaling** | Hoe landt dit in je lijf, en hoe werkt herhaling door? | Past *scene me* van nu morgen ook bij *ordinary me*? Vorige keer ≠ vandaag! Hoe kijken wij hier ieder over een paar dagen op terug? |
 
 > **Sprekersnotities:**  
-> *"Als je D/s samen bouwt, kom je vanzelf bij relationeel consent. Niet het juridische afvinklijstje vooraf, maar het doorlopende gesprek over wat er werkelijk gebeurt. Wat wil ik, waarom wil ik het, en met welke intentie raak ik jou aan? En ook: klopt de relatiecontainer nog? Want wat je met een heerlijk gevoel doet in een heldere, veilige relatie, kan achteraf wrang gaan voelen als de verwachtingen over de relatie zelf onuitgesproken zijn verschoven."*
+> *"Als je D/s samen bouwt, kom je vanzelf bij relationeel consent. Niet het eenmalige afvinklijstje vooraf, maar vier lagen in een logische volgorde. Eerst de container: tijd, privacy, safewords, aftercare en binnen wat voor relatie doen we dit? Daarna het emotionele doel en de intentie: hoe willen we ons tijdens en na afloop voelen, en wie is eigenlijk de initiator - zodat we niet in troebele wederkerigheid ('we willen dit toch allebei?') belanden? Pas daarna kies je op laag 3 de concrete handelingen: wat doen we precies, met wie en door wie, zodat de acties ook echt passen bij de container en de intentie. En ten slotte de vierde laag: somatische integratie, tijd en herhaling. Hoe zakt een ervaring in je lijf als de adrenaline weer is weggeëbd, past wat Scene me vanavond fijn vond morgenochtend ook nog bij Ordinary me, en wat doet herhaling over de tijd? Soms bouwt herhaling rust en plezier op, en soms merk je na een paar keer dat iets toch zwaarder valt dan gedacht. En laten we daarbij nuchter blijven: mensen zijn feilbaar en fouten zullen altijd blijven gebeuren. Dit model voorkomt geen fouten - het helpt ze te verminderen, minder pijnlijk te maken en samen sneller te herstellen."*
 
 ---
 

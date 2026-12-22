@@ -18,7 +18,7 @@ Het **Cube of Consent-model** (door mij ontwikkeld) breidt klassieke consent-the
 - [**Het Wheel of Consent van dr. Betty Martin**](wheel-of-consent-betty-martin.md)  
   *Het fundament onder de kubus: de splitsing tussen action en the gift, de vier kwadranten (Serving, Accepting, Taking, Allowing), drie klassieke oefeningen en de brug naar de Cube of Consent.*
 - [**Relationeel consent: dynamiek, consent-krediet en de relationele time-warp**](relational-consent.md)  
-  *Waarom consent geen statisch vinkje is: over consent als relationele houding en betekenisgever, intentioneel consent (het 'waarom' en intentionaliteit vóór 'energie'), kaders en de devotee-mindset, de subspace-valkuil, consent seduction, de relationele time-warp en consentherstel via vergeving.*
+  *Waarom consent geen statisch vinkje is: over consent als relationele houding en betekenisgever, intentioneel consent (het 'waarom' en intentionaliteit vóór 'energie'), kaders en de devotee-mindset, de subspace-valkuil, consent seduction, de relationele time-warp, consentherstel via vergeving en de vier lagen van consent (container, emotioneel doel/intentie, handeling en somatische integratie/tijd).*
 - [**Het Intentie-Kompas: Waarom 'intentionaliteit' sterker werkt dan 'energie'**](intentie-kompas-voor-scene-onderhandeling.md)  
   *De twee complementaire spiegels van de actievector: wat wil de ontvanger meemaken (waarderend, liefdevol, dwingend) versus met welke intentie handelt de gever (verheffen, vernederen, pijn, seksualiteit, uitputting).*
 - [**Consent is een gesprek**](consent-is-een-gesprek.md)  

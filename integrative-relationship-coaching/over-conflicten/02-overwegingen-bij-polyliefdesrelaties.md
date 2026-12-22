@@ -92,6 +92,21 @@ Hiermee ontloopt partner B de eigen verantwoordelijkheid en maakt van partner A 
 > **Ethische grondregel:**  
 > Eigenaarschap opeisen. Zeg niet: *"Mijn partner laat het niet toe,"* maar: *"Ik kies ervoor om dit weekend prioriteit te geven aan mijn gezin/mijn andere relatie."*
 
+### "Anti-hiërarchisch waar mogelijk": macht versus prioriteit
+In de kennismakingsfase van een nieuwe CNM-relatie is de uitspraak *"wij hebben geen hiërarchie"* een reden om even extra scherp te worden. De term is vaak te groot en te vaag: bedoelt iemand alleen *"geen vetorecht"*, of worden echte machtsverschillen (financiën, samenwonen, wie er bij familie als de "echte" partner wordt uitgenodigd) weggemoffeld?
+
+Daarnaast verwarren mensen **macht** vaak met **prioriteit**. Macht *over* een andere relatie is iets anders dan wat een partner zelf wil: iemand vijf avonden per week willen zien is een legitieme eigen wens die prioriteit laat zien, en niet automatisch sturing door een andere partner.
+
+> *Wie zijn eigen prioriteiten niet helder heeft, maakt het voor een partner ook onmogelijk.*
+
+Hiërarchie is bovendien geen aan-uit-schakelaar die je één keer omzet, maar iets dat dagelijks meebeweegt met het leven en dus regelmatig opnieuw besproken moet worden. Daarom spreek ik liever over **"anti-hiërarchisch waar mogelijk"**: zeg op je eerste dates eerlijk welk werk je voor iemand wilt doen, en doe niet alsof het een eenmalig besluit is.
+
+**Concrete openingsvragen voor de kennismakingsfase:**
+- Wat betekent *"anti-hiërarchisch waar mogelijk"* concreet voor jou in het dagelijks leven?
+- Waar zitten in jouw leven de feitelijke vaste ankers of voorrangen (wonen, financiën, kinderen, feestdagen, familie)?
+- Als tijd of afspraken niet lukken: is dat jouw eigen prioriteit, of een afspraak vanuit een andere relatie?
+- Welke concrete inspanning wil jij leveren om een nieuwe relatie echt eigen ruimte en gewicht te geven?
+
 ---
 
 ## 5. De jaloezie-paradox en het verbod op 'compersie-shaming'
@@ -138,14 +153,6 @@ Conflicten escaleren bijna altijd wanneer een partner een **regel** oplegt om de
 ---
 
 ## 7. Het einde als legitieme uitkomst (*cleave*)
-
-In de westerse relatiefilosofie geldt het 'tot de dood ons scheidt' nog altijd als de enige definitie van succes. Als een relatie stopt, noemen we dat een "mislukte" relatie.
-
-Binnen meervoudige relaties is de **relatie-escalator** (daten -> samenwonen -> trouwen -> kinderen -> dood) al ontmanteld. Dat biedt de unieke kans om ook het einde van een verbinding anders te bekijken:
-
-- Soms is de uitkomst van een goed en dapper conflict (*Grapple*) de heldere conclusie dat twee mensen elkaar niet meer kunnen bieden wat ze nodig hebben.
-- **De-escalatie:** Een relatie hoeft niet in een ravijn te storten. Ze kan transformeren van geliefden naar intieme vrienden, of van nestpartners naar parallelle geliefden.
-- **Cleave in ere:** Soms is uit elkaar gaan het hoogste bewijs van respect voor ieders autonomie. Een eervolle scheiding na een moedig gevecht is duizendmaal gezonder dan twintig jaar bitter samenleven in een bevroren pact.
 
 In de westerse relatiefilosofie geldt het 'tot de dood ons scheidt' nog altijd als de enige definitie van succes. Als een relatie stopt, noemen we dat een "mislukte" relatie.
 

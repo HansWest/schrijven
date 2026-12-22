@@ -263,7 +263,26 @@ De uiteindelijke toetssteen ligt in de fysiologische en emotionele nasleep: geef
 
 ---
 
-## 8. Samenvatting: de kern van relationeel consent
+## 8. De vier lagen van consent: container, intentie, handeling en tijd
+
+Wie in de praktijk merkt dat een scene "op papier klopte" en achteraf toch wat wringt, heeft vaak maar op één of twee lagen afgestemd - of is meteen begonnen bij een lijstje handelingen zonder eerst de bodem en de intentie scherp te hebben. Een handige kapstok voor vooraf én achteraf is om consent in deze volgorde op **vier lagen** te bekijken (Hans West · KinkAwareCoach):
+
+1. **Containerniveau (*Container level*):** *Wat zijn de voorwaarden en het kader waarbinnen dit gebeurt?*  
+   Hier begin je bij het fundament: tijd en duur, privacy, de fysieke omgeving, safewords (inclusief het groene startsignaal), nuchterheid, aftercare en debriefing. Maar ook de **relatiecontainer**: binnen wat voor relatie doen we dit eigenlijk (een eenmalige speelsessie, een vaste D/s-dynamiek, een liefdesrelatie)? Dezelfde handeling betekent iets heel anders in een andere container.
+2. **Emotioneel doel- & intentieniveau (*Emotional goal & intention level*):** *Met welke intentie stap ik erin, en hoe willen we ons tijdens en na afloop voelen?*  
+   Voordat je acties kiest, stem je af op de richting en het gevoel: met welke concrete intentie handelt iemand (waarderend, liefdevol, speels, streng of uitdagend), en naar welk gevoelsdoel bewegen jullie (rust en overgave, ontlading, trots, verbondenheid, spanning, of juist even helemaal uit je hoofd)? Hier hoort ook eerlijkheid over *wie de initiator is* bij, zodat er geen troebele wederkerigheid ontstaat.
+3. **Handelingsniveau (*Action level*):** *Wat gebeurt er concreet, met wie en door wie?*  
+   Pas wanneer de container en het emotionele doel helder zijn, kies je de concrete handelingen die daarbij passen: wie doet iets en wie ontvangt het, welke intensiteit, lichaamsdelen, materialen en harde of zachte grenzen. Zo zijn handelingen geen losse afvinklijst meer, maar een logisch verlengstuk van wat jullie samen willen beleven.
+4. **Somatische integratie, tijd & herhaling (*Somatic & temporal level*):** *Hoe landt dit in je lijf en hoofd, en hoe werkt herhaling door over de tijd?*  
+   Consent stopt niet op het moment dat de scene afloopt. Soms zegt je hoofd op het moment zelf vol overtuiging "ja", terwijl je lijf pas een dag later laat merken dat iets toch wat veel was - of merk je juist dat iets pas echt lekker zakt na een goede nacht slaap. Hier komen twee praktische checks samen:
+   - **Somatische integratie (*Scene me* vs. *Ordinary me*):** hoe voelt het in je lijf als de adrenaline en endorfines weer zijn weggeëbd? Past wat *Scene me* vanavond fijn vond morgenochtend - of na een paar dagen (de drie-dagen-check) - ook nog bij *Ordinary me*?
+   - **Temporeel consent & herhaling:** *"we hebben dit vorige keer gedaan"* is nooit automatisch consent voor vanavond. En herhaling doet iets met je systeem: soms bouwt het vertrouwen, ontspanning en plezier op, en soms merk je na een paar keer dat iets toch zwaarder valt dan je vooraf had ingeschat. Beide zijn geen falen, maar gewoon goede informatie voor het volgende gesprek aan de keukentafel.
+
+> **Over feilbaarheid:** Mensen zijn en blijven feilbaar, en fouten zullen ook met goede voorbereiding blijven voorkomen. Deze vier lagen zijn bedoeld om misverstanden te verminderen, ze minder pijnlijk te maken en taal te geven voor herstel - niet vanuit de naïeve gedachte dat een model fouten volledig kan uitsluiten.
+
+---
+
+## 9. Samenvatting: de kern van relationeel consent
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐

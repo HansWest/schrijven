@@ -38,6 +38,9 @@ Binnen deze map verken ik theorieën die helpen de complexiteit van relationele 
 8. [**08: Het Split Attraction Model (SAM): dimensies van aantrekking en relationele helderheid**](08-het-split-attraction-model-dimensies-van-aantrekking.md)  
    *Het ontkoppelen van seksuele en romantische aantrekkingskracht, de zes dimensies van aantrekking (romantisch, seksueel, sensueel, esthetisch, emotioneel, intellectueel), neurobiologische en sociologische context (Lisa M. Diamond, Canton Winer), kritische kanttekeningen en de centrale vijf-vragen-oefening.*
 
+9. [**09: Grenzen, machtsverschillen, folding en fawning in relaties**](09-grenzen-macht-folding-en-fawning-in-relaties.md)  
+   *Waarom zwakke grenzen vaak geen persoonlijk falen maar strategie bij ongelijke macht zijn, het verschil tussen automatisch fawnen (hersenstam) en bewust folding (copingstrategie), de openstaande rekening bij onbenoemde interne grenzen, wat een grens werkelijk is, bewust machtsspel vs. de mier bij de voordeur, en reflectievragen.*
+
 ---
 
 ## Verbanden elders in de workspace

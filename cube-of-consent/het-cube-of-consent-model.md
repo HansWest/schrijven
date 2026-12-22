@@ -248,6 +248,22 @@ Binnen de Cube of Consent is het onderscheid tussen harde en zachte grenzen bepa
 
 In een sessie word je een beetje iemand anders. Natuurlijk is dat vooral je zelf*-beeld* dat verandert; jij 'zelf' blijft wie je eigenlijk bent. Maar afspraken die je maakt midden in de roes van het spel (door de *'scene me'*), beloven nogal eens iets méér dan je alledaagse 'ik' (*'ordinary me'*) de volgende ochtend kan dragen. *Daarom* maak je structurele afspraken altijd vóór de sessie, voor de seks, met de kleren nog aan - en evalueer je ook pas weer wanneer het stof een beetje is neergedwarreld.
 
+### Proces en tijd: onderhandelen van binnen naar buiten (foto vs. film)
+
+De vier assen en 48 posities van de Cube vormen het **structuurmodel voor één interactie**. In de praktijk is het handig om daarbij twee onderscheiden scherp te houden:
+
+1. **Diagnosticeren vs. onderhandelen:**  
+   Wanneer er achteraf iets wringt, analyseer je vaak *van buiten naar binnen*: je begint bij de concrete handeling (*wie deed wat bij wie?*) en pelt van daaruit af naar intentie, driver, betekenis en container. Maar **vooraf onderhandelen** werkt juist prettiger *van binnen naar buiten*, in vier lagen (zie ook [Relationeel consent](relational-consent.md)):
+   - **1. Container** (voorwaarden, safewords, nazorg en relatiecontainer)
+   - **2. Emotioneel doel & intentie** (hoe willen we ons voelen, wie is de initiator, en *wat betekent dit voor de relatie?*)
+   - **3. Handelingen** (de concrete acties die passen bij laag 1 en 2)
+   - **4. Somatische integratie, tijd & herhaling** (hoe het na afloop landt en doorwerkt)
+2. **Synchroon vs. diachroon consent (in gewone taal: de foto vs. de film):**  
+   - **Synchroon consent (de foto - in het moment zelf):** klopt de structuur *nu*, terwijl we bezig zijn? Dat is wat de 48 posities en de play-state diagnostiek zichtbaar maken.
+   - **Diachroon consent (de film - over de tijd heen):** hoe zakt de ervaring daarna in lijf en hoofd (*scene me* -> *ordinary me*), hoe kijken we hier **ieder afzonderlijk** over een paar dagen op terug, en wat doet herhaling? Iets dat op één losse avond keurig `+` scoort op de foto, kan over de tijd in de film heel anders uitpakken: soms bouwt herhaling rust, plezier en consent-krediet op, en soms merk je na een paar keer dat iets op automatische piloot toch zwaarder valt dan gedacht. Consent is dus nooit alleen een momentopname, maar altijd óók een beweging door de tijd.
+
+> **Nuchtere kanttekening over feilbaarheid:** Mensen zijn feilbaar en fouten zullen blijven gebeuren. Dit model is bedoeld om fouten en misverstanden te verminderen, sneller op te merken, minder pijnlijk te maken en beter te kunnen herstellen - het zou naïef zijn om te denken dat welk model dan ook ervoor zorgt dat er geen fouten meer worden gemaakt.
+
 ---
 
 ## 11. Play-state diagnostiek (druk versus spel in realtime)
@@ -262,7 +278,7 @@ Gebruik deze zes check-vragen tijdens het spel. Als **twee of meer antwoorden "n
 6. Weten beide partners nog in welke staat ze zich bevinden (`+` of `-`)?
 
 **De Reset-zin bij twijfel:**  
-> *"Pauze... (of 'Oranje') Laten we even checken of we nog in de play-state zitten, of dat er 'moeten' is binnengeslopen."*
+> *"Pauze... (of 'Oranje') Laten we even checken of we nog in de play-state zitten, of dat er 'moeten' is binnengeslopen in ons **spel**."*
 
 ---
 
