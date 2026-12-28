@@ -9,7 +9,7 @@ Het **Cube of Consent-model** (door mij ontwikkeld) breidt klassieke consent-the
 ## 📐 Het kernmodel
 
 - [**Het Cube of Consent-model: assen, 48 posities en diagnostiek**](het-cube-of-consent-model.md)  
-  *De complete centrale theorie: de vier assen (Actievector, Lichaam, Drijfveer, Betekenis), intentionaliteit vóór 'energie' (doen vs. meemaken), de 8 didactische kernstaten (+/-), de Driver als kwetsbaarheid, de valkuil van troebele wederkerigheid, de één-ademtoets en realtime play-state checks.*
+  *De complete centrale theorie: de vier assen (Actievector, Lichaam, Drijfveer, Betekenis), de verdiepingslens van de drie B's (Biology/Beloning, Belonging & Beliefs/Betekenis), intentionaliteit vóór 'energie' (doen vs. meemaken), de 8 didactische kernstaten (+/-), de Driver als kwetsbaarheid, de valkuil van troebele wederkerigheid, de één-ademtoets, foto vs. film en realtime play-state checks.*
 
 ---
 

@@ -46,6 +46,23 @@ In tegenstelling tot het klassieke *Wheel of Consent* (Betty Martin), dat met 2 
 
 > **Didactische / UI-opmerking:** Presenteer in onderwijs en gebruikersinterfaces B1 (Body) en B2 (Meaning) samen als één gegroepeerde check: **Benefit Split (Lichaam vs. Betekenis & Voeding)**, terwijl ze in de modelberekening strikt gescheiden blijven.
 
+### Verdiepingslens op B1 en B2: de drie B's (Biology / Beloning, Belonging & Beliefs / Betekenis)
+
+De kubus blijft bewust slank op vier assen (48 posities), zodat je hem in de praktijk in één ademtoets kunt uitspreken. Maar wie dieper wil begrijpen *waarom* een ervaring soms wringt terwijl hij fysiek geweldig was, kan de opbrengst (`B1` en `B2`) langs **drie ervaringslagen** bekijken - de **drie B's**: **Biology, Belonging & Beliefs** *(in het Nederlands: Beloning, Belonging & Betekenis)* (Hans West · KinkAwareCoach):
+
+1. **Biology / Beloning *(lijf & hersenstam-niveau -> `B1`)*:**  
+   De directe lichamelijke en autonome opbrengst: sensatie, spanning, adrenaline, endorfines, pijn/lust, seksuele ontlading of juist fysieke ontspanning en rust in het zenuwstelsel. *Wat krijgt mijn lichaam hiervan, en schiet het in veilig spel of in een overlevingsreflex (de F's)?*
+2. **Belonging *(hart & emotioneel-relationeel niveau -> `B2` emotioneel)*:**  
+   Het gevoel van erbij horen, gezien en vastgehouden worden, hechting, warmte, vertrouwen, overgave en emotionele veiligheid. *Voelt mijn emotionele systeem zich hier werkelijk verbonden en gedragen?*
+3. **Beliefs / Betekenis *(hoofd & reflectief niveau -> `B2` cognitief/zingevend)*:**  
+   Je overtuigingen, waarden, verhaal en identiteit op de langere termijn. *Wat betekent dit spel voor wie ik ben, voor mijn eigenwaarde en voor wat wij samen als relatie (onze Cake) bouwen?*
+
+**Waarom deze drie lagen vaak uit de pas lopen:**  
+Een scene kan een 10 scoren op **Biology / Beloning** (hoge fysieke kick of *sugar rush*), terwijl **Belonging** (echt gezien worden) of **Beliefs / Betekenis** (past dit bij mijn waarden en onze relatie?) achterblijft. Precies dan voelt iets in het moment heerlijk, maar blijft er een dag of drie later toch een ongemakkelijke nasmaak hangen.
+
+**Wetenschappelijke nuance over de "drie breinlagen":**  
+Het klassieke evolutionaire *triune brain*-verhaal uit de jaren zestig (alsof we letterlijk drie losse opgestapelde diersoorten in onze schedel hebben: reptielenbrein, zoogdierenbrein, neocortex) is neurobiologisch achterhaald - het brein werkt als sterk verweven netwerken. Wat echter **niet** achterhaald is - en waarom traumatherapie en relatietherapie hier dagelijks mee werken - is het functionele verschil in tempo, bewustzijn en aansturing: snelle subcorticale overlevings- en regulatiesystemen (hersenstam, autonome arousal en de F-reacties), emotioneel-relationele hechtingsnetwerken en tragere prefrontale reflectie kunnen bij hoge stress, trauma of sterke opwinding behoorlijk eigenzinnig hun eigen gang gaan, los van wat je ratio bedenkt. Precies daarom is deze driedeling (**Biology - Belonging - Beliefs**) klinisch en praktisch zo waardevol als lens op consent.
+
 ---
 
 ## 3. De driver-as als kwetsbaarheid (the driver axis as vulnerability)
