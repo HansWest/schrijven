@@ -204,3 +204,17 @@ Als scharnierpartner ben je **geen doorgeefluik**, maar eerder een **waterdicht 
 - Laat partner C niet bepalen hoe jij je tijd met A indeelt.
 - Neem zelf verantwoordelijkheid voor jouw keuzes en agenda. Zeg tegen partner A: *"Ik hoor je angst en ik wil je geruststellen, maar ik ga niet met C over jouw onzekerheid praten; wij lossen dit samen op."*
 
+---
+
+## Defensieve reacties ontmantelen: benoemen wat er gebeurt en bij het punt blijven *(nieuwe aanvulling)*
+
+Een krachtige, rustige manier om om te gaan met defensieve reacties en verbale afleidingsmanoeuvres in conflicten is simpel: **benoem kalm wat er op dit moment gebeurt en blijf bij het eigenlijke punt.**
+
+| Defensieve opmerking | Wat er onder de oppervlakte gebeurt | Kalm, stevig antwoord |
+| :--- | :--- | :--- |
+| **"You're too sensitive"** *(Je bent te gevoelig)* | Afleiding: de focus wordt verschoven van het eigen gedrag naar jouw emotionele reactie. | Antwoord rustig *"Thank you, I am"* (of *"Klopt, ik voel scherp aan"*) en benoem dat het voelt alsof die opmerking jouw gevoelens probeert weg te drukken. |
+| **"I guess I'm just a terrible partner"** *(Dan ben ik zeker gewoon een vreselijke partner)* | Diepe schaamte, schuldgevoel als drukmiddel en afleiding (jij wordt gedwongen de ander te gaan troosten). | Benoem helder dat je iets adresseert wat de ander *deed* (gedrag), niet *wie* de ander is (identiteit). |
+| **"I'm sorry you feel that way"** *(Het spijt me dat jij je zo voelt)* | Een machtsspel en een deur die beleefd dichtgaat zonder werkelijke verantwoordelijkheid. | Geef aan dat er geen excuus voor jouw gevoelens nodig is, en benoem dat je het merkt als het gesprek beleefd wordt afgesloten zonder het gebeurde zelf te adresseren. |
+| **"But you do the same thing"** *(Maar jij doet precies hetzelfde)* | *Frame flipping*, afleiding en tegenaanval. | Erken dat het gevoel van onrechtvaardigheid er mag zijn en dat je bereid bent later ook naar je eigen aandeel te kijken, maar houd het nu bij wat er nét gebeurde zonder alles tegelijk op tafel te gooien. |
+| **"Why are you making such a big deal out of this?"** *(Waarom maak je hier zo'n punt van?)* | Jouw gevoel wordt gekoppeld aan schaamte of overdrevenheid. | Antwoord rustig en stevig: *"Het doet ertoe omdat ík ertoe doe."* |
+

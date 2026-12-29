@@ -44,7 +44,7 @@ In tegenstelling tot het klassieke *Wheel of Consent* (Betty Martin), dat met 2 
 └───────────────────┴──────────────────────┴──────────────────────────────────────┘
 ```
 
-> **Didactische / UI-opmerking:** Presenteer in onderwijs en gebruikersinterfaces B1 (Body) en B2 (Meaning) samen als één gegroepeerde check: **Benefit Split (Lichaam vs. Betekenis & Voeding)**, terwijl ze in de modelberekening strikt gescheiden blijven.
+> **Didactische / UI-opmerking:** Presenteer in onderwijs en gebruikersinterfaces B1 (Biology/Lichaam) en B2 samen als één gegroepeerde check: **Benefit Split (Biology/Lichaam vs. Belonging (voeding) & Beliefs (betekenis))**, terwijl ze in de modelberekening strikt gescheiden blijven.
 
 ### Verdiepingslens op B1 en B2: de drie B's (Biology / Beloning, Belonging & Beliefs / Betekenis)
 
@@ -335,12 +335,17 @@ Gebruik deze zes check-vragen tijdens het spel. Als **twee of meer antwoorden "n
 4. Bleef het gezag binnen de afgesproken container?
 5. Welke ene formulering zou onze helderheid de volgende keer vergroten?
 
-### Vier laagdrempelige oefeningen om de lagen zelf te voelen
+### Negen laagdrempelige oefeningen om de lagen zelf te voelen
 Net als bij het Wheel of Consent van Betty Martin landt de Cube of Consent pas echt wanneer je de nuances niet alleen **cognitief snapt**, maar **in je eigen lijf ervaart** (gewoon met de kleren aan op de bank):
 1. **Dezelfde aanraking, andere intentionaliteit (*Laag 1*):** Eén partner legt een hand of onderarm op tafel. De ander raakt diezelfde plek drie keer één minuut aan met ongeveer dezelfde druk, maar telkens met een andere intentie: *waarderend*, *liefdevol* en *dwingend*. Bespreek na afloop wat beiden merkten - zonder het woord *'energie'* te gebruiken.
 2. **Het 'Ik wil'-experiment (*Laag 3: Driver & troebele wederkerigheid*):** Spreek af dat het woord *"we"* vijf minuten verboden is. Oefen om de beurt met een klein verzoek in de pure ik-vorm mét het *waarom* (*"Ík wil jouw hand vasthouden, omdat..."*). De ander ademt één keer rustig uit en voelt of het een eerlijke 'ja' of 'nee' is.
 3. **De één-ademtoets op een moment van afgelopen week (*Alle 4 lagen*):** Kies een echt moment van afgelopen week, vul ieder voor zich de één-ademzin in en spreek ze hardop uit. De verschillen laten ***zonder verwijt*** zien waar ongemerkt andere aannames speelden.
 4. **Droog oefenen met de 'moeten'-reset (*Spel-staat vs. druk-staat*):** Oefen de reset-zin één keer op een doodnormaal, rustig moment (*"Pauze... (of 'Oranje') Laten we even checken of we nog in de play-state zitten, of dat er 'moeten' is binnengeslopen"*), met een ontspannen reactie van de ander (*"Fijn dat je checkt, laten we even voelen"*). Dat verlaagt de drempel enorm voor wanneer het er ***echt*** toe doet.
+5. **Verlangen ontcijferen (*Driver + nuance/grens*):** Maak een kwetsbaar verlangen glashelder door te benoemen wat het wél én niet voor jou betekent: *"Ik wil ..., zonder dat / maar niet / zolang jij ..."* (bijv. *"Ik wil me hulpeloos voelen, maar niet alleen"*). Ontleed daarna wat het eerste deel je geeft, wat het tweede deel beschermt en aan welke zichtbare signalen (ademhaling, houding, blik, stemtoon) je partner merkt dat het klopt. Zie ook [Verlangen ontcijferen: oefening](../artikel-aanzetten/verlangen-ontcijferen-oefening.md).
+6. **De 3 B's-spiegel (*Biology, Belonging & Beliefs op B1 & B2*):** Kies één fijn moment uit de afgelopen weken en geef ieder voor zich een cijfer van 1 tot 5 op **Biology** (lijf, sensatie, ontspanning of kick), **Belonging** (verbinding en gezien worden) en **Beliefs** (waarden, verhaal en relatie). Vergelijk elkaars cijfers - vaak is de mooiste ontdekking niet *hoe leuk* het was, maar op *welke laag* ieder zat.
+7. **Zelfde wens, drie containers (*Container-laag & relatiekader*):** Neem één simpele wens (bijvoorbeeld 10 minuten aanraking of lichte fixatie) en voel in je lijf hoe je antwoord verschuift bij drie kaders: *(a)* haastig tussen twee afspraken door, *(b)* op een rustige avond met safewords en 20 minuten aftercare, en *(c)* met heldere versus vage relatieverwachtingen. Je merkt direct dat de container de betekenis van dezelfde handeling verandert.
+8. **De 72-uurs check & één gewoonte ont-automatiseren (*Foto vs. film / diachroon consent*):** Spreek vóór een gewone sessie af om na 2 à 3 dagen drie rustige minuten te nemen zodat *Ordinary me* bij ieder afzonderlijk kan terugkijken op *Scene me*. Kies daarnaast één gewoonte die jullie *"altijd zo doen"* om er vandaag opnieuw bewust ja, anders of nee tegen te zeggen.
+9. **De 20-seconden Mini-Repair droog oefenen (*Menselijke feilbaarheid*):** Omdat mensen feilbaar zijn en kleine missers zullen blijven voorkomen, oefen je één keer op een volkomen rustig moment hoe herstel klinkt. A zegt: *"Oeps, dat ging net te snel / te stevig - even pauze."* B oefent om zonder verdediging of schaamte te reageren: *"Fijn dat je het zegt - ik ben bij je, laten we bijsturen."* Eén keer droog oefenen maakt echt herstel onder spanning oneindig veel makkelijker.
 
 ---
 
@@ -348,3 +353,4 @@ Net als bij het Wheel of Consent van Betty Martin landt de Cube of Consent pas e
 - [Relationeel consent: dynamiek, consent-krediet en de relationele time-warp](relational-consent.md) - *Over intentioneel consent, consent seduction, consent-krediet en consentherstel via vergeving.*
 - [Consent is een gesprek](consent-is-een-gesprek.md) - *Over verbale en non-verbale feedbackloops.*
 - [Relatiestatus, intenties en informed consent](relatie-status.md) - *Over transparantie en informed consent.*
+- **De Cube of Consent-oefeningset (op papier):** [1. Verlangen ontcijferen](../artikel-aanzetten/verlangen-ontcijferen-oefening.md) · [2. De container verkennen](../artikel-aanzetten/container-verkennen-oefening.md) · [3. Intentie en de één-ademtoets](../artikel-aanzetten/intentie-en-een-adem-oefening.md) · [4. De 3 B's-spiegel](../artikel-aanzetten/drie-bs-spiegel-oefening.md) · [5. Tijd, reset en mini-repair](../artikel-aanzetten/tijd-reset-en-herstel-oefening.md)

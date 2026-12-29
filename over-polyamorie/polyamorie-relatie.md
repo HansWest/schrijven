@@ -166,3 +166,17 @@ Moeite met directe confrontatie -> Projectie op relatiestructuur
 Projectie op relatiestructuur -> Structurele verwijten
 Nieuwe partners -> Vermindering relatieve aantrekkelijkheid eerste partner
 </pocket:flowchart>
+
+---
+
+## Autonomie met een open hand, proactieve transparantie en biologisch herstel *(nieuwe aanvulling)*
+
+### 1. Je eigen persoon op een pad naast de ander
+Je bent en blijft je eigen persoon - ook binnen polyamorie, én ook daarbuiten (je hoeft niet polyamoreus te zijn om die autonomie te bezitten). Je houdt de ander vast met een **open hand** en hoeft de delen van jezelf die niet overlappen met je partner niet op te offeren.
+
+### 2. "Gewoon vrienden", vage termen en proactief benoemen
+- **Geen stilzwijgende grens:** Waar *"gewoon vrienden"* binnen monogamie meestal een impliciete grens betekent rond fysieke of seksuele intimiteit, geldt die automatische grens in non-monogamie niet - en wat kussen, knuffelen of nabijheid betekent verschilt ook sterk per cultuur en subcultuur. Daarom werkt **proactief benoemen** veel beter dan aannemen.
+- **Vage woorden ondermijnen vertrouwen:** Een term als *"sleepover"* laat bijvoorbeeld in het midden of dat ook seks betekende. Soms verzacht iemand de werkelijkheid uit eigen ongemak met botte transparantie, maar zulke 'verrassingen' achteraf ondermijnen het vertrouwen juist veel harder dan directe eerlijkheid vooraf.
+
+### 3. Herstel en een alert zenuwstelsel
+Na een dergelijke verrassing of breuk in transparantie herstelt het vertrouwen niet meteen zodra het rationeel is uitgepraat: **de biologie blijft alert**. Het lichaam zet zich vaak nog een hele tijd schrap totdat er over een langere periode geen onverwachte verrassingen meer zijn geweest. Dat is extra begrijpelijk wanneer iemand eerder trauma heeft opgedaan rond achterhouden of geheimhouding.

@@ -165,24 +165,24 @@ Daaronder twee duidelijke kolommen:
 
 ---
 
-## Slide 8: nog een gelaagdheid in BDSM - hoofd, hart en lijf
+## Slide 8: nog een gelaagdheid in BDSM - de 3 B's (Biology, Belonging & Beliefs)
 
 **Kop:** Kleine 't'-traumatische dingen doen om hele 'leuke' redenen
 
 **Visueel:**  
-Drie lagen onder elkaar met een duidelijke spanning ertussen:
+Drie lagen onder elkaar met een duidelijke spanning ertussen (*de 3 B's*):
 
-| Breinlaag | Wat er gebeurt tijdens BDSM-spel |
+| Laag (de 3 B's) | Wat er gebeurt tijdens BDSM-spel |
 | :--- | :--- |
-| **Het hoofd** *(verhalende denkbrein / Ik)* | Heeft hele 'leuke', consensuele en geile redenen om dit spel te spelen. |
-| **Het hart** *(emotionele brein)* | Ervaart afwijzing, vernedering, overgave of afhankelijkheid direct als echt gevoel. |
-| **Het levende lichaam** *(reptielenbrein / hersenstam)* | Registreert pijn, vastzitten, machteloosheid of schrik herhaald als een (kleine `'t'`) traumatische inslag. |
+| **1. Biology** *(lijf / hersenstam - B1)* | Registreert veiligheid, grootteverschil, prikkels en pijn/vastzitten in een fractie van een seconde - soms herhaald als een (kleine `'t'`) traumatische inslag. |
+| **2. Belonging** *(hart / emotioneel & groep - B2)* | Ervaart verbinding, gezien worden (bijv. oogcontact in een spiegel), overgave, trots of groepsschaamte direct als echt gevoel. |
+| **3. Beliefs** *(hoofd / verhaal, waarden & wil - B2)* | Heeft hele 'leuke', consensuele redenen om dit spel te spelen - en bepaalt welk verhaal er morgenochtend aan de ontbijttafel overheen ligt. |
 
 **Kerninzicht:**  
-*"Ook al vindt je hoofd het geweldig, herhaald kleine-'t' traumatische dingen doen met je lijf of hart kan sporen nalaten en tegenstrijdige reacties losmaken - zeker wanneer de emotionele en rationele container (achteraf) onvoldoende duidelijk was."*
+*"Ook al vindt je hoofd (Beliefs) het geweldig, je lijf (Biology) en je hart (Belonging) lezen niet altijd netjes mee - en juist als die drie lagen uit de pas lopen, wringt het achteraf."*
 
 > **Sprekersnotities:**  
-> *"Er zit nog een hele specifieke gelaagdheid in BDSM waar we soms te makkelijk overheen stappen. In BDSM doen we namelijk vaak herhaald - zeg maar kleine 't' - traumatische dingen met het levende lichaam (het reptielenbrein) of met het hart (het emotionele brein), ook al hebben we daar in ons hoofd, ons verhalende denkbrein, hele 'leuke' en consensuele redenen voor. Ons lijf en hart lezen het spel niet altijd netjes mee met ons hoofd. Dat kan sporen nalaten en tegenstrijdige reacties losmaken - zeker als de emotionele en rationele container van het spel achteraf toch onvoldoende duidelijk blijkt te zijn geweest. En precies daarom is die onderliggende container, de Cake, zo belangrijk."*
+> *"Er zit nog een hele specifieke gelaagdheid in BDSM waar we soms te makkelijk overheen stappen. Ik noem ze de 3 B's: Biology, Belonging en Beliefs. Even nuchter over de wetenschap: het letterlijke evolutieverhaaltje van drie opgestapelde diersoorten in je schedel is achterhaald, maar het functionele verschil in tempo en eigenzinnigheid is springlevend. Op Biology-niveau reageert je zenuwstelsel razendsnel op prikkels, grootteverschil en pijn - en in BDSM doen we soms herhaald kleine-'t'-traumatische dingen met het lijf, ook al heeft je hoofd daar hele leuke, consensuele redenen voor. Op Belonging-niveau gaat het om verbinding en bij welke groep je hoort - denk aan het enorme verschil tussen met je hoofd in de kussens liggen of elkaar recht aankijken in een spiegel, of aan groepsschaamte als je een foutje maakt. En op Beliefs-niveau komt jouw verhaal, je waarden en je bewuste wil erbij: precies dezelfde scene geeft de één een gevoel van vrijheid en de ander de volgende ochtend het gevoel 'weer over zich heen te laten lopen'. En precies daarom is die onderliggende container, de Cake, zo belangrijk."*
 
 ---
 
@@ -435,6 +435,7 @@ Drie kernankers om mee naar huis te nemen:
 
 **Gratis lokale zelfonderzoek-tools (geen account, blijft op je eigen apparaat):**
 - **Consent Discussion Deck** (*Solo* & *Duo handover*): `hanswest.github.io/kink_aware_coach/consent_discussion_deck/`
+- **Decode a Desire** (*"I want..., without / but not..."*): `hanswest.github.io/kink_aware_coach/script_builder/?situation=decode_desire`
 - **Cube of Consent:** `kinkawarecoach.com` -> *Cube of Consent*
 - **Love & Desire Matcher** (incl. *Split Attraction Model*): `kinkawarecoach.com` -> *Love & Desire Matcher*
 - **Meer lezen:** `kinkinderelatie.nl` | `kinkawarecoach.com`

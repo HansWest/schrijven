@@ -1,7 +1,7 @@
 # Verlangen ontcijferen: Een oefening om te benoemen wat je wilt
 
 > **Auteur:** Hans West · KinkAwareCoach  
-> **Type:** Praktische oefening (publiek & praktijk)  
+> **Type:** Praktische oefening (op papier - deel 1 van de Cube of Consent-set)  
 > **Verbindingen:** [De vier lagen van consent](de-vier-lagen-van-consent-container-intentie-handeling-en-tijd.md) · [Biology, Belonging en Beliefs](biology-belonging-en-beliefs-drie-lagen-in-spel-en-consent.md) · [Het Cube of Consent-model](../cube-of-consent/het-cube-of-consent-model.md)
 
 Soms is het moeilijkste aan vragen wat je wilt, de angst om verkeerd begrepen te worden.
@@ -26,7 +26,7 @@ Maak de zin af door eerst het verlangen te benoemen, gevolgd door de grens of nu
 * *“Ik wil een gevoel van spanning of onheil dat er iets aankomt, **maar ik wil niet** kunnen raden wat het is.”*
 
 ### Macht, controle & overgave
-* *“Ik wil overstemd worden, **maar niet** aan de kant worden geschoven.”*
+* *“Ik wil dat jij voor mij beslist, **maar niet** dat ik aan de kant word geschoven.”*
 * *“Ik wil het gevoel hebben dat ik geen keuze heb, **zolang** ik weet dat jij het gewicht ervan draagt.”*
 * *“Ik wil te horen krijgen wat ik moet doen, **zonder** het gevoel te hebben dat ik een cijfer krijg.”*
 * *“Ik wil me hulpeloos voelen, **maar niet** alleen.”*
@@ -68,3 +68,12 @@ Zodra je een zin hebt die klopt, sta dan even stil bij deze drie vragen:
 
 ### Korte tip
 Je hoeft het niet in één keer perfect te verwoorden. Begin met het contrast - zeggen wat je *niet* bedoelt, maakt vaak de weg vrij om te ontdekken wat je wél bedoelt.
+
+---
+
+## 🧩 De Cube of Consent-oefeningset (op papier)
+1. **Verlangen ontcijferen** *(deze oefening)* - *Driver & nuance ("Ik wil..., zonder dat / maar niet / zolang jij...")*
+2. [De container verkennen](container-verkennen-oefening.md) - *Voorwaarden, kaders & relatiecontainer*
+3. [Intentie en de één-ademtoets](intentie-en-een-adem-oefening.md) - *Actievector, concrete intentionaliteit & troebele wederkerigheid*
+4. [De 3 B's-spiegel](drie-bs-spiegel-oefening.md) - *Biology, Belonging & Beliefs op B1 en B2*
+5. [Tijd, reset en mini-repair](tijd-reset-en-herstel-oefening.md) - *Play-state, 72-uurs check & herstel vanuit feilbaarheid*

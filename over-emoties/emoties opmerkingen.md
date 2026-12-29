@@ -8,6 +8,7 @@ Boosheid is vaak een secundaire emotie: een energiek, mobiliserend schild dat he
 - **De energie:** Boosheid activeert het sympathische zenuwstelsel. Die energie kan constructief worden ingezet om een grens te trekken en waardigheid te herwinnen (*"ik verdien dit niet"*), óf destructief verworden tot chronische ruminatie en wrok.
 - **De catharsis-mythe ontkracht:** Boosheid afreageren of ventileren naar de ander (boze berichten sturen, confrontatie zoeken) verlaagt de spanning niet; wetenschappelijk onderzoek toont aan dat het de woede juist aanwakkert. De adrenaline ontlaadt het beste via zware fysieke inspanning.
 - **Twee waarheden:** Boosheid verlangt vaak naar zwart-witverhalen. Volwassen emotionele integratie vraagt het vermogen om te erkennen dat twee schijnbaar tegenstrijdige dingen tegelijk waar kunnen zijn: iemand kan oprecht om je gegeven hebben én tegelijk besluiten de relatie te beëindigen.
+- **Woede als constructieve veranderkracht *(nieuwe aanvulling)*:** Woede is een legitieme en nuttige emotie die energie geeft om in actie te komen - maar die je ook vanbinnen kan opvreten als je er niets mee kunt doen. Onderdruk haar niet, maar richt haar op iets nuttigs: *"gebruik deze woede om zaken die aan verandering toe zijn te destabiliseren, zodat die verandering ook daadwerkelijk kan plaatsvinden."*
 - *Zie ook:* [Over Boosheid (Dossier)](over-boos/README.md).
 
 ## verdriet, rouw en de slingerbeweging
@@ -35,5 +36,8 @@ Bovendien is hechting relationeel: de ene mens ontlokt heel andere reacties (vlu
 - **De sympathische reserve:** Zolang je in een toestand van overleving, actie, prestatie of alertheid verkeert (de 'aan'-stand van het sympathische zenuwstelsel, gestuwd door adrenaline en cortisol), onderdrukt het brein het vermoeidheidssignaal. Je merkt de uitputting simpelweg niet omdat het biologische systeem nog volop bezig is met rennen, vechten of overeind blijven.
 - **De decompressie:** Pas wanneer de acute dreiging wijkt, de taak volbracht is of er weer relationele veiligheid ontstaat - op het moment dat je de (in)spanning daadwerkelijk loslaat - meldt de fysiologische rekening zich. De adrenaline zakt weg, het parasympathische zenuwstelsel schakelt in, en dán pas voel je hoe zwaar, leeg of uitgeput je eigenlijk bent.
 - **Geen falen, maar herstel:** Het plotselinge gevoel van verpletterende vermoeidheid na een periode van spanning is daarom geen teken van plotseling falen of zwakte. Het is het somatische bewijs van ontlading: het zenuwstelsel durft de kramp los te laten en maakt de noodzakelijke oversteek naar rust en regeneratie.
+
+## geluk, verdriet en imperfectie *(nieuwe aanvulling)*
+Geluk is niet de afwezigheid van verdriet, maar het vermogen om verdriet een plek te geven en angst te ervaren zonder erdoor verteerd te worden. Het omarmen van imperfectie leidt waarschijnlijk tot duurzamer geluk dan het najagen van snelle oplossingen.
 
 

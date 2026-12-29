@@ -12,30 +12,48 @@ In mijn werk aan de **Cube of Consent** houd ik de kubus zelf bewust slank op vi
 
 ---
 
-## 1. Biology (lijf en hersenstam-niveau)
-**De kernvraag:** *Wat krijgt mijn lichaam hiervan?*
+## 1. Biology - *Bio-logic!* (lijf en hersenstam-niveau -> B1)
+**De kernvraag:** *Wat krijgt mijn lichaam hiervan, en wat is de bio-logische relatie tussen onze beide zenuwstelsels?*
 
-Op het meest directe, lichamelijke niveau draait alles om sensatie, opwinding en regulatie van het zenuwstelsel: spanning, adrenaline, endorfines, pijn en lust, fysieke ontlading, of juist de diepe ontspanning van veilig vastgehouden worden. 
+Op het meest directe, lichamelijke niveau draait alles om veiligheid, sensatie, opwinding en regulatie van het zenuwstelsel: spanning, adrenaline, endorfines, pijn en lust, fysieke ontlading, frictieseks of juist heftigere prikkels die het brein van jouw partner prettig vindt - of de rustgevende streel-reactie van zo'n 3 centimeter per seconde.
 
-Hier zit ook de eigenzinnigheid van onze snelle overlevingsreflexen - de bekende F-reacties (*Frenzy, Flight, Fight, Freeze, Fawn, Feign Death*). Je lichaam beslist in een fractie van een seconde of iets als veilig spel voelt of als dreiging, lang voordat je rationele hoofd er een nette zin over heeft gevormd. In de Cube of Consent raakt deze laag direct aan **B1 (Lichaam / fysieke beloning)**.
-
----
-
-## 2. Belonging (hart en emotioneel-relationeel niveau)
-**De kernvraag:** *Voel ik me hier werkelijk gezien, verbonden en gedragen?*
-
-De tweede laag is ons emotioneel-relationele systeem: hechting, nabijheid, warmte, vertrouwen, erbij horen (*belonging*) en de veiligheid om kwetsbaar te mogen zijn. Ook deze laag kijkt weliswaar mede door de bril van onze gedachten, maar leidt vaak een verrassend eigen leven los van onze ratio.
-
-Je kunt jezelf rationeel honderd keer vertellen dat een afspraak "klopt", terwijl je emotionele systeem zich alleen gelaten, gebruikt of niet gezien voelt. En omgekeerd kan een zachte blik, een stevige hand of een eerlijke check-in dit systeem in een paar seconden kalmeren. In de Cube of Consent is dit het emotionele hart van **B2 (Betekenis & voeding)**.
+Hier zit ook de eigenzinnigheid van onze snelle overlevingsreflexen - de bekende F-reacties (*Frenzy, Flight, Fight, Freeze, Fawn, Feign Death*) en wat we in beeldtaal vaak *"de Krokodil"* noemen. Je lichaam beslist in een fractie van een seconde: hoe bedreigend zie jij eruit, hoe veilig, of hoe onvoorspelbaar? Er bestaat hier geen vaste regel - het hangt volledig af van de **bio-logische relatie** tussen twee lichamen. Een kleine volwassen vrouw die net boven mijn navel uitkomt met staartjes, kniekousjes en een lieve glimlach die een mes vasthoudt, raakt een heel ander register dan ik - of ik dertig jaar geleden - of iemand die twee keer zo groot of twee keer zo klein is als jij. In de Cube of Consent raakt deze laag direct aan **B1 (Lichaam / fysieke beloning)**.
 
 ---
 
-## 3. Beliefs (hoofd, betekenis en reflectief niveau)
-**De kernvraag:** *Wat betekent dit spel voor wie ik ben en voor wat wij samen bouwen?*
+## 2. Belonging (hart, groep en emotioneel-relationeel niveau -> B2)
+**De kernvraag:** *Voel ik me hier werkelijk gezien, verbonden en gedragen - en bij welke groep hoor ik?*
 
-De derde laag is het reflectieve, zingevende niveau: je waarden, je identiteit, je zelfrespect en het verhaal dat je over jezelf en jullie relatie vertelt. Past wat we hier doen bij wie ik wil zijn? Maakt dit onze onderliggende relatie (*de Cake*) steviger en vrijer, of schuurt het met mijn waarden?
+De tweede laag is ons emotioneel-relationele systeem (*het warmbloedige dier*): hechting, nabijheid, warmte, vertrouwen, erbij horen (*belonging*) en de veiligheid om kwetsbaar te mogen zijn. Ook deze laag kijkt weliswaar mede door de bril van onze gedachten, maar leidt vaak een verrassend eigen leven los van onze ratio.
 
-Op dit niveau kijk je ook met iets meer afstand terug - de volgende ochtend, of na een paar dagen (*diachroon consent*). Wanneer *Scene me* en *Ordinary me* hier met elkaar in gesprek raken, merk je pas echt of een ervaring alleen een kortstondige *sugar rush* was of iets dat je blijvend voedt.
+Neem een simpel, sprekend voorbeeld: stel jezelf voor op je knieën met je gezicht in de kussens (*doggy style*). Neem nu precies dezelfde houding, maar dit keer met je gezicht naar een spiegel en dat ik jou recht aankijk terwijl ik je neem. Technisch dezelfde houding - emotioneel een totaal andere wereld. (En merk op hoe bij dat plaatje voor sommigen ook meteen een extra reactie kan opspelen: op krokodilniveau omdat die kwetsbaarheid ongewend is, of op groepsniveau omdat een stemmetje roept *"bij díe groep wil ik niet horen!"* - denk bijvoorbeeld aan ingesleten homofobie.)
+
+Daarmee komen we bij een cruciaal punt van deze laag: **we zijn groepsdieren.** Schaamte is een emotie die direct te maken heeft met de roedel (*herd*) waar je bij wilt horen:
+- Wil je horen bij de groep van *perfecte dominanten* en maak je een foutje? Dan schiet de schaamte omhoog.
+- Hoor je voor je gevoel bij de groep van *mensen die het aan het leren zijn*? Dan heb je ineens best vaak raak geslagen.
+
+En precies daar kun je in spel ook bewust mee spelen: ben jij in deze scene mijn *'good girl'* of mijn *cumbucket*? De directe handelingen verschillen soms nauwelijks, maar de intentionaliteit is 180 graden anders. Waardeer jij wat ik voor jou gedaan heb? Voel je trots op de vernedering die je hebt gegeven? Mag ik trots zijn op de striemen over mijn rug, of moet ik me schamen omdat het als straf voelt? In de Cube of Consent is dit het emotionele hart van **B2: Belonging (voeding) & Beliefs (betekenis)**.
+
+---
+
+## 3. Beliefs (hoofd, verhaal, waarden en de wil -> B2)
+**De kernvraag:** *Wat betekent dit spel voor wie ik ben, voor wat ik belangrijk vind, en voor wat wij samen bouwen?*
+
+De derde laag is het reflectieve, zingevende niveau: de mening, het verhaal, je waarden, je identiteit en je bewuste wil. Waar je krokodil reageert op veiligheid en prikkels (*Biology*) en het warmbloedige dier kijkt naar verbinding en de roedel (*Belonging*), is dit de laag waar je er een **verhaal** overheen legt.
+
+Neem opnieuw precies diezelfde scene - op je knieën, oogcontact in de spiegel, stevig vastgepakt:
+- Bij de één zegt het verhaal in het hoofd: *"Ik run overdag een heel bedrijf, en hier kies ik er zélf voor om even alles uit handen te geven aan iemand die ik vertrouw. Dat maakt me niet zwak, dat maakt me vrij."*
+- Bij de ander zegt het denkende brein de volgende ochtend aan de ontbijttafel: *"Zie je wel, sinds mijn moeilijke jeugd laat ik telkens maar weer over me heen lopen."*  
+Zelfde handeling, zelfde lijf - compleet andere uitkomst door het verhaal dat eroverheen ligt.
+
+Dat zie je ook bij het bewust herhalen van een ritueel als submissive: voor de één voedt het actief opzoeken van de *play-self* ook de rust en verbondenheid van de *ordinary self* in het dagelijks leven; voor een ander kan het oude geloofsverhaal opspelen (*"omdat ik dit wil ben ik zondig en hoor ik niet meer bij mijn gemeenschap - ik moet dit allemaal weggooien"*).
+
+De **Beliefs**-laag werkt daarom twee kanten op:
+- **Als anker en kompas (*Ordinary me*):** dit is de enige laag die even kan uitzoomen en kan vragen: *"Wacht even - mijn krokodil gaat hier als een gek op aan, maar past dit niveau ook bij mijn zelfbeeld? En hoe kijk ik hier over drie dagen op terug?"* (*diachroon consent*).
+- **Maar soms ook als spelbreker:** oude, aangeleerde overtuigingen (*"als geëmancipeerd mens mag ik dit niet geil vinden"*, *"als goed mens hoor ik dit niet te verlangen"*, *"een echte Domina(nt) twijfelt nooit"*) kunnen een flink obstakel zijn, terwijl je lijf (*Biology*) en je verbondenheid (*Belonging*) allang veilig en volop 'ja' zeggen.
+
+> **Klein uitstapje - spiritualiteit als alignment van de drie B's:**  
+> Je zou naar **spiritualiteit** kunnen kijken als het samenvallen (*alignment*) van deze drie niveaus. Niet voor niets bestaan spirituele momenten vaak uit concrete **handelingen** (samen eten, voeten wassen, knielen) met gedeelde **emotionele lading** (*Belonging*), gedragen door een **belief-system** rond dat ritueel. Juist wanneer alle drie op één lijn liggen, ontstaat een diepe rituele ervaring.
 
 ---
 

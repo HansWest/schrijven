@@ -53,3 +53,15 @@ Je kunt samen een groen-oranje-roodplan maken:
 Herstel hoeft niet voor iedereen stilzitten of liggen te betekenen. Een rustige, vertrouwde activiteit, bewegen of muziek kan juist helpend zijn; ontdek wat voor jou werkt. Een planbord, herinnering of noise-cancelling koptelefoon kan een bruikbare ondersteuning zijn, geen teken van falen. Kies zulke hulpmiddelen per situatie en let bij gebruik op wat je nog veilig moet kunnen horen.
 
 Bespreek het plan op een rustig moment en pas het aan op basis van ervaring. Het is een hulpmiddel, geen garantie dat overbelasting altijd wordt voorkomen.
+
+---
+
+## De oplossing versus het gezamenlijk oplossen van het probleem *(nieuwe aanvulling)*
+
+Mensen met ASS zijn vaak *ontzettend* praktisch van insteek. Dat is een kracht, maar in relaties kan het ook voor frictie zorgen. Natuurlijk: als jij je ongelukkig voelt bij wat er in jullie relatie gebeurt, dan mag er absoluut iets veranderen. Maar dat betekent niet dat er automatisch en praktisch moet gaan gebeuren wat *jij* hebt bedacht.
+
+- **Samenwerking in plaats van doordrukken:** Het gaat er niet om dat niets pijn mag doen, of dat je partner nooit aan jouw wensen tegemoet kan komen. Maar de oplossing voor jouw pijn ligt in de **samenwerking** met je partner, niet in het eenzijdig doorvoeren van jouw oplossing. Als er alleen maar gebeurt wat jij wilt, dan is dat geen samenwerking, maar afpersing - óók als je inhoudelijk 'gelijk' zou hebben.
+- **Loslaten van controle over de ander:** Er zijn andere manieren om met pijn om te gaan dan te proberen mensen te controleren zodat jij je pijn niet hoeft te voelen.
+- **Kijken wat jullie op die date allebei in huis hebben:** Wanneer je tijdelijk andere behoeften hebt (bijvoorbeeld door de pijn van een relatiebreuk elders of een zware periode), dan heeft dat effect op je partner. Je bent misschien even minder leuk, minder sterk, minder energiek of minder aandachtig dan normaal. Een relatie draait niet om wie je "goed" speelt of wat je presteert, maar om samen zijn met wie je nu bent. Kijk samen wat er wél in huis is voor jullie afspraak: misschien samen naar de film in plaats van naar de club, een avondje Netflix in plaats van een seksfeestje, of gewoon knuffelen in plaats van spannende dingen.
+
+> **Kernprincipe:** Het draait in een relatie om **samenwerking**, niet om wie het beste idee heeft.

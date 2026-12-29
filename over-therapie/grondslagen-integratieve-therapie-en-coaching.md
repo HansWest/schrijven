@@ -143,6 +143,11 @@ In **Integratieve Relatiecoaching (IRC)** combineer ik deze vier wegen direct in
 - **Weerstand ontstaat alleen wanneer iemand duwt:** In de hulpverlening wordt het label 'weerstand' vaak gebruikt om een gebrek aan flexibiliteit bij de begeleider te maskeren (vgl. Steve de Shazer, *The death of resistance*, 1984; William R. Miller & Stephen Rollnick, *Motivational Interviewing*, 2012). Natuurkundig gezien is er alleen weerstand als er iets duwt: zodra een coach of therapeut stopt met duwen en de autonomie van de cliënt respecteert (wij zien iemand immers maar een paar uur in een heel leven), verdwijnt die 'weerstand' meestal direct en ontstaat er ruimte voor echte samenwerking. *(In de praktijk wordt aan William R. Miller vaak de parafrase toegeschreven dat hij zelden cliënten met weerstand ziet, maar wel veel therapeuten met een gebrek aan flexibiliteit.)*
 - **Waarom cliënten met een sterke eigen wil (zogenaamde 'alfamannen') waardevol zijn in coaching:** Mensen die in de spreekkamer de regie willen houden - of dat nu vanuit een natuurlijke dominantie is of als pantser uit vroegere onveiligheid - hebben daar emotioneel logische (*'emo-logische'*) redenen voor. Als begeleider werkt meegaan in de machtsstrijd averechts; het gevecht ontspannen naast je neerleggen en nieuwsgierig vragen wat die strijd hen brengt opent het gesprek. Juist cliënten met een krachtige eigen wil zijn daarna vaak opvallend trouw aan verandering: waar een volgzame cliënt braaf 'ja' knikt en een week later weer meewaait met de omgeving, kiest iemand met een sterke autonomie - zodra de logica echt landt - vanuit eigen overtuiging en houdt die koers ook vast.
 
+### Over genezing, het lichaam en de valkuil van snelle oplossingen *(nieuwe aanvulling)*
+- **Het lichaam draagt mee wat de geest niet kan verwerken:** Spanning, angst en verdriet kunnen zich fysiek ophopen in het lichaam.
+- **Voorbij snelle oplossingen en symptoombestrijding:** Snelle oplossingen staan vaak een langzaam, werkelijk genezingsproces in de weg. Echte genezing vraagt dat je erkent wat het lichaam heeft meegedragen - het gaat niet enkel om het wegnemen van symptomen.
+- **Imperfectie omarmen:** Het omarmen van imperfectie leidt vaak tot duurzamer herstel en geluk dan het voortdurend najagen van snelle fixes.
+
 ---
 
 ## 5. Literatuur en bronvermelding
