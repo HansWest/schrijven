@@ -182,6 +182,31 @@ Wat gebeurt er bij flooding?
 > Een gesprek voortzetten terwijl een van beiden 'geflood' is, leidt voor 100% tot verdere beschadiging en de 'Vier Ruiters van de Apocalyps' (Kritiek, Verachting, Defensiviteit, Stonewalling).  
 > **Herstel vereist een fysieke pauze van minimaal 20 tot 30 minuten**, waarin het lichaam niet piekert over argumenten, maar puur somatisch kalmeert.
 
+### Stonewalling versus silent treatment *(nieuwe aanvulling)*
+Er is een wezenlijk verschil tussen **stonewalling** en de **silent treatment**:
+
+- **Stonewalling / Freeze (automatische fysiologische ontregeling):**
+  - Treedt op wanneer iemand zich in een conflict aangevallen voelt en fysiologisch overprikkeld raakt (*flooding*, bijv. hartslag richting 100 tot 120+ slagen per minuut).
+  - Gaat vaak gepaard met fysieke signalen zoals een maag die van streek raakt, oppervlakkige ademhaling en een beklemd gevoel op de borst.
+  - Het terugtrekken en stilvallen gebeurt grotendeels buiten de bewuste controle: het is geen opzettelijke poging om de ander buiten te sluiten, maar een noodgreep om te kalmeren (*self-soothe*) en de hartslag te laten dalen. Buiten een laboratoriumsetting met elektroden zou iemand in deze toestand meestal fysiek opstaan en weglopen om de situatie te ontvluchten.
+- **Silent treatment (bewuste, bestraffende strategie):**
+  - Een veel weloverwogener, planmatige terugtrekking die fungeert als straf om de ander buiten te sluiten en doelbewust nergens meer op te reageren.
+  - Waar stonewalling een directe fysiologische reactie is op overrompeling, kan een *silent treatment* uren, dagen, weken en soms zelfs maandenlang worden volgehouden.
+
+<pocket:flowchart title="Fysiologisch proces van stonewalling">
+Aanval ervaren in conflict -> Hartslag stijgt naar 100-120+ bpm
+Hartslag stijgt naar 100-120+ bpm -> Vecht-of-vlucht (flooding)
+Vecht-of-vlucht (flooding) -> Fysieke klachten (maag, borst, adem)
+Fysieke klachten (maag, borst, adem) -> Terugtrekken en stilvallen (self-soothe)
+</pocket:flowchart>
+
+### Drie stappen van veilig gehechte partners bij stonewalling *(nieuwe aanvulling)*
+Veilig gehechte personen hanteren bij een (bijvoorbeeld afwijzend-vermijdende) partner die dichtklapt doorgaans een aanpak in drie stappen:
+
+1. **Benoemen en behoeften gelijkwaardig maken:** Direct benoemen dat de ander blokkeert of dichtklapt en diens behoefte aan verwerkingstijd respecteren (bijvoorbeeld door te vragen of later op de dag verder praten schikt), zónder de eigen behoeften weg te cijferen of ondergeschikt te maken.
+2. **Positieve kadering:** Zodra er weer ruimte is om te praten, rustig en positief benoemen wat er *wél* nodig is (zoals meer tijd samen of consistente communicatie), in plaats van negatieve beschuldigingen over wat de ander nalaat.
+3. **Geduld met gezonde grenzen:** Geduld tonen om eerst samen aan verandering te werken, maar als er geen gezonde vooruitgang in de relatie plaatsvindt niet blijven hangen en uiteindelijk kiezen om te vertrekken.
+
 ---
 
 ## 6. De valkuil van de structurele projectie

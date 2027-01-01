@@ -177,6 +177,22 @@ Wederzijdse aanspreekbaarheid, radicale eerlijkheid over triggers en een onvoorw
 
 ---
 
+## 7. Vijf waarschuwingssignalen bij iemand die zegt submissief te zijn *(nieuwe aanvulling)*
+
+Net zoals er rode vlaggen bestaan bij mensen die zich Dominant noemen, zijn er ook duidelijke waarschuwingssignalen aan de onderdanige kant.
+
+> **De kern:** De verantwoordelijkheid van submissie is niet verdwijnen in andermans macht, maar jezelf zo goed kennen dat er bij de keuze tot overgave een **heel mens** die keuze maakt.
+
+1. **Geen nee kunnen zeggen:** *"Alles wat je wil, ik heb geen grenzen, jij beslist alles"* maakt geen indruk. Om iemands overgave te kunnen dragen, moet er een persoon onder zitten die nog kan spreken.
+2. **Zich overgeven vóór er een relatie is:** Meteen willen praten over regels, eigenaarsstructuur of een titel kan urgentie zijn in plaats van overgave. Toegang krijgen tot iemand die niet de tijd heeft gehad om bewust te kiezen, wil je niet.
+3. **Submissie als afschuiven van verantwoordelijkheid:** *"Zeg me gewoon wat ik moet doen"* klinkt soms sexy, maar een Dominant wordt niet iemands executieve functie, emotieregulatie, ouder of therapeut. Submissie draagt overeengekomen autoriteit over, geen volwassenheid.
+4. **Geen verantwoordelijkheid nemen voor eigen impact:** Onderdanigen hebben ook macht: ze kunnen liegen, manipuleren, ontwijken, afspraken breken, verdwijnen of kwetsbaarheid als wapen inzetten. Wie zich heeft overgegeven is daarmee niet automatisch degene die gelijk had - je blijft altijd eigenaar van je eigen impact.
+5. **Submissie performen in plaats van gekend worden:** De 'brave sub' spelen - altijd meegaand, beschikbaar, behagend, nooit lastig, nooit met behoeften - is enger dan iemand die je uitdaagt. Je wilt niet dat iemand wordt wat die denkt dat jij wilt; je wilt de waarheid.
+
+**Praktisch toetspunt:** Ga bij iemand die zich submissief noemt telkens na of er nog een persoon is die zelf kan spreken en kiezen, en of er genoeg tijd is geweest om bewust te kiezen.
+
+---
+
 ## Verwijzingen & samenhang
 
 - [01: Het Gateau-Model (Vier Relatielagen)](01-het-gateau-model-relatielagen.md) - *De scheiding tussen Topping, Relatierichting en Levensfundament.*

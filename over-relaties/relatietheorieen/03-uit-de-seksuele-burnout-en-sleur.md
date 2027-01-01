@@ -139,6 +139,21 @@ Spreek geen permanente gedragsverandering af, maar een afgebakend micro-experime
 
 ---
 
+## Vijf seksuele technieken en mindset-lessen uit de panseksuele hoek *(nieuwe aanvulling)*
+
+Wie uit vaste patronen en seksuele sleur wil stappen, kan verrassend veel opsteken van hoe panseksuele en panromantische mensen vaak naar seks, rollen en lichamen kijken:
+
+1. **Breek je vaste routine ("type" is ook een gewoonte):** Steeds dezelfde avond, dezelfde houding en dezelfde drie bewegingen vormen óók een vastgeroest patroon. Zet deze week bewust één nieuw ding op de agenda dat jullie nog niet eerder samen probeerden.
+2. **Speeltjes kijken niet naar wat er in je broek zit:** Een vibrator werkt ook geweldig op een penis (denk aan het frenulum), een strap-on is niet exclusief lesbisch, en een buttplug vraagt niemand naar zijn geaardheid. *Siliconen zijn het meest open-minded ding in je slaapkamer.*
+3. **'Grote lepel' is geen gender (rollen bewust wisselen):** Wanneer rollen niet automatisch per gender vastliggen - wie neemt initiatief, wie ligt bovenop, wie plant de date, wie mag kleine lepel zijn - moet je het vragen. En vragen blijkt verrassend opwindend. Wissel eens een avond bewust van rol en laat de vaste initiatiefnemer verleid worden.
+4. **Een fantasie is geen lidmaatschapskaart:** Een opwindende gedachte over iets of iemand buiten je vaste 'type' herschrijft niet meteen wie je bent - je verbeelding doet gewoon even aan cardio. Geniet ervan, deel hem met je partner, of houd hem lekker voor jezelf.
+5. **Geen enkel lichaam komt met een handleiding - schrijf je eigen:** Algemene gidsen (*"hoe bevredig je een vrouw/man"*) doen alsof alle lichamen van één gender hetzelfde werken. Leer het werkelijke lichaam vóór je kennen - ook na tien jaar samen. Neem een avond om elkaars lichaam opnieuw in kaart te brengen (*body mapping*) en geef elke aanraking een cijfer van 1 tot 10.
+
+> *"Sex is a skill. Learn it."*  
+> *"No body comes with a manual - write your own."*
+
+---
+
 ## Verwijzingen en samenhang
 
 - [01: Het Tweelagenmodel in Relatiedynamieken](01-het-tweelagenmodel-in-relatiedynamieken.md) - *Waarom relationele harmonie zonder SEEKING leidt tot erotische stilstand.*

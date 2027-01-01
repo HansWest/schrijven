@@ -76,3 +76,14 @@ Wanneer het zenuwstelsel in oranje of rood schiet, helpt een nuchter, acuut prot
 6. **Sociaal afschalen:** Stop met praten. Geen keuzes moeten maken, geen vragen beantwoorden. Gebruik desnoods een vast codewoord of -kaartje richting partners of huisgenoten: *"Ik ben aan het ontprikkelen, laat me met rust"*.
 7. **Hersteltijd inbouwen:** Plan na een intensieve situatie nooit direct een nieuwe taak. Laat het zenuwstelsel eerst volledig zakken naar groen. Bij een acute shutdown of meltdown geldt: alleen veiligheid, stilte en tijd.
 
+---
+
+## Uit de praktijk: het laatje dichtdoen, de 110%-valkuil en "nou, dat kan nog wel effe" *(nieuwe aanvulling)*
+
+Een treffende samenvatting van wat een cliënt in de praktijk leerde over zelfregulatie en energiebalans:
+
+- **Gevoel toelaten en het laatje dichtdoen:** Door gevoel meer toe te laten *zonder* dat je er direct iets mee hoeft te doen, gaan dingen meer vanzelf. Zodra je weet dat er iets speelt, kun je een labeltje op het laatje plakken en het laatje dichtdoen - dan weet je dat je er af en toe naar mag kijken, maar hoeft het laatje niet de hele tijd open te blijven staan.
+- **Stoppen met schijncontrole:** Niet meer overal achteraan hoeven lopen om een schijncontrole of schijnbalans op te houden, maar zorgen dat je eerst zelf beter in balans bent.
+- **Zelfscan tegen de 110%-valkuil:** Vaker een korte zelfscan doen helpt om eerder te voorspellen wat er aan de hand is en tijdig de **110%-valkuil** te herkennen.
+- **De belangrijkste remzin:** *"Nou, dat kan nog wel effe"* - in plaats van de automatische druk om er *nu meteen* iets aan te moeten doen.
+

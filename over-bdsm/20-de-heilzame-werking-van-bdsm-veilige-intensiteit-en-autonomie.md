@@ -271,6 +271,15 @@ Maar we moeten evenmin in de valkuil stappen dat we een elitaire ballotagecommis
 
 Als we de ballen hebben om lastige dingen te benoemen die pijnlijk, ongemakkelijk of *awkward* zijn, zonder elkaar te cancelen maar door volwassen taal te spreken, dán bouwen we aan een gemeenschap waar we met recht trots op mogen zijn.
 
+### Zes dimensies van verantwoordelijkheid in een (online) community *(nieuwe aanvulling)*
+Verantwoordelijkheid binnen een (online) community speelt niet op één vlak, maar op zes samenhangende dimensies:
+- **Individueel:** wat heb ik nodig voor groei, en wat heb ik nodig aan herstel?
+- **Relationeel:** wat heb ik teweeggebracht, en wat hebben wij tussen ons te onderzoeken en te herstellen?
+- **Publiek:** welke werkelijkheid creëer ik door bepaalde ervaringen wel en andere niet te delen?
+- **Collectief:** wat draag ik bij aan de veiligheid en het lerend vermogen van de gemeenschap waarvan ik deel uitmaak?
+- **Systemisch:** welke mechanismen houd ik met mijn handelen in stand?
+- **Herstel:** hoe kan ik schade herstellen die door mijn toedoen, of dat van anderen, is ontstaan?
+
 ---
 
 ## Literatuur- en bronverwijzingen

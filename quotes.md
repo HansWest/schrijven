@@ -49,3 +49,20 @@
 
 - **Auteur:** Rainer Maria Rilke
 - **Tags:** `#emoties` `#vergankelijkheid` `#herstel` `#veerkracht` `#EN`
+
+---
+
+## Seks, macht & BDSM
+
+### 7. Sex is about power (Robert Michels)
+> *"Everything is about sex, except sex: sex is about power."*
+
+- **Auteur / toegeschreven aan:** Robert Michels *(ook vaak - vermoedelijk apocrief - toegeschreven aan Oscar Wilde, en bekend geworden via House of Cards)*
+- **Tags:** `#seks` `#macht` `#bdsm` `#dynamiek` `#EN`
+
+### 8. Sex is a skill & write your own manual
+> *"Sex is a skill. Learn it."*  
+> *"No body comes with a manual - write your own."*
+
+- **Tags:** `#seks` `#techniek` `#leren` `#bodymapping` `#EN`
+- **Herkomst:** Uit `_info-dump` over seksuele technieken (2026); tweede regel eigen variant/aanscherping (Hans West).
